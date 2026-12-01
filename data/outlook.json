@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T04:15:36.478336Z",
- "as_of": "2026-11-27",
+ "generated": "2026-12-01T03:15:20.244810Z",
+ "as_of": "2026-11-30",
  "regime": "S&P 500 below its 200-day average and the market is nervous (VIX 20-30)",
  "history_from": "1985-01-02",
  "horizons": {
@@ -9,7 +9,7 @@
    "trading_days": 1,
    "threshold": 1.0,
    "all": {
-    "n": 10357,
+    "n": 10358,
     "up": 54,
     "median": 0.1,
     "p10": -1.1,
@@ -22,7 +22,7 @@
     "best": 11.6
    },
    "similar": {
-    "n": 1205,
+    "n": 1206,
     "up": 50,
     "median": -0.0,
     "p10": -1.7,
@@ -41,14 +41,27 @@
     "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Insider selling; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
    ],
-   "events": []
+   "events": [
+    {
+     "date": "2026-12-01",
+     "time": "Time TBA",
+     "title": "BHP Group Limited (BHP) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "After close",
+     "title": "Marvell Technology (MRVL) reports earnings",
+     "importance": "medium"
+    }
+   ]
   },
   "tomorrow": {
    "label": "Tomorrow",
    "trading_days": 1,
    "threshold": 1.0,
    "all": {
-    "n": 10357,
+    "n": 10358,
     "up": 54,
     "median": 0.1,
     "p10": -1.1,
@@ -61,7 +74,7 @@
     "best": 11.6
    },
    "similar": {
-    "n": 1205,
+    "n": 1206,
     "up": 50,
     "median": -0.0,
     "p10": -1.7,
@@ -80,14 +93,39 @@
     "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Insider selling; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
    ],
-   "events": []
+   "events": [
+    {
+     "date": "2026-12-02",
+     "time": "After close",
+     "title": "Salesforce (CRM) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "Before open",
+     "title": "Bank Of Montreal (BMO) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "Before open",
+     "title": "Bank of Nova Scotia (The) (BNS) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "After close",
+     "title": "Snowflake (SNOW) reports earnings",
+     "importance": "medium"
+    }
+   ]
   },
   "week": {
    "label": "Next week",
    "trading_days": 5,
    "threshold": 2.5,
    "all": {
-    "n": 10353,
+    "n": 10354,
     "up": 58,
     "median": 0.4,
     "p10": -2.5,
@@ -174,6 +212,18 @@
      "time": "Before open",
      "title": "Canadian Imperial Bank of Commerce (CM) reports earnings",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "After close",
+     "title": "Synopsys (SNPS) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "Before open",
+     "title": "AutoZone (AZO) reports earnings",
+     "importance": "medium"
     }
    ]
   },
@@ -182,7 +232,7 @@
    "trading_days": 21,
    "threshold": 5.0,
    "all": {
-    "n": 10337,
+    "n": 10338,
     "up": 64,
     "median": 1.3,
     "p10": -4.5,
@@ -223,9 +273,21 @@
      "importance": "high"
     },
     {
+     "date": "2026-12-09",
+     "time": "After close",
+     "title": "Broadcom (AVGO) reports earnings",
+     "importance": "high"
+    },
+    {
      "date": "2026-12-23",
      "time": "8:30 AM",
      "title": "Personal income and spending, including PCE inflation",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-30",
+     "time": "2:00 PM",
+     "title": "FOMC minutes (meeting of December 8-9)",
      "importance": "high"
     }
    ]
@@ -235,7 +297,7 @@
    "trading_days": 252,
    "threshold": 15.0,
    "all": {
-    "n": 10106,
+    "n": 10107,
     "up": 80,
     "median": 12.0,
     "p10": -11.8,

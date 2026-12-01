@@ -1,20 +1,8 @@
 {
- "generated": "2026-11-28T04:15:27.789830Z",
- "today": "2026-11-28",
+ "generated": "2026-12-01T03:15:13.148118Z",
+ "today": "2026-12-01",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-11-30-data-g-20-finance-companies",
-   "date": "2026-11-30",
-   "time": "Time TBA",
-   "kind": "data",
-   "title": "G.20 - Finance Companies",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. Publication date for this release is approximate.",
-   "extra": null,
-   "source": "Federal Reserve",
-   "link": null
-  },
   {
    "id": "2026-12-01-earnings-bhp-group-limited-bhp-reports-earnings",
    "date": "2026-12-01",
@@ -24,7 +12,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
    "extra": {
-    "market_cap_b": 179,
+    "market_cap_b": 186,
     "eps_forecast": ""
    },
    "source": "",
@@ -39,7 +27,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $0.79.",
    "extra": {
-    "market_cap_b": 115,
+    "market_cap_b": 123,
     "eps_forecast": "$0.79"
    },
    "source": "",
@@ -90,7 +78,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.41.",
    "extra": {
-    "market_cap_b": 162,
+    "market_cap_b": 163,
     "eps_forecast": "$2.41"
    },
    "source": "",
@@ -103,10 +91,10 @@
    "kind": "earnings",
    "title": "Bank Of Montreal (BMO) reports earnings",
    "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.69.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.66.",
    "extra": {
-    "market_cap_b": 111,
-    "eps_forecast": "$2.69"
+    "market_cap_b": 110,
+    "eps_forecast": "$2.66"
    },
    "source": "",
    "link": null
@@ -135,7 +123,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of ($0.32).",
    "extra": {
-    "market_cap_b": 94,
+    "market_cap_b": 97,
     "eps_forecast": "($0.32)"
    },
    "source": "",
@@ -150,7 +138,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.94.",
    "extra": {
-    "market_cap_b": 261,
+    "market_cap_b": 260,
     "eps_forecast": "$2.94"
    },
    "source": "",
@@ -178,10 +166,10 @@
    "kind": "earnings",
    "title": "Canadian Imperial Bank of Commerce (CM) reports earnings",
    "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.72.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.73.",
    "extra": {
-    "market_cap_b": 95,
-    "eps_forecast": "$1.72"
+    "market_cap_b": 94,
+    "eps_forecast": "$1.73"
    },
    "source": "",
    "link": null
@@ -247,6 +235,36 @@
    "link": null
   },
   {
+   "id": "2026-12-08-earnings-synopsys-snps-reports-earnings",
+   "date": "2026-12-08",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Synopsys (SNPS) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.09.",
+   "extra": {
+    "market_cap_b": 81,
+    "eps_forecast": "$3.09"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-08-earnings-autozone-azo-reports-earnings",
+   "date": "2026-12-08",
+   "time": "Before open",
+   "kind": "earnings",
+   "title": "AutoZone (AZO) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $36.04.",
+   "extra": {
+    "market_cap_b": 55,
+    "eps_forecast": "$36.04"
+   },
+   "source": "",
+   "link": null
+  },
+  {
    "id": "2026-12-08-data-trade-balance-imports-and-exports",
    "date": "2026-12-08",
    "time": "8:30 AM",
@@ -271,6 +289,51 @@
    },
    "source": "Federal Reserve",
    "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "id": "2026-12-09-earnings-broadcom-avgo-reports-earnings",
+   "date": "2026-12-09",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Broadcom (AVGO) reports earnings",
+   "importance": "high",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.45.",
+   "extra": {
+    "market_cap_b": 1491,
+    "eps_forecast": "$3.45"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-09-earnings-adobe-adbe-reports-earnings",
+   "date": "2026-12-09",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Adobe (ADBE) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $5.11.",
+   "extra": {
+    "market_cap_b": 91,
+    "eps_forecast": "$5.11"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-10-earnings-costco-wholesale-cost-reports-earnings",
+   "date": "2026-12-10",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Costco Wholesale (COST) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $4.89.",
+   "extra": {
+    "market_cap_b": 486,
+    "eps_forecast": "$4.89"
+   },
+   "source": "",
+   "link": null
   },
   {
    "id": "2026-12-10-data-z-1-financial-accounts-of-the-united-states",
