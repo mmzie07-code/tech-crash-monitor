@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T03:14:21.164441Z",
+ "generated": "2026-12-01T10:51:38.123075Z",
  "ai_summaries": false,
  "days": [
   {
@@ -176,13 +176,13 @@
      "symbol": "RBRK",
      "name": "Rubrik",
      "market_cap_b": 23.4,
-     "eps": null,
+     "eps": -0.3,
      "eps_estimate": -0.38,
      "surprise_pct": null,
      "timing": "time-after-hours",
      "bullets": [
-      "Scheduled to report after the close.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $-0.38.",
+      "Reported after the close.",
+      "Earnings per share were $-0.30 versus $-0.38 expected, so the company beat estimates.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -192,13 +192,13 @@
      "symbol": "CHA",
      "name": "Chagee Holdings Limited",
      "market_cap_b": 2.0,
-     "eps": null,
+     "eps": 0.29,
      "eps_estimate": 0.33,
      "surprise_pct": null,
      "timing": "time-pre-market",
      "bullets": [
-      "Scheduled to report before the open.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $0.33.",
+      "Reported before the open.",
+      "Earnings per share were $0.29 versus $0.33 expected, so the company missed estimates.",
       "Covers the quarter ending Sep 2026."
      ],
      "ai_summary": null,
