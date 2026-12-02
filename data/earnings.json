@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-02T11:21:45.263063Z",
+ "generated": "2026-12-02T17:45:01.367694Z",
  "ai_summaries": false,
  "days": [
   {
    "date": "2026-12-02",
-   "reported_total": 44,
+   "reported_total": 39,
    "top": [
     {
      "symbol": "CRM",
      "name": "Salesforce",
-     "market_cap_b": 159.3,
+     "market_cap_b": 160.1,
      "eps": null,
      "eps_estimate": 2.41,
      "surprise_pct": null,
@@ -17,6 +17,7 @@
      "bullets": [
       "Scheduled to report after the close.",
       "Results aren't posted in our data yet. Analysts expected EPS of $2.41.",
+      "Stock moved -0.9% on Dec 2 (before the report came out). Reaction comes the next session.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -25,7 +26,7 @@
     {
      "symbol": "BMO",
      "name": "Bank Of Montreal",
-     "market_cap_b": 110.5,
+     "market_cap_b": 108.5,
      "eps": null,
      "eps_estimate": 2.66,
      "surprise_pct": null,
@@ -33,31 +34,16 @@
      "bullets": [
       "Scheduled to report before the open.",
       "Results aren't posted in our data yet. Analysts expected EPS of $2.66.",
+      "Stock moved +3.0% on Dec 2.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BMO&type=8-K&dateb=&owner=include&count=10"
     },
     {
-     "symbol": "BNS",
-     "name": "Bank of Nova Scotia (The)",
-     "market_cap_b": 103.8,
-     "eps": null,
-     "eps_estimate": 1.54,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
-     "bullets": [
-      "Scheduled to report before the open.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $1.54.",
-      "Covers the quarter ending Oct 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BNS&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
      "symbol": "SNOW",
      "name": "Snowflake",
-     "market_cap_b": 102.7,
+     "market_cap_b": 105.7,
      "eps": null,
      "eps_estimate": -0.32,
      "surprise_pct": null,
@@ -65,15 +51,33 @@
      "bullets": [
       "Scheduled to report after the close.",
       "Results aren't posted in our data yet. Analysts expected EPS of $-0.32.",
+      "Stock moved -1.0% on Dec 2 (before the report came out). Reaction comes the next session.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SNOW&type=8-K&dateb=&owner=include&count=10"
     },
     {
+     "symbol": "BNS",
+     "name": "Bank of Nova Scotia (The)",
+     "market_cap_b": 103.3,
+     "eps": null,
+     "eps_estimate": 1.54,
+     "surprise_pct": null,
+     "timing": "time-pre-market",
+     "bullets": [
+      "Scheduled to report before the open.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $1.54.",
+      "Stock moved -0.8% on Dec 2.",
+      "Covers the quarter ending Oct 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BNS&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
      "symbol": "FIVE",
      "name": "Five Below",
-     "market_cap_b": 11.9,
+     "market_cap_b": 11.7,
      "eps": null,
      "eps_estimate": 1.18,
      "surprise_pct": null,
@@ -89,7 +93,7 @@
     {
      "symbol": "NTSK",
      "name": "Netskope",
-     "market_cap_b": 11.7,
+     "market_cap_b": 11.3,
      "eps": null,
      "eps_estimate": -0.21,
      "surprise_pct": null,
@@ -105,7 +109,7 @@
     {
      "symbol": "DCI",
      "name": "Donaldson Company",
-     "market_cap_b": 9.8,
+     "market_cap_b": 9.9,
      "eps": null,
      "eps_estimate": 0.97,
      "surprise_pct": null,
@@ -121,7 +125,7 @@
     {
      "symbol": "DSGX",
      "name": "The Descartes Systems Group",
-     "market_cap_b": 7.8,
+     "market_cap_b": 7.9,
      "eps": null,
      "eps_estimate": 0.61,
      "surprise_pct": null,
@@ -133,6 +137,22 @@
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DSGX&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "VFS",
+     "name": "VinFast Auto",
+     "market_cap_b": 6.5,
+     "eps": null,
+     "eps_estimate": null,
+     "surprise_pct": null,
+     "timing": "time-pre-market",
+     "bullets": [
+      "Scheduled to report before the open.",
+      "Results aren't posted in our data yet.",
+      "Covers the quarter ending Sep 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=VFS&type=8-K&dateb=&owner=include&count=10"
     },
     {
      "symbol": "M",
@@ -149,56 +169,25 @@
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=M&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "VFS",
-     "name": "VinFast Auto",
-     "market_cap_b": 6.3,
-     "eps": null,
-     "eps_estimate": null,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
-     "bullets": [
-      "Scheduled to report before the open.",
-      "Results aren't posted in our data yet.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=VFS&type=8-K&dateb=&owner=include&count=10"
     }
    ]
   },
   {
    "date": "2026-12-01",
-   "reported_total": 25,
+   "reported_total": 24,
    "top": [
-    {
-     "symbol": "BHP",
-     "name": "BHP Group Limited",
-     "market_cap_b": 186.1,
-     "eps": null,
-     "eps_estimate": null,
-     "surprise_pct": null,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Results aren't posted in our data yet.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BHP&type=8-K&dateb=&owner=include&count=10"
-    },
     {
      "symbol": "MRVL",
      "name": "Marvell Technology",
-     "market_cap_b": 127.1,
-     "eps": 0.62,
+     "market_cap_b": 134.8,
+     "eps": 0.85,
      "eps_estimate": 0.79,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 7.59,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $0.62 versus $0.79 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $0.85 versus $0.79 expected, so the company beat estimates by 7.6%.",
+      "Stock moved +6.0% on Dec 1.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -207,14 +196,14 @@
     {
      "symbol": "OKTA",
      "name": "Okta",
-     "market_cap_b": 37.8,
-     "eps": 0.31,
+     "market_cap_b": 36.1,
+     "eps": 0.7,
      "eps_estimate": 0.43,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 62.79,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $0.31 versus $0.43 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $0.70 versus $0.43 expected, so the company beat estimates by 62.8%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -223,14 +212,14 @@
     {
      "symbol": "NTAP",
      "name": "NetApp",
-     "market_cap_b": 33.2,
-     "eps": 1.63,
+     "market_cap_b": 35.3,
+     "eps": 2.35,
      "eps_estimate": 2.14,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 9.81,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $1.63 versus $2.14 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $2.35 versus $2.14 expected, so the company beat estimates by 9.8%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -239,14 +228,14 @@
     {
      "symbol": "CPRT",
      "name": "Copart",
-     "market_cap_b": 29.6,
-     "eps": 0.41,
+     "market_cap_b": 28.0,
+     "eps": 0.37,
      "eps_estimate": 0.4,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
+     "surprise_pct": -7.5,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported before the open.",
-      "Earnings per share were $0.41 versus $0.40 expected, so the company beat estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $0.37 versus $0.40 expected, so the company missed estimates by 7.5%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -255,14 +244,14 @@
     {
      "symbol": "MDB",
      "name": "MongoDB",
-     "market_cap_b": 26.4,
-     "eps": -0.08,
+     "market_cap_b": 27.1,
+     "eps": 0.51,
      "eps_estimate": 0.08,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 537.5,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $-0.08 versus $0.08 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $0.51 versus $0.08 expected, so the company beat estimates by 537.5%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -272,13 +261,14 @@
      "symbol": "TCOM",
      "name": "Trip.com Group Limited",
      "market_cap_b": 26.0,
-     "eps": 3.76,
+     "eps": 1.17,
      "eps_estimate": 1.07,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 9.35,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $3.76 versus $1.07 expected, so the company beat estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $1.17 versus $1.07 expected, so the company beat estimates by 9.3%.",
+      "Stock moved +0.2% on Dec 1.",
       "Covers the quarter ending Sep 2026."
      ],
      "ai_summary": null,
@@ -287,50 +277,66 @@
     {
      "symbol": "CRDO",
      "name": "Credo Technology Group Holding",
-     "market_cap_b": 22.6,
-     "eps": 0.44,
+     "market_cap_b": 22.0,
+     "eps": 0.86,
      "eps_estimate": 1.03,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": -16.5,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $0.44 versus $1.03 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $0.86 versus $1.03 expected, so the company missed estimates by 16.5%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CRDO&type=8-K&dateb=&owner=include&count=10"
     },
     {
+     "symbol": "GTLB",
+     "name": "GitLab",
+     "market_cap_b": 7.9,
+     "eps": -0.1,
+     "eps_estimate": -0.09,
+     "surprise_pct": -11.11,
+     "timing": "time-not-supplied",
+     "bullets": [
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.10 versus $-0.09 expected, so the company missed estimates by 11.1%.",
+      "Covers the quarter ending Oct 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GTLB&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
      "symbol": "HQY",
      "name": "HealthEquity",
      "market_cap_b": 7.8,
-     "eps": 0.82,
+     "eps": 1.1,
      "eps_estimate": 0.96,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 14.58,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $0.82 versus $0.96 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $1.10 versus $0.96 expected, so the company beat estimates by 14.6%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HQY&type=8-K&dateb=&owner=include&count=10"
     },
     {
-     "symbol": "GTLB",
-     "name": "GitLab",
-     "market_cap_b": 7.7,
-     "eps": 0.0,
-     "eps_estimate": -0.09,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "symbol": "NIO",
+     "name": "NIO",
+     "market_cap_b": 6.7,
+     "eps": -0.01,
+     "eps_estimate": -0.03,
+     "surprise_pct": 66.67,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $0.00 versus $-0.09 expected, so the company beat estimates.",
-      "Covers the quarter ending Oct 2026."
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.01 versus $-0.03 expected, so the company beat estimates by 66.7%.",
+      "Covers the quarter ending Sep 2026."
      ],
      "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GTLB&type=8-K&dateb=&owner=include&count=10"
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NIO&type=8-K&dateb=&owner=include&count=10"
     }
    ]
   },
@@ -341,7 +347,7 @@
     {
      "symbol": "RBRK",
      "name": "Rubrik",
-     "market_cap_b": 24.2,
+     "market_cap_b": 20.9,
      "eps": -0.21,
      "eps_estimate": -0.38,
      "surprise_pct": 44.74,
@@ -357,7 +363,7 @@
     {
      "symbol": "CHA",
      "name": "Chagee Holdings Limited",
-     "market_cap_b": 2.1,
+     "market_cap_b": 2.2,
      "eps": 0.38,
      "eps_estimate": 0.33,
      "surprise_pct": 15.15,

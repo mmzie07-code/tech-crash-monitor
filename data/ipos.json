@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:22:19.573275Z",
+ "generated": "2026-12-02T17:46:25.893036Z",
  "asof": "2026-12-02",
  "priced": [
   {
@@ -14,9 +14,9 @@
    "lockup": "2027-05-18",
    "perf": {
     "first_day_pct": 17.1,
-    "now_pct": 33.4,
-    "last": 110.76,
-    "last_date": "2026-12-01",
+    "now_pct": 31.5,
+    "last": 109.12,
+    "last_date": "2026-12-02",
     "first_trade": "2026-11-19"
    }
   },
@@ -32,9 +32,9 @@
    "lockup": "2027-05-12",
    "perf": {
     "first_day_pct": 67.6,
-    "now_pct": 86.6,
-    "last": 31.73,
-    "last_date": "2026-12-01",
+    "now_pct": 85.0,
+    "last": 31.45,
+    "last_date": "2026-12-02",
     "first_trade": "2026-11-13"
    }
   },
@@ -50,9 +50,9 @@
    "lockup": "2027-05-12",
    "perf": {
     "first_day_pct": -3.5,
-    "now_pct": -27.1,
-    "last": 3.1,
-    "last_date": "2026-12-01",
+    "now_pct": -30.1,
+    "last": 2.97,
+    "last_date": "2026-12-02",
     "first_trade": "2026-11-13"
    }
   },
@@ -68,9 +68,9 @@
    "lockup": "2027-05-12",
    "perf": {
     "first_day_pct": -8.3,
-    "now_pct": -0.7,
-    "last": 17.87,
-    "last_date": "2026-12-01",
+    "now_pct": -1.6,
+    "last": 17.72,
+    "last_date": "2026-12-02",
     "first_trade": "2026-11-13"
    }
   },
@@ -86,9 +86,9 @@
    "lockup": "2027-05-01",
    "perf": {
     "first_day_pct": 8.0,
-    "now_pct": 0.1,
-    "last": 10.01,
-    "last_date": "2026-12-01",
+    "now_pct": 0.7,
+    "last": 10.07,
+    "last_date": "2026-12-02",
     "first_trade": "2026-11-02"
    }
   },
@@ -104,9 +104,9 @@
    "lockup": "2027-04-28",
    "perf": {
     "first_day_pct": -6.3,
-    "now_pct": 0.8,
-    "last": 16.12,
-    "last_date": "2026-12-01",
+    "now_pct": 1.3,
+    "last": 16.2,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-30"
    }
   },
@@ -122,9 +122,9 @@
    "lockup": "2027-04-28",
    "perf": {
     "first_day_pct": -0.7,
-    "now_pct": -9.8,
-    "last": 13.53,
-    "last_date": "2026-12-01",
+    "now_pct": -15.0,
+    "last": 12.75,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-30"
    }
   },
@@ -174,9 +174,9 @@
    "lockup": "2027-04-21",
    "perf": {
     "first_day_pct": 66.7,
-    "now_pct": 89.8,
-    "last": 34.16,
-    "last_date": "2026-12-01",
+    "now_pct": 101.3,
+    "last": 36.24,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-23"
    }
   },
@@ -204,9 +204,9 @@
    "lockup": "2027-04-14",
    "perf": {
     "first_day_pct": 24.4,
-    "now_pct": 46.8,
-    "last": 26.43,
-    "last_date": "2026-12-01",
+    "now_pct": 43.5,
+    "last": 25.83,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-16"
    }
   },
@@ -233,9 +233,9 @@
    "lockup": "2027-04-13",
    "perf": {
     "first_day_pct": 3.8,
-    "now_pct": 23.8,
-    "last": 5.26,
-    "last_date": "2026-12-01",
+    "now_pct": 36.5,
+    "last": 5.8,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-15"
    }
   },
@@ -251,9 +251,9 @@
    "lockup": "2027-04-13",
    "perf": {
     "first_day_pct": 18.2,
-    "now_pct": 18.7,
-    "last": 18.99,
-    "last_date": "2026-12-01",
+    "now_pct": 16.3,
+    "last": 18.61,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-15"
    }
   },
@@ -280,9 +280,9 @@
    "lockup": "2027-04-07",
    "perf": {
     "first_day_pct": -12.3,
-    "now_pct": 0.0,
-    "last": 12.0,
-    "last_date": "2026-12-01",
+    "now_pct": -0.1,
+    "last": 11.99,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-09"
    }
   },
@@ -298,9 +298,9 @@
    "lockup": "2027-04-07",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": 5.6,
-    "last": 14.79,
-    "last_date": "2026-12-01",
+    "now_pct": 8.0,
+    "last": 15.11,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-09"
    }
   },
@@ -356,9 +356,9 @@
    "lockup": "2027-03-29",
    "perf": {
     "first_day_pct": -8.9,
-    "now_pct": -34.0,
-    "last": 11.88,
-    "last_date": "2026-12-01",
+    "now_pct": -36.8,
+    "last": 11.38,
+    "last_date": "2026-12-02",
     "first_trade": "2026-10-06"
    }
   },
@@ -386,9 +386,9 @@
    "lockup": "2027-03-24",
    "perf": {
     "first_day_pct": 13.8,
-    "now_pct": -14.4,
-    "last": 14.55,
-    "last_date": "2026-12-01",
+    "now_pct": -15.1,
+    "last": 14.44,
+    "last_date": "2026-12-02",
     "first_trade": "2026-09-25"
    }
   },
@@ -426,9 +426,9 @@
    "lockup": "2027-03-17",
    "perf": {
     "first_day_pct": -2.8,
-    "now_pct": -15.4,
-    "last": 10.15,
-    "last_date": "2026-12-01",
+    "now_pct": -13.4,
+    "last": 10.39,
+    "last_date": "2026-12-02",
     "first_trade": "2026-09-18"
    }
   },
@@ -444,9 +444,9 @@
    "lockup": "2027-03-17",
    "perf": {
     "first_day_pct": -11.7,
-    "now_pct": -38.2,
-    "last": 9.27,
-    "last_date": "2026-12-01",
+    "now_pct": -33.1,
+    "last": 10.03,
+    "last_date": "2026-12-02",
     "first_trade": "2026-09-18"
    }
   },
@@ -575,9 +575,9 @@
    "lockup": "2027-02-15",
    "perf": {
     "first_day_pct": -14.2,
-    "now_pct": -17.7,
-    "last": 14.4,
-    "last_date": "2026-12-01",
+    "now_pct": -16.0,
+    "last": 14.7,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-19"
    }
   },
@@ -626,9 +626,9 @@
    "lockup": "2027-02-08",
    "perf": {
     "first_day_pct": 11.4,
-    "now_pct": -39.2,
-    "last": 13.37,
-    "last_date": "2026-12-01",
+    "now_pct": -39.7,
+    "last": 13.27,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-12"
    }
   },
@@ -644,9 +644,9 @@
    "lockup": "2027-02-08",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": 8.4,
-    "last": 14.09,
-    "last_date": "2026-12-01",
+    "now_pct": 15.5,
+    "last": 15.02,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-12"
    }
   },
@@ -662,9 +662,9 @@
    "lockup": "2027-02-08",
    "perf": {
     "first_day_pct": -38.6,
-    "now_pct": -91.2,
-    "last": 0.44,
-    "last_date": "2026-12-01",
+    "now_pct": -91.3,
+    "last": 0.43,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-12"
    }
   },
@@ -680,9 +680,9 @@
    "lockup": "2027-02-03",
    "perf": {
     "first_day_pct": -12.5,
-    "now_pct": 3.8,
-    "last": 8.3,
-    "last_date": "2026-12-01",
+    "now_pct": 6.2,
+    "last": 8.5,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-07"
    }
   },
@@ -698,9 +698,9 @@
    "lockup": "2027-02-03",
    "perf": {
     "first_day_pct": 1.4,
-    "now_pct": -27.2,
-    "last": 13.1,
-    "last_date": "2026-12-01",
+    "now_pct": -26.9,
+    "last": 13.15,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-07"
    }
   },
@@ -716,9 +716,9 @@
    "lockup": "2027-02-03",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": -4.3,
-    "last": 15.32,
-    "last_date": "2026-12-01",
+    "now_pct": 3.1,
+    "last": 16.5,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-07"
    }
   },
@@ -756,9 +756,9 @@
    "lockup": "2027-02-02",
    "perf": {
     "first_day_pct": 65.6,
-    "now_pct": 39.2,
-    "last": 25.05,
-    "last_date": "2026-12-01",
+    "now_pct": 45.1,
+    "last": 26.12,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-06"
    }
   },
@@ -785,9 +785,9 @@
    "lockup": "2027-02-01",
    "perf": {
     "first_day_pct": 28.8,
-    "now_pct": 1.0,
-    "last": 17.17,
-    "last_date": "2026-12-01",
+    "now_pct": 3.9,
+    "last": 17.67,
+    "last_date": "2026-12-02",
     "first_trade": "2026-08-05"
    }
   },
@@ -825,9 +825,9 @@
    "lockup": "2027-01-27",
    "perf": {
     "first_day_pct": 56.2,
-    "now_pct": 10.1,
-    "last": 17.61,
-    "last_date": "2026-12-01",
+    "now_pct": 17.7,
+    "last": 18.83,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-31"
    }
   },
@@ -865,9 +865,9 @@
    "lockup": "2027-01-26",
    "perf": {
     "first_day_pct": -6.0,
-    "now_pct": -22.4,
-    "last": 17.85,
-    "last_date": "2026-12-01",
+    "now_pct": -17.7,
+    "last": 18.94,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-30"
    }
   },
@@ -895,9 +895,9 @@
    "lockup": "2027-01-26",
    "perf": {
     "first_day_pct": 0.5,
-    "now_pct": 28.5,
-    "last": 19.28,
-    "last_date": "2026-12-01",
+    "now_pct": 24.3,
+    "last": 18.64,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-30"
    }
   },
@@ -913,9 +913,9 @@
    "lockup": "2027-01-25",
    "perf": {
     "first_day_pct": 2.6,
-    "now_pct": 47.0,
-    "last": 7.35,
-    "last_date": "2026-12-01",
+    "now_pct": 80.0,
+    "last": 9.0,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-29"
    }
   },
@@ -954,9 +954,9 @@
    "lockup": "2027-01-20",
    "perf": {
     "first_day_pct": 26.5,
-    "now_pct": 0.4,
-    "last": 15.06,
-    "last_date": "2026-12-01",
+    "now_pct": 9.5,
+    "last": 16.43,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-27"
    }
   },
@@ -1027,9 +1027,9 @@
    "lockup": "2027-01-12",
    "perf": {
     "first_day_pct": -1.6,
-    "now_pct": -20.5,
-    "last": 16.69,
-    "last_date": "2026-12-01",
+    "now_pct": -20.1,
+    "last": 16.78,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-16"
    }
   },
@@ -1057,9 +1057,9 @@
    "lockup": "2027-01-12",
    "perf": {
     "first_day_pct": -18.0,
-    "now_pct": -46.3,
-    "last": 8.05,
-    "last_date": "2026-12-01",
+    "now_pct": -47.4,
+    "last": 7.89,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-16"
    }
   },
@@ -1108,9 +1108,9 @@
    "lockup": "2027-01-06",
    "perf": {
     "first_day_pct": 12.8,
-    "now_pct": -10.1,
-    "last": 133.98,
-    "last_date": "2026-12-01",
+    "now_pct": -10.5,
+    "last": 133.39,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-10"
    }
   },
@@ -1192,9 +1192,9 @@
    "lockup": "2026-12-28",
    "perf": {
     "first_day_pct": 4.0,
-    "now_pct": -19.2,
-    "last": 20.2,
-    "last_date": "2026-12-01",
+    "now_pct": -16.8,
+    "last": 20.8,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-01"
    }
   },
@@ -1210,9 +1210,9 @@
    "lockup": "2026-12-28",
    "perf": {
     "first_day_pct": 10.7,
-    "now_pct": -60.3,
-    "last": 6.35,
-    "last_date": "2026-12-01",
+    "now_pct": -59.7,
+    "last": 6.45,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-01"
    }
   },
@@ -1228,9 +1228,9 @@
    "lockup": "2026-12-28",
    "perf": {
     "first_day_pct": 39.7,
-    "now_pct": 55.9,
-    "last": 45.21,
-    "last_date": "2026-12-01",
+    "now_pct": 44.0,
+    "last": 41.76,
+    "last_date": "2026-12-02",
     "first_trade": "2026-07-01"
    }
   },
@@ -1268,9 +1268,9 @@
    "lockup": "2026-12-23",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": -11.9,
-    "last": 10.57,
-    "last_date": "2026-12-01",
+    "now_pct": -14.9,
+    "last": 10.21,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-26"
    }
   },
@@ -1319,9 +1319,9 @@
    "lockup": "2026-12-22",
    "perf": {
     "first_day_pct": 42.1,
-    "now_pct": 10.5,
-    "last": 36.46,
-    "last_date": "2026-12-01",
+    "now_pct": 13.3,
+    "last": 37.38,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-25"
    }
   },
@@ -1337,9 +1337,9 @@
    "lockup": "2026-12-22",
    "perf": {
     "first_day_pct": -46.7,
-    "now_pct": -88.6,
-    "last": 1.94,
-    "last_date": "2026-12-01",
+    "now_pct": -86.9,
+    "last": 2.22,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-25"
    }
   },
@@ -1366,9 +1366,9 @@
    "lockup": "2026-12-15",
    "perf": {
     "first_day_pct": 0.8,
-    "now_pct": 6.1,
-    "last": 13.26,
-    "last_date": "2026-12-01",
+    "now_pct": 6.3,
+    "last": 13.29,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-18"
    }
   },
@@ -1384,9 +1384,9 @@
    "lockup": "2026-12-15",
    "perf": {
     "first_day_pct": 37.5,
-    "now_pct": -21.8,
-    "last": 12.51,
-    "last_date": "2026-12-01",
+    "now_pct": -20.4,
+    "last": 12.74,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-18"
    }
   },
@@ -1424,9 +1424,9 @@
    "lockup": "2026-12-15",
    "perf": {
     "first_day_pct": -9.0,
-    "now_pct": -76.6,
-    "last": 3.74,
-    "last_date": "2026-12-01",
+    "now_pct": -75.8,
+    "last": 3.87,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-18"
    }
   },
@@ -1464,9 +1464,9 @@
    "lockup": "2026-12-09",
    "perf": {
     "first_day_pct": 19.2,
-    "now_pct": 1.9,
-    "last": 137.5,
-    "last_date": "2026-12-01",
+    "now_pct": 2.4,
+    "last": 138.27,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-12"
    }
   },
@@ -1482,9 +1482,9 @@
    "lockup": "2026-12-08",
    "perf": {
     "first_day_pct": 0.6,
-    "now_pct": -0.9,
-    "last": 17.83,
-    "last_date": "2026-12-01",
+    "now_pct": -0.1,
+    "last": 17.98,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-11"
    }
   },
@@ -1511,9 +1511,9 @@
    "lockup": "2026-12-07",
    "perf": {
     "first_day_pct": -12.8,
-    "now_pct": -69.3,
-    "last": 6.61,
-    "last_date": "2026-12-01",
+    "now_pct": -65.0,
+    "last": 7.53,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-10"
    }
   },
@@ -1529,9 +1529,9 @@
    "lockup": "2026-12-07",
    "perf": {
     "first_day_pct": 58.0,
-    "now_pct": 83.5,
-    "last": 36.71,
-    "last_date": "2026-12-01",
+    "now_pct": 100.0,
+    "last": 39.99,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-10"
    }
   },
@@ -1558,9 +1558,9 @@
    "lockup": "2026-12-06",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": 0.5,
-    "last": 26.14,
-    "last_date": "2026-12-01",
+    "now_pct": 2.9,
+    "last": 26.75,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-09"
    }
   },
@@ -1587,9 +1587,9 @@
    "lockup": "2026-12-06",
    "perf": {
     "first_day_pct": 0.1,
-    "now_pct": 16.9,
-    "last": 12.86,
-    "last_date": "2026-12-01",
+    "now_pct": 19.4,
+    "last": 13.13,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-09"
    }
   },
@@ -1638,9 +1638,9 @@
    "lockup": "2026-12-01",
    "perf": {
     "first_day_pct": 23.7,
-    "now_pct": 4.2,
-    "last": 23.97,
-    "last_date": "2026-12-01",
+    "now_pct": 15.7,
+    "last": 26.61,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-04"
    }
   },
@@ -1656,9 +1656,9 @@
    "lockup": "2026-12-01",
    "perf": {
     "first_day_pct": 27.0,
-    "now_pct": -2.3,
-    "last": 13.19,
-    "last_date": "2026-12-01",
+    "now_pct": 1.2,
+    "last": 13.66,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-04"
    }
   },
@@ -1685,9 +1685,9 @@
    "lockup": "2026-12-01",
    "perf": {
     "first_day_pct": 0.6,
-    "now_pct": -34.7,
-    "last": 39.21,
-    "last_date": "2026-12-01",
+    "now_pct": -33.0,
+    "last": 40.22,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-04"
    }
   },
@@ -1703,9 +1703,9 @@
    "lockup": "2026-12-01",
    "perf": {
     "first_day_pct": 24.9,
-    "now_pct": -43.7,
-    "last": 15.19,
-    "last_date": "2026-12-01",
+    "now_pct": -42.6,
+    "last": 15.48,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-08"
    }
   },
@@ -1721,9 +1721,9 @@
    "lockup": "2026-11-30",
    "perf": {
     "first_day_pct": -4.9,
-    "now_pct": -55.9,
-    "last": 8.83,
-    "last_date": "2026-12-01",
+    "now_pct": -57.4,
+    "last": 8.52,
+    "last_date": "2026-12-02",
     "first_trade": "2026-06-03"
    }
   },
@@ -1783,7 +1783,28 @@
    "lockup": "2026-11-23"
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "sym": "FBLLU",
+   "name": "Football Manager SPAC Inc.",
+   "exchange": "NASDAQ Global",
+   "price": "10.00",
+   "shares": 10000000.0,
+   "amount": 115000000.0,
+   "date": "2026-12-04",
+   "spac": true
+  },
+  {
+   "sym": "RACV",
+   "name": "Research Alliance Corp V",
+   "exchange": "NASDAQ Capital",
+   "price": "10.00",
+   "shares": 6200000.0,
+   "amount": 62000000.0,
+   "date": "2026-12-02",
+   "spac": true
+  }
+ ],
  "filed": [
   {
    "sym": "SSECU",
@@ -2066,7 +2087,7 @@
    "spac": true
   }
  ],
- "withdrawn_30d": 11,
+ "withdrawn_30d": 12,
  "stats": {
   "window_days": 190,
   "priced": 64,
@@ -2074,7 +2095,7 @@
   "traded": 55,
   "raised": 201460287635.0,
   "median_first_day": 0.8,
-  "below_offer": 29
+  "below_offer": 28
  },
  "disclaimer": "Facts from Nasdaq's public IPO calendar and Yahoo Finance prices. Educational only; not investment advice."
 }

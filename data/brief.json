@@ -1,40 +1,41 @@
 {
- "date": "2026-11-30",
- "generated": "2026-12-01T11:06:23.335015Z",
- "headline": "US stocks finished higher. The S&P 500 rose 0.65%, with 5 of 11 sectors up.",
+ "date": "2026-12-02",
+ "generated": "2026-12-02T17:59:04.293749Z",
+ "headline": "US stocks finished little changed. The S&P 500 rose 0.04%, with 8 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: +0.65% today, -4.87% this month, +7.09% this year",
-    "Dow Jones: +0.10% today, -2.90% this month, +5.05% this year",
-    "Nasdaq Composite: +1.45% today, -6.51% this month, +5.35% this year",
-    "Russell 2000: +0.03% today, -3.78% this month, +9.69% this year"
+    "S&P 500: +0.04% today, -1.78% this month, +8.00% this year",
+    "Dow Jones: +0.77% today, -1.26% this month, +6.09% this year",
+    "Nasdaq Composite: -0.54% today, -1.98% this month, +6.15% this year",
+    "Russell 2000: +0.48% today, -0.95% this month, +10.81% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Communication +1.66%, Technology +1.06%, Energy +0.89%",
-    "Lagging: Consumer Staples -1.59%, Real Estate -1.02%, Materials -0.59%",
-    "5 of 11 sectors rose."
+    "Leading: Health Care +1.93%, Utilities +1.54%, Energy +1.30%",
+    "Lagging: Technology -1.11%, Communication -0.31%, Materials -0.17%",
+    "8 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 21.35 (-2.78% today)",
-    "10-year Treasury yield: 4.92% (-0.01 pts today)",
-    "US dollar index: 104.17 (-0.21% today)",
-    "Crude oil: 83.31 (+1.10% today)",
-    "Gold: 3,672.70 (+0.19% today)",
-    "Bitcoin: 60,954.61 (+2.38% today)"
+    "VIX (fear gauge): 18.84 (-2.18% today)",
+    "10-year Treasury yield: 5.08% (+0.02 pts today)",
+    "US dollar index: 104.87 (+0.14% today)",
+    "Crude oil: 86.74 (+0.38% today)",
+    "Gold: 3,668.90 (+1.14% today)",
+    "Bitcoin: 59,688.84 (+0.11% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "A 3.2-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Gold moved +1.14%. Investors often buy gold when they are worried about inflation or turmoil.",
+    "A 3.0-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
@@ -49,60 +50,60 @@
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 62 out of 100 (Caution; higher is better) (+24 from 38 on 2026-11-27).",
-    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown; Insider selling.",
+    "Market health score 75 out of 100 (Caution; higher is better) (+13 from 62 on 2026-11-30).",
+    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
   }
  ],
  "headlines": [
   {
-   "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+   "title": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-   "published": "Tue, 01 Dec 2026 10:00:01"
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "published": "Wed, 02 Dec 2026 17:44:52"
   },
   {
-   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+   "title": "Lutnick will sit for \u2018transcribed interview\u2019 about Nvidia before Senate banking on Dec. 17",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-   "published": "Tue, 01 Dec 2026 08:30:14"
+   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "published": "Wed, 02 Dec 2026 17:26:38"
   },
   {
-   "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
-   "published": "Tue, 01 Dec 2026 11:00:01"
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "published": "Wed, 02 Dec 2026 16:56:56"
   },
   {
-   "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+   "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
-   "published": "Tue, 01 Dec 2026 05:50:51"
+   "link": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+   "published": "Wed, 02 Dec 2026 17:35:12"
   },
   {
-   "title": "Stocks are caught in a \u2018Fed put\u2019 trap. Why the S&P 500\u2019s rally may stall at 7,500.",
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-   "published": "Tue, 01 Dec 2026 10:50:00"
+   "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "published": "Wed, 02 Dec 2026 17:47:00"
   },
   {
-   "title": "\u2018We lawyered up\u2019: My sister emptied my parents\u2019 $1.8 million estate. Here\u2019s how she did it.",
+   "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "published": "Tue, 01 Dec 2026 10:15:00"
+   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "published": "Wed, 02 Dec 2026 17:29:00"
   },
   {
-   "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+   "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-   "published": "Tue, 01 Dec 2026 10:03:00"
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "published": "Wed, 02 Dec 2026 16:15:00"
   },
   {
-   "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "published": "Mon, 30 Nov 2026 22:30:00"
+   "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+   "published": "Wed, 02 Dec 2026 16:00:00"
   }
  ],
  "summary": null,
