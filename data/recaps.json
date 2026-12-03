@@ -1,7 +1,107 @@
 {
- "generated": "2026-12-02T17:46:52.642419Z",
+ "generated": "2026-12-03T15:21:01.628744Z",
  "ai_analysis_enabled": false,
  "recaps": [
+  {
+   "headline": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025.",
+   "bullets": [
+    "County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.",
+    "Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025.",
+    "County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS."
+   ],
+   "changes": null,
+   "lesson": 3,
+   "context": [
+    "Headline economic numbers matter most when they differ from what analysts expected. We don't have consensus forecasts, so judge the market reaction below as a guide to whether this was a surprise."
+   ],
+   "sources": [
+    {
+     "label": "BEA release",
+     "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+    }
+   ],
+   "reaction": [
+    {
+     "name": "S&P 500",
+     "move": -0.09,
+     "unit": "pct",
+     "symbol": "^GSPC"
+    },
+    {
+     "name": "Nasdaq",
+     "move": -0.7,
+     "unit": "pct",
+     "symbol": "^IXIC"
+    },
+    {
+     "name": "Dow",
+     "move": 0.69,
+     "unit": "pct",
+     "symbol": "^DJI"
+    },
+    {
+     "name": "Russell 2000",
+     "move": 0.5,
+     "unit": "pct",
+     "symbol": "^RUT"
+    },
+    {
+     "name": "10-year yield",
+     "move": 0.02,
+     "unit": "pts",
+     "symbol": "^TNX"
+    },
+    {
+     "name": "US dollar",
+     "move": 0.13,
+     "unit": "pct",
+     "symbol": "DX-Y.NYB"
+    },
+    {
+     "name": "VIX (fear gauge)",
+     "move": -2.39,
+     "unit": "pct",
+     "symbol": "^VIX"
+    },
+    {
+     "name": "Gold",
+     "move": 1.2,
+     "unit": "pct",
+     "symbol": "GC=F"
+    },
+    {
+     "name": "Oil",
+     "move": 0.25,
+     "unit": "pct",
+     "symbol": "CL=F"
+    },
+    {
+     "name": "Bitcoin",
+     "move": -0.08,
+     "unit": "pct",
+     "symbol": "BTC-USD"
+    }
+   ],
+   "sectors": {
+    "best": {
+     "name": "Health Care",
+     "move": 2.16
+    },
+    "worst": {
+     "name": "Communication Services",
+     "move": -1.27
+    }
+   },
+   "id": "2026-12-02-data-gdp-third-estimate-revised-economic-growth",
+   "date": "2026-12-02",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "GDP third estimate: revised economic growth",
+   "status": "final",
+   "ai_analysis": null,
+   "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "generated": "2026-12-03T15:21:03.728012Z"
+  },
   {
    "headline": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September).",
    "bullets": [

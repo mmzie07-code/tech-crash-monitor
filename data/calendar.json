@@ -1,82 +1,8 @@
 {
- "generated": "2026-12-02T17:46:45.689374Z",
- "today": "2026-12-02",
+ "generated": "2026-12-03T15:20:54.071918Z",
+ "today": "2026-12-03",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-02-data-gdp-third-estimate-revised-economic-growth",
-   "date": "2026-12-02",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "GDP third estimate: revised economic growth",
-   "importance": "medium",
-   "why": "A US government economic release.",
-   "extra": {
-    "bea_key": "gdp by county and personal income by cou"
-   },
-   "source": "BEA",
-   "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
-  },
-  {
-   "id": "2026-12-02-earnings-salesforce-crm-reports-earnings",
-   "date": "2026-12-02",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Salesforce (CRM) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.41.",
-   "extra": {
-    "market_cap_b": 160,
-    "eps_forecast": "$2.41"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-02-earnings-bank-of-montreal-bmo-reports-earnings",
-   "date": "2026-12-02",
-   "time": "Before open",
-   "kind": "earnings",
-   "title": "Bank Of Montreal (BMO) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.66.",
-   "extra": {
-    "market_cap_b": 109,
-    "eps_forecast": "$2.66"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-02-earnings-snowflake-snow-reports-earnings",
-   "date": "2026-12-02",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Snowflake (SNOW) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of ($0.32).",
-   "extra": {
-    "market_cap_b": 106,
-    "eps_forecast": "($0.32)"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-02-earnings-bank-of-nova-scotia-the-bns-reports-earnings",
-   "date": "2026-12-02",
-   "time": "Before open",
-   "kind": "earnings",
-   "title": "Bank of Nova Scotia (The) (BNS) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.54.",
-   "extra": {
-    "market_cap_b": 103,
-    "eps_forecast": "$1.54"
-   },
-   "source": "",
-   "link": null
-  },
   {
    "id": "2026-12-03-earnings-royal-bank-of-canada-ry-reports-earnings",
    "date": "2026-12-03",
@@ -219,10 +145,10 @@
    "kind": "earnings",
    "title": "AutoZone (AZO) reports earnings",
    "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $36.04.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $36.06.",
    "extra": {
     "market_cap_b": 52,
-    "eps_forecast": "$36.04"
+    "eps_forecast": "$36.06"
    },
    "source": "",
    "link": null
