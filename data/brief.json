@@ -1,41 +1,43 @@
 {
- "date": "2026-12-02",
- "generated": "2026-12-02T17:59:04.293749Z",
- "headline": "US stocks finished little changed. The S&P 500 rose 0.04%, with 8 of 11 sectors up.",
+ "date": "2026-12-03",
+ "generated": "2026-12-03T22:05:25.758306Z",
+ "headline": "US stocks finished little changed. The S&P 500 rose 0.06%, with 6 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: +0.04% today, -1.78% this month, +8.00% this year",
-    "Dow Jones: +0.77% today, -1.26% this month, +6.09% this year",
-    "Nasdaq Composite: -0.54% today, -1.98% this month, +6.15% this year",
-    "Russell 2000: +0.48% today, -0.95% this month, +10.81% this year"
+    "S&P 500: +0.06% today, -2.15% this month, +7.98% this year",
+    "Dow Jones: -0.20% today, -1.22% this month, +5.73% this year",
+    "Nasdaq Composite: +0.34% today, -2.36% this month, +6.62% this year",
+    "Russell 2000: -0.15% today, -1.26% this month, +10.72% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Health Care +1.93%, Utilities +1.54%, Energy +1.30%",
-    "Lagging: Technology -1.11%, Communication -0.31%, Materials -0.17%",
-    "8 of 11 sectors rose."
+    "Leading: Technology +1.83%, Materials +1.24%, Industrials +0.83%",
+    "Lagging: Communication -1.75%, Energy -1.29%, Financials -1.08%",
+    "6 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 18.84 (-2.18% today)",
-    "10-year Treasury yield: 5.08% (+0.02 pts today)",
-    "US dollar index: 104.87 (+0.14% today)",
-    "Crude oil: 86.74 (+0.38% today)",
-    "Gold: 3,668.90 (+1.14% today)",
-    "Bitcoin: 59,688.84 (+0.11% today)"
+    "VIX (fear gauge): 18.63 (+1.36% today)",
+    "10-year Treasury yield: 5.08% (-0.00 pts today)",
+    "US dollar index: 105.08 (+0.23% today)",
+    "Crude oil: 84.26 (-3.14% today)",
+    "Gold: 3,769.50 (+2.45% today)",
+    "Bitcoin: 52,057.89 (-11.57% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Gold moved +1.14%. Investors often buy gold when they are worried about inflation or turmoil.",
-    "A 3.0-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Oil -3.14% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "Gold moved +2.45%. Investors often buy gold when they are worried about inflation or turmoil.",
+    "Bitcoin moved -11.57%, showing appetite (or lack of it) for speculative assets.",
+    "A 3.6-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
@@ -48,9 +50,15 @@
    ]
   },
   {
+   "title": "Just happened",
+   "bullets": [
+    "GDP third estimate: revised economic growth: Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025."
+   ]
+  },
+  {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (+13 from 62 on 2026-11-30).",
+    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-02).",
     "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
@@ -58,52 +66,52 @@
  ],
  "headlines": [
   {
-   "title": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
+   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "published": "Wed, 02 Dec 2026 17:44:52"
+   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "published": "Thu, 03 Dec 2026 21:59:18"
   },
   {
-   "title": "Lutnick will sit for \u2018transcribed interview\u2019 about Nvidia before Senate banking on Dec. 17",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "published": "Wed, 02 Dec 2026 17:26:38"
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "published": "Thu, 03 Dec 2026 21:13:49"
   },
   {
-   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "published": "Wed, 02 Dec 2026 16:56:56"
+   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "published": "Thu, 03 Dec 2026 20:49:14"
   },
   {
-   "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-   "published": "Wed, 02 Dec 2026 17:35:12"
+   "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+   "published": "Thu, 03 Dec 2026 21:37:14"
   },
   {
-   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+   "title": "Anthropic shares reach a new high as cybersecurity fears spike",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-   "published": "Wed, 02 Dec 2026 17:47:00"
+   "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+   "published": "Thu, 03 Dec 2026 21:39:00"
   },
   {
-   "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+   "title": "Micron\u2019s stock is now a \u2018buy\u2019 \u2014 and more of Goldman Sachs\u2019s new calls on the chip sector",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "published": "Wed, 02 Dec 2026 17:29:00"
+   "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+   "published": "Thu, 03 Dec 2026 21:33:00"
   },
   {
-   "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "title": "Belief in \u2018buying the dip\u2019 is near an all-time high. Why that\u2019s a warning sign for stocks.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "published": "Wed, 02 Dec 2026 16:15:00"
+   "link": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+   "published": "Thu, 03 Dec 2026 21:29:00"
   },
   {
-   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+   "title": "Congress is fired up about Nvidia. Jensen Huang\u2019s Washington problems are just beginning.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
-   "published": "Wed, 02 Dec 2026 16:00:00"
+   "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+   "published": "Thu, 03 Dec 2026 21:26:00"
   }
  ],
  "summary": null,

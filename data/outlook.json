@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:21:01.571932Z",
+ "generated": "2026-12-03T21:54:13.447430Z",
  "as_of": "2026-12-03",
  "regime": "S&P 500 above its 200-day average and the market is normal (VIX 15-20)",
  "history_from": "1985-01-02",
@@ -35,7 +35,7 @@
     "best": 2.9
    },
    "bull": [
-    "VIX at 18.8: investors are relatively calm.",
+    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
@@ -95,7 +95,7 @@
     "best": 2.9
    },
    "bull": [
-    "VIX at 18.8: investors are relatively calm.",
+    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
@@ -136,7 +136,7 @@
     "best": 7.3
    },
    "bull": [
-    "VIX at 18.8: investors are relatively calm.",
+    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
@@ -239,7 +239,7 @@
     "best": 13.6
    },
    "bull": [
-    "VIX at 18.8: investors are relatively calm.",
+    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
@@ -306,9 +306,9 @@
     "best": 50.4
    },
    "bull": [
-    "VIX at 18.8: investors are relatively calm.",
+    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet).",
-    "QQQ trailing P/E is 27.4, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
+    "QQQ trailing P/E is 27.7, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
    ],
    "bear": [
     "S&P 500 is 5.3% below its 1-year high.",

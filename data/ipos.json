@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:20:38.118312Z",
+ "generated": "2026-12-03T21:53:47.752932Z",
  "asof": "2026-12-03",
  "priced": [
   {
@@ -25,8 +25,8 @@
    "lockup": "2027-05-18",
    "perf": {
     "first_day_pct": 17.1,
-    "now_pct": 42.9,
-    "last": 118.57,
+    "now_pct": 45.8,
+    "last": 121.04,
     "last_date": "2026-12-03",
     "first_trade": "2026-11-19"
    }
@@ -43,8 +43,8 @@
    "lockup": "2027-05-12",
    "perf": {
     "first_day_pct": 67.6,
-    "now_pct": 83.9,
-    "last": 31.26,
+    "now_pct": 87.4,
+    "last": 31.86,
     "last_date": "2026-12-03",
     "first_trade": "2026-11-13"
    }
@@ -61,8 +61,8 @@
    "lockup": "2027-05-12",
    "perf": {
     "first_day_pct": -3.5,
-    "now_pct": -31.1,
-    "last": 2.93,
+    "now_pct": -36.0,
+    "last": 2.72,
     "last_date": "2026-12-03",
     "first_trade": "2026-11-13"
    }
@@ -79,8 +79,8 @@
    "lockup": "2027-05-12",
    "perf": {
     "first_day_pct": -8.3,
-    "now_pct": -1.5,
-    "last": 17.73,
+    "now_pct": -2.3,
+    "last": 17.59,
     "last_date": "2026-12-03",
     "first_trade": "2026-11-13"
    }
@@ -97,8 +97,8 @@
    "lockup": "2027-05-01",
    "perf": {
     "first_day_pct": 8.0,
-    "now_pct": 0.1,
-    "last": 10.01,
+    "now_pct": 0.4,
+    "last": 10.04,
     "last_date": "2026-12-03",
     "first_trade": "2026-11-02"
    }
@@ -115,8 +115,8 @@
    "lockup": "2027-04-28",
    "perf": {
     "first_day_pct": -6.3,
-    "now_pct": 6.2,
-    "last": 16.99,
+    "now_pct": 22.7,
+    "last": 19.63,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-30"
    }
@@ -133,8 +133,8 @@
    "lockup": "2027-04-28",
    "perf": {
     "first_day_pct": -0.7,
-    "now_pct": -15.7,
-    "last": 12.64,
+    "now_pct": -13.2,
+    "last": 13.02,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-30"
    }
@@ -185,8 +185,8 @@
    "lockup": "2027-04-21",
    "perf": {
     "first_day_pct": 66.7,
-    "now_pct": 118.4,
-    "last": 39.32,
+    "now_pct": 138.7,
+    "last": 42.96,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-23"
    }
@@ -215,8 +215,8 @@
    "lockup": "2027-04-14",
    "perf": {
     "first_day_pct": 24.4,
-    "now_pct": 49.7,
-    "last": 26.94,
+    "now_pct": 35.1,
+    "last": 24.31,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-16"
    }
@@ -244,8 +244,8 @@
    "lockup": "2027-04-13",
    "perf": {
     "first_day_pct": 3.8,
-    "now_pct": 38.5,
-    "last": 5.89,
+    "now_pct": 35.5,
+    "last": 5.76,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-15"
    }
@@ -262,8 +262,8 @@
    "lockup": "2027-04-13",
    "perf": {
     "first_day_pct": 18.2,
-    "now_pct": 25.1,
-    "last": 20.02,
+    "now_pct": 26.4,
+    "last": 20.22,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-15"
    }
@@ -291,8 +291,8 @@
    "lockup": "2027-04-07",
    "perf": {
     "first_day_pct": -12.3,
-    "now_pct": -6.9,
-    "last": 11.17,
+    "now_pct": -5.2,
+    "last": 11.38,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-09"
    }
@@ -309,8 +309,8 @@
    "lockup": "2027-04-07",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": 21.4,
-    "last": 17.0,
+    "now_pct": 23.6,
+    "last": 17.31,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-09"
    }
@@ -338,8 +338,8 @@
    "lockup": "2027-03-30",
    "perf": {
     "first_day_pct": 17.9,
-    "now_pct": -48.9,
-    "last": 2.86,
+    "now_pct": -53.6,
+    "last": 2.6,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-01"
    }
@@ -367,8 +367,8 @@
    "lockup": "2027-03-29",
    "perf": {
     "first_day_pct": -8.9,
-    "now_pct": -33.3,
-    "last": 12.0,
+    "now_pct": -29.1,
+    "last": 12.76,
     "last_date": "2026-12-03",
     "first_trade": "2026-10-06"
    }
@@ -397,8 +397,8 @@
    "lockup": "2027-03-24",
    "perf": {
     "first_day_pct": 13.8,
-    "now_pct": -11.1,
-    "last": 15.12,
+    "now_pct": -7.1,
+    "last": 15.8,
     "last_date": "2026-12-03",
     "first_trade": "2026-09-25"
    }
@@ -437,8 +437,8 @@
    "lockup": "2027-03-17",
    "perf": {
     "first_day_pct": -2.8,
-    "now_pct": -12.8,
-    "last": 10.46,
+    "now_pct": -13.6,
+    "last": 10.37,
     "last_date": "2026-12-03",
     "first_trade": "2026-09-18"
    }
@@ -455,8 +455,8 @@
    "lockup": "2027-03-17",
    "perf": {
     "first_day_pct": -11.7,
-    "now_pct": -36.0,
-    "last": 9.6,
+    "now_pct": -33.1,
+    "last": 10.03,
     "last_date": "2026-12-03",
     "first_trade": "2026-09-18"
    }
@@ -529,17 +529,6 @@
    "lockup": "2027-02-23"
   },
   {
-   "sym": "JTTT",
-   "name": "JATT III Acquisition Corp",
-   "exchange": "NASDAQ Capital",
-   "price": 10.0,
-   "date": "2026-08-26",
-   "shares": 6000000.0,
-   "amount": 60000000.0,
-   "spac": true,
-   "lockup": "2027-02-22"
-  },
-  {
    "sym": "SCATU",
    "name": "Southern Cross Acquisition II Corp.",
    "exchange": "NASDAQ Capital",
@@ -547,6 +536,17 @@
    "date": "2026-08-26",
    "shares": 7500000.0,
    "amount": 75000000.0,
+   "spac": true,
+   "lockup": "2027-02-22"
+  },
+  {
+   "sym": "JTTT",
+   "name": "JATT III Acquisition Corp",
+   "exchange": "NASDAQ Capital",
+   "price": 10.0,
+   "date": "2026-08-26",
+   "shares": 6000000.0,
+   "amount": 60000000.0,
    "spac": true,
    "lockup": "2027-02-22"
   },
@@ -586,22 +586,11 @@
    "lockup": "2027-02-15",
    "perf": {
     "first_day_pct": -14.2,
-    "now_pct": -13.8,
-    "last": 15.09,
+    "now_pct": -14.6,
+    "last": 14.94,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-19"
    }
-  },
-  {
-   "sym": "XTERU",
-   "name": "Xterax Corp II",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
-   "date": "2026-08-18",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2027-02-14"
   },
   {
    "sym": "NSAIU",
@@ -611,6 +600,17 @@
    "date": "2026-08-18",
    "shares": 10000000.0,
    "amount": 100000000.0,
+   "spac": true,
+   "lockup": "2027-02-14"
+  },
+  {
+   "sym": "XTERU",
+   "name": "Xterax Corp II",
+   "exchange": "NASDAQ Global",
+   "price": 10.0,
+   "date": "2026-08-18",
+   "shares": 20000000.0,
+   "amount": 200000000.0,
    "spac": true,
    "lockup": "2027-02-14"
   },
@@ -637,26 +637,8 @@
    "lockup": "2027-02-08",
    "perf": {
     "first_day_pct": 11.4,
-    "now_pct": -40.9,
-    "last": 13.0,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-08-12"
-   }
-  },
-  {
-   "sym": "VOGX",
-   "name": "Vogenx, Inc.",
-   "exchange": "NASDAQ Capital",
-   "price": 13.0,
-   "date": "2026-08-12",
-   "shares": 6250000.0,
-   "amount": 81250000.0,
-   "spac": false,
-   "lockup": "2027-02-08",
-   "perf": {
-    "first_day_pct": 0.0,
-    "now_pct": 15.7,
-    "last": 15.05,
+    "now_pct": -41.8,
+    "last": 12.81,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-12"
    }
@@ -673,11 +655,51 @@
    "lockup": "2027-02-08",
    "perf": {
     "first_day_pct": -38.6,
-    "now_pct": -91.1,
-    "last": 0.44,
+    "now_pct": -91.0,
+    "last": 0.45,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-12"
    }
+  },
+  {
+   "sym": "VOGX",
+   "name": "Vogenx, Inc.",
+   "exchange": "NASDAQ Capital",
+   "price": 13.0,
+   "date": "2026-08-12",
+   "shares": 6250000.0,
+   "amount": 81250000.0,
+   "spac": false,
+   "lockup": "2027-02-08",
+   "perf": {
+    "first_day_pct": 0.0,
+    "now_pct": 13.4,
+    "last": 14.74,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-08-12"
+   }
+  },
+  {
+   "sym": "PNAQU",
+   "name": "Pinnacle Acquisition Corp",
+   "exchange": "NYSE",
+   "price": 10.0,
+   "date": "2026-08-07",
+   "shares": 20000000.0,
+   "amount": 200000000.0,
+   "spac": true,
+   "lockup": "2027-02-03"
+  },
+  {
+   "sym": "OCLTU",
+   "name": "OceanLight Acquisition Corp",
+   "exchange": "NASDAQ Global",
+   "price": 10.0,
+   "date": "2026-08-07",
+   "shares": 10000000.0,
+   "amount": 100000000.0,
+   "spac": true,
+   "lockup": "2027-02-03"
   },
   {
    "sym": "TP",
@@ -691,26 +713,8 @@
    "lockup": "2027-02-03",
    "perf": {
     "first_day_pct": -12.5,
-    "now_pct": 6.2,
-    "last": 8.5,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-08-07"
-   }
-  },
-  {
-   "sym": "LTGO",
-   "name": "Latigo Biotherapeutics, Inc.",
-   "exchange": "NASDAQ Global Select",
-   "price": 18.0,
-   "date": "2026-08-07",
-   "shares": 19200000.0,
-   "amount": 345600000.0,
-   "spac": false,
-   "lockup": "2027-02-03",
-   "perf": {
-    "first_day_pct": 1.4,
-    "now_pct": -15.1,
-    "last": 15.29,
+    "now_pct": 5.0,
+    "last": 8.4,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-07"
    }
@@ -727,33 +731,29 @@
    "lockup": "2027-02-03",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": 0.4,
-    "last": 16.07,
+    "now_pct": 0.3,
+    "last": 16.05,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-07"
    }
   },
   {
-   "sym": "OCLTU",
-   "name": "OceanLight Acquisition Corp",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
+   "sym": "LTGO",
+   "name": "Latigo Biotherapeutics, Inc.",
+   "exchange": "NASDAQ Global Select",
+   "price": 18.0,
    "date": "2026-08-07",
-   "shares": 10000000.0,
-   "amount": 100000000.0,
-   "spac": true,
-   "lockup": "2027-02-03"
-  },
-  {
-   "sym": "PNAQU",
-   "name": "Pinnacle Acquisition Corp",
-   "exchange": "NYSE",
-   "price": 10.0,
-   "date": "2026-08-07",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2027-02-03"
+   "shares": 19200000.0,
+   "amount": 345600000.0,
+   "spac": false,
+   "lockup": "2027-02-03",
+   "perf": {
+    "first_day_pct": 1.4,
+    "now_pct": -17.3,
+    "last": 14.89,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-08-07"
+   }
   },
   {
    "sym": "BRVE",
@@ -767,22 +767,11 @@
    "lockup": "2027-02-02",
    "perf": {
     "first_day_pct": 65.6,
-    "now_pct": 43.6,
-    "last": 25.85,
+    "now_pct": 52.5,
+    "last": 27.45,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-06"
    }
-  },
-  {
-   "sym": "TCGX",
-   "name": "TCGX Acquisition Corp.",
-   "exchange": "NASDAQ Capital",
-   "price": 10.0,
-   "date": "2026-08-05",
-   "shares": 7500000.0,
-   "amount": 75000000.0,
-   "spac": true,
-   "lockup": "2027-02-01"
   },
   {
    "sym": "ATTO",
@@ -796,11 +785,22 @@
    "lockup": "2027-02-01",
    "perf": {
     "first_day_pct": 28.8,
-    "now_pct": 5.6,
-    "last": 17.95,
+    "now_pct": 0.5,
+    "last": 17.08,
     "last_date": "2026-12-03",
     "first_trade": "2026-08-05"
    }
+  },
+  {
+   "sym": "TCGX",
+   "name": "TCGX Acquisition Corp.",
+   "exchange": "NASDAQ Capital",
+   "price": 10.0,
+   "date": "2026-08-05",
+   "shares": 7500000.0,
+   "amount": 75000000.0,
+   "spac": true,
+   "lockup": "2027-02-01"
   },
   {
    "sym": "THEOU",
@@ -836,8 +836,8 @@
    "lockup": "2027-01-27",
    "perf": {
     "first_day_pct": 56.2,
-    "now_pct": 24.1,
-    "last": 19.86,
+    "now_pct": 23.9,
+    "last": 19.83,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-31"
    }
@@ -865,6 +865,18 @@
    "lockup": "2027-01-27"
   },
   {
+   "sym": "GYGY",
+   "name": "Game Your Game Inc.",
+   "exchange": "NASDAQ Capital",
+   "price": null,
+   "date": "2026-07-30",
+   "shares": 16072730.0,
+   "amount": null,
+   "spac": false,
+   "lockup": "2027-01-26",
+   "perf": null
+  },
+  {
    "sym": "JMKE",
    "name": "Jersey Mike's Subs Inc.",
    "exchange": "NYSE",
@@ -876,23 +888,11 @@
    "lockup": "2027-01-26",
    "perf": {
     "first_day_pct": -6.0,
-    "now_pct": -14.5,
-    "last": 19.66,
+    "now_pct": -16.4,
+    "last": 19.22,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-30"
    }
-  },
-  {
-   "sym": "GYGY",
-   "name": "Game Your Game Inc.",
-   "exchange": "NASDAQ Capital",
-   "price": null,
-   "date": "2026-07-30",
-   "shares": 16072730.0,
-   "amount": null,
-   "spac": false,
-   "lockup": "2027-01-26",
-   "perf": null
   },
   {
    "sym": "REF",
@@ -906,8 +906,8 @@
    "lockup": "2027-01-26",
    "perf": {
     "first_day_pct": 0.5,
-    "now_pct": 23.9,
-    "last": 18.59,
+    "now_pct": 20.1,
+    "last": 18.01,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-30"
    }
@@ -924,22 +924,11 @@
    "lockup": "2027-01-25",
    "perf": {
     "first_day_pct": 2.6,
-    "now_pct": 74.1,
-    "last": 8.7,
+    "now_pct": 75.6,
+    "last": 8.78,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-29"
    }
-  },
-  {
-   "sym": "CATLU",
-   "name": "Catalyst Acquisition Corp.",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
-   "date": "2026-07-28",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2027-01-24"
   },
   {
    "sym": "IOND",
@@ -954,22 +943,26 @@
    "perf": null
   },
   {
-   "sym": "SCTX",
-   "name": "Scribe Therapeutics, Inc.",
+   "sym": "CATLU",
+   "name": "Catalyst Acquisition Corp.",
    "exchange": "NASDAQ Global",
-   "price": 15.0,
+   "price": 10.0,
+   "date": "2026-07-28",
+   "shares": 20000000.0,
+   "amount": 200000000.0,
+   "spac": true,
+   "lockup": "2027-01-24"
+  },
+  {
+   "sym": "MTAKU",
+   "name": "Market Technology Acquisition Corp",
+   "exchange": "NASDAQ Global",
+   "price": 10.0,
    "date": "2026-07-24",
-   "shares": 8580000.0,
-   "amount": 128700000.0,
-   "spac": false,
-   "lockup": "2027-01-20",
-   "perf": {
-    "first_day_pct": 26.5,
-    "now_pct": 10.3,
-    "last": 16.55,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-07-27"
-   }
+   "shares": 20000000.0,
+   "amount": 200000000.0,
+   "spac": true,
+   "lockup": "2027-01-20"
   },
   {
    "sym": "PLCIU",
@@ -983,15 +976,22 @@
    "lockup": "2027-01-20"
   },
   {
-   "sym": "MTAKU",
-   "name": "Market Technology Acquisition Corp",
+   "sym": "SCTX",
+   "name": "Scribe Therapeutics, Inc.",
    "exchange": "NASDAQ Global",
-   "price": 10.0,
+   "price": 15.0,
    "date": "2026-07-24",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2027-01-20"
+   "shares": 8580000.0,
+   "amount": 128700000.0,
+   "spac": false,
+   "lockup": "2027-01-20",
+   "perf": {
+    "first_day_pct": 26.5,
+    "now_pct": 12.3,
+    "last": 16.84,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-07-27"
+   }
   },
   {
    "sym": "NCOOU",
@@ -1027,6 +1027,18 @@
    "lockup": "2027-01-13"
   },
   {
+   "sym": "QMLS",
+   "name": "QumulusAI, Inc.",
+   "exchange": "NASDAQ Global",
+   "price": null,
+   "date": "2026-07-16",
+   "shares": 39472531.0,
+   "amount": null,
+   "spac": false,
+   "lockup": "2027-01-12",
+   "perf": null
+  },
+  {
    "sym": "CSQR",
    "name": "Csquare, Inc.",
    "exchange": "NYSE",
@@ -1038,23 +1050,11 @@
    "lockup": "2027-01-12",
    "perf": {
     "first_day_pct": -1.6,
-    "now_pct": -21.2,
-    "last": 16.54,
+    "now_pct": -20.3,
+    "last": 16.73,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-16"
    }
-  },
-  {
-   "sym": "QMLS",
-   "name": "QumulusAI, Inc.",
-   "exchange": "NASDAQ Global",
-   "price": null,
-   "date": "2026-07-16",
-   "shares": 39472531.0,
-   "amount": null,
-   "spac": false,
-   "lockup": "2027-01-12",
-   "perf": null
   },
   {
    "sym": "STDN",
@@ -1068,8 +1068,8 @@
    "lockup": "2027-01-12",
    "perf": {
     "first_day_pct": -18.0,
-    "now_pct": -47.8,
-    "last": 7.83,
+    "now_pct": -46.1,
+    "last": 8.09,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-16"
    }
@@ -1097,17 +1097,6 @@
    "lockup": "2027-01-09"
   },
   {
-   "sym": "SAMOU",
-   "name": "Samos Energy Acquisition Corp",
-   "exchange": "NYSE",
-   "price": 10.0,
-   "date": "2026-07-10",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2027-01-06"
-  },
-  {
    "sym": "SKHY",
    "name": "SK hynix Inc.",
    "exchange": "NASDAQ Global Select",
@@ -1119,22 +1108,22 @@
    "lockup": "2027-01-06",
    "perf": {
     "first_day_pct": 12.8,
-    "now_pct": -7.1,
-    "last": 138.45,
+    "now_pct": -5.8,
+    "last": 140.42,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-10"
    }
   },
   {
-   "sym": "CCCTU",
-   "name": "Columbus Circle Capital Corp III",
-   "exchange": "NASDAQ Global",
+   "sym": "SAMOU",
+   "name": "Samos Energy Acquisition Corp",
+   "exchange": "NYSE",
    "price": 10.0,
-   "date": "2026-07-09",
+   "date": "2026-07-10",
    "shares": 20000000.0,
    "amount": 200000000.0,
    "spac": true,
-   "lockup": "2027-01-05"
+   "lockup": "2027-01-06"
   },
   {
    "sym": "MRCOU",
@@ -1144,6 +1133,17 @@
    "date": "2026-07-09",
    "shares": 15000000.0,
    "amount": 150000000.0,
+   "spac": true,
+   "lockup": "2027-01-05"
+  },
+  {
+   "sym": "CCCTU",
+   "name": "Columbus Circle Capital Corp III",
+   "exchange": "NASDAQ Global",
+   "price": 10.0,
+   "date": "2026-07-09",
+   "shares": 20000000.0,
+   "amount": 200000000.0,
    "spac": true,
    "lockup": "2027-01-05"
   },
@@ -1170,6 +1170,17 @@
    "lockup": "2027-01-03"
   },
   {
+   "sym": "VIIU",
+   "name": "Viking Acquisition Corp. II",
+   "exchange": "NYSE",
+   "price": 10.0,
+   "date": "2026-07-02",
+   "shares": 20000000.0,
+   "amount": 200000000.0,
+   "spac": true,
+   "lockup": "2026-12-29"
+  },
+  {
    "sym": "MIACU",
    "name": "Meridian3 Industrials Acquisition Corp",
    "exchange": "NASDAQ Global",
@@ -1181,15 +1192,33 @@
    "lockup": "2026-12-29"
   },
   {
-   "sym": "VIIU",
-   "name": "Viking Acquisition Corp. II",
-   "exchange": "NYSE",
+   "sym": "OSPRU",
+   "name": "Osprey Acquisition Corp. III",
+   "exchange": "NASDAQ Global",
    "price": 10.0,
-   "date": "2026-07-02",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
+   "date": "2026-07-01",
+   "shares": 26100000.0,
+   "amount": 261000000.0,
    "spac": true,
-   "lockup": "2026-12-29"
+   "lockup": "2026-12-28"
+  },
+  {
+   "sym": "BSP",
+   "name": "Bending Spoons S.p.A.",
+   "exchange": "NASDAQ Global Select",
+   "price": 29.0,
+   "date": "2026-07-01",
+   "shares": 57971015.0,
+   "amount": 1681159435.0,
+   "spac": false,
+   "lockup": "2026-12-28",
+   "perf": {
+    "first_day_pct": 39.7,
+    "now_pct": 46.3,
+    "last": 42.44,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-07-01"
+   }
   },
   {
    "sym": "LIME",
@@ -1203,8 +1232,8 @@
    "lockup": "2026-12-28",
    "perf": {
     "first_day_pct": 4.0,
-    "now_pct": -15.1,
-    "last": 21.22,
+    "now_pct": -17.0,
+    "last": 20.74,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-01"
    }
@@ -1221,40 +1250,11 @@
    "lockup": "2026-12-28",
    "perf": {
     "first_day_pct": 10.7,
-    "now_pct": -59.4,
-    "last": 6.49,
+    "now_pct": -56.7,
+    "last": 6.92,
     "last_date": "2026-12-03",
     "first_trade": "2026-07-01"
    }
-  },
-  {
-   "sym": "BSP",
-   "name": "Bending Spoons S.p.A.",
-   "exchange": "NASDAQ Global Select",
-   "price": 29.0,
-   "date": "2026-07-01",
-   "shares": 57971015.0,
-   "amount": 1681159435.0,
-   "spac": false,
-   "lockup": "2026-12-28",
-   "perf": {
-    "first_day_pct": 39.7,
-    "now_pct": 44.6,
-    "last": 41.92,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-07-01"
-   }
-  },
-  {
-   "sym": "OSPRU",
-   "name": "Osprey Acquisition Corp. III",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
-   "date": "2026-07-01",
-   "shares": 26100000.0,
-   "amount": 261000000.0,
-   "spac": true,
-   "lockup": "2026-12-28"
   },
   {
    "sym": "AAC'U",
@@ -1279,10 +1279,28 @@
    "lockup": "2026-12-23",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": -9.5,
-    "last": 10.86,
+    "now_pct": -10.8,
+    "last": 10.7,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-26"
+   }
+  },
+  {
+   "sym": "DPC",
+   "name": "DPC Holdings PLC",
+   "exchange": "NYSE",
+   "price": 33.0,
+   "date": "2026-06-25",
+   "shares": 27858585.0,
+   "amount": 919333305.0,
+   "spac": false,
+   "lockup": "2026-12-22",
+   "perf": {
+    "first_day_pct": 42.1,
+    "now_pct": 11.0,
+    "last": 36.63,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-06-25"
    }
   },
   {
@@ -1293,17 +1311,6 @@
    "date": "2026-06-25",
    "shares": 10000000.0,
    "amount": 100000000.0,
-   "spac": true,
-   "lockup": "2026-12-22"
-  },
-  {
-   "sym": "FWACU",
-   "name": "Futurewave Acquisition Corp",
-   "exchange": "NASDAQ Capital",
-   "price": 10.0,
-   "date": "2026-06-25",
-   "shares": 7500000.0,
-   "amount": 75000000.0,
    "spac": true,
    "lockup": "2026-12-22"
   },
@@ -1319,24 +1326,6 @@
    "lockup": "2026-12-22"
   },
   {
-   "sym": "DPC",
-   "name": "DPC Holdings PLC",
-   "exchange": "NYSE",
-   "price": 33.0,
-   "date": "2026-06-25",
-   "shares": 27858585.0,
-   "amount": 919333305.0,
-   "spac": false,
-   "lockup": "2026-12-22",
-   "perf": {
-    "first_day_pct": 42.1,
-    "now_pct": 10.2,
-    "last": 36.38,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-06-25"
-   }
-  },
-  {
    "sym": "DSC",
    "name": "DSC Holdings Ltd.",
    "exchange": "NASDAQ Global",
@@ -1348,11 +1337,22 @@
    "lockup": "2026-12-22",
    "perf": {
     "first_day_pct": -46.7,
-    "now_pct": -86.8,
-    "last": 2.25,
+    "now_pct": -88.2,
+    "last": 2.0,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-25"
    }
+  },
+  {
+   "sym": "FWACU",
+   "name": "Futurewave Acquisition Corp",
+   "exchange": "NASDAQ Capital",
+   "price": 10.0,
+   "date": "2026-06-25",
+   "shares": 7500000.0,
+   "amount": 75000000.0,
+   "spac": true,
+   "lockup": "2026-12-22"
   },
   {
    "sym": "GHXIU",
@@ -1377,8 +1377,26 @@
    "lockup": "2026-12-15",
    "perf": {
     "first_day_pct": 0.8,
-    "now_pct": 4.9,
-    "last": 13.11,
+    "now_pct": 5.0,
+    "last": 13.13,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-06-18"
+   }
+  },
+  {
+   "sym": "FISN",
+   "name": "Deep Fission, Inc.",
+   "exchange": "NASDAQ Global",
+   "price": 16.0,
+   "date": "2026-06-18",
+   "shares": 2500000.0,
+   "amount": 40000000.0,
+   "spac": false,
+   "lockup": "2026-12-15",
+   "perf": {
+    "first_day_pct": -9.0,
+    "now_pct": -75.0,
+    "last": 4.0,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-18"
    }
@@ -1395,22 +1413,11 @@
    "lockup": "2026-12-15",
    "perf": {
     "first_day_pct": 37.5,
-    "now_pct": -18.8,
-    "last": 12.98,
+    "now_pct": -17.3,
+    "last": 13.24,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-18"
    }
-  },
-  {
-   "sym": "WLCOU",
-   "name": "Wilco 63 Corp",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
-   "date": "2026-06-18",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2026-12-15"
   },
   {
    "sym": "TVIVU",
@@ -1424,22 +1431,15 @@
    "lockup": "2026-12-15"
   },
   {
-   "sym": "FISN",
-   "name": "Deep Fission, Inc.",
+   "sym": "WLCOU",
+   "name": "Wilco 63 Corp",
    "exchange": "NASDAQ Global",
-   "price": 16.0,
+   "price": 10.0,
    "date": "2026-06-18",
-   "shares": 2500000.0,
-   "amount": 40000000.0,
-   "spac": false,
-   "lockup": "2026-12-15",
-   "perf": {
-    "first_day_pct": -9.0,
-    "now_pct": -76.8,
-    "last": 3.71,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-06-18"
-   }
+   "shares": 20000000.0,
+   "amount": 200000000.0,
+   "spac": true,
+   "lockup": "2026-12-15"
   },
   {
    "sym": "CAES",
@@ -1475,8 +1475,8 @@
    "lockup": "2026-12-09",
    "perf": {
     "first_day_pct": 19.2,
-    "now_pct": 3.1,
-    "last": 139.2,
+    "now_pct": 2.8,
+    "last": 138.74,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-12"
    }
@@ -1493,40 +1493,22 @@
    "lockup": "2026-12-08",
    "perf": {
     "first_day_pct": 0.6,
-    "now_pct": -0.4,
-    "last": 17.93,
+    "now_pct": -1.4,
+    "last": 17.75,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-11"
    }
   },
   {
-   "sym": "JABRU",
-   "name": "Atlantic Acquisition Corp I",
+   "sym": "SHOTU",
+   "name": "RMG ML Sports Holdings",
    "exchange": "NASDAQ Global",
    "price": 10.0,
    "date": "2026-06-10",
-   "shares": 15000000.0,
-   "amount": 150000000.0,
+   "shares": 20000000.0,
+   "amount": 200000000.0,
    "spac": true,
    "lockup": "2026-12-07"
-  },
-  {
-   "sym": "EROC",
-   "name": "ERock, Inc.",
-   "exchange": "NYSE",
-   "price": 21.5,
-   "date": "2026-06-10",
-   "shares": 27906977.0,
-   "amount": 600000006.0,
-   "spac": false,
-   "lockup": "2026-12-07",
-   "perf": {
-    "first_day_pct": -12.8,
-    "now_pct": -62.2,
-    "last": 8.12,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-06-10"
-   }
   },
   {
    "sym": "PBLS",
@@ -1540,20 +1522,38 @@
    "lockup": "2026-12-07",
    "perf": {
     "first_day_pct": 58.0,
-    "now_pct": 104.9,
-    "last": 40.98,
+    "now_pct": 97.4,
+    "last": 39.47,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-10"
    }
   },
   {
-   "sym": "SHOTU",
-   "name": "RMG ML Sports Holdings",
+   "sym": "EROC",
+   "name": "ERock, Inc.",
+   "exchange": "NYSE",
+   "price": 21.5,
+   "date": "2026-06-10",
+   "shares": 27906977.0,
+   "amount": 600000006.0,
+   "spac": false,
+   "lockup": "2026-12-07",
+   "perf": {
+    "first_day_pct": -12.8,
+    "now_pct": -63.2,
+    "last": 7.92,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-06-10"
+   }
+  },
+  {
+   "sym": "JABRU",
+   "name": "Atlantic Acquisition Corp I",
    "exchange": "NASDAQ Global",
    "price": 10.0,
    "date": "2026-06-10",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
+   "shares": 15000000.0,
+   "amount": 150000000.0,
    "spac": true,
    "lockup": "2026-12-07"
   },
@@ -1569,8 +1569,26 @@
    "lockup": "2026-12-06",
    "perf": {
     "first_day_pct": 0.0,
-    "now_pct": 0.8,
-    "last": 26.21,
+    "now_pct": 0.0,
+    "last": 26.0,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-06-09"
+   }
+  },
+  {
+   "sym": "ELOX",
+   "name": "Eloxx Pharmaceuticals, Inc.",
+   "exchange": "NASDAQ Capital",
+   "price": 11.0,
+   "date": "2026-06-09",
+   "shares": 2975000.0,
+   "amount": 32725000.0,
+   "spac": false,
+   "lockup": "2026-12-06",
+   "perf": {
+    "first_day_pct": 0.1,
+    "now_pct": 19.3,
+    "last": 13.12,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-09"
    }
@@ -1585,24 +1603,6 @@
    "amount": 100000000.0,
    "spac": true,
    "lockup": "2026-12-06"
-  },
-  {
-   "sym": "ELOX",
-   "name": "Eloxx Pharmaceuticals, Inc.",
-   "exchange": "NASDAQ Capital",
-   "price": 11.0,
-   "date": "2026-06-09",
-   "shares": 2975000.0,
-   "amount": 32725000.0,
-   "spac": false,
-   "lockup": "2026-12-06",
-   "perf": {
-    "first_day_pct": 0.1,
-    "now_pct": 18.6,
-    "last": 13.05,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-06-09"
-   }
   },
   {
    "sym": "ISNRU",
@@ -1627,15 +1627,22 @@
    "lockup": "2026-12-02"
   },
   {
-   "sym": "LTGRU",
-   "name": "Long Table Growth Corp.",
+   "sym": "QNT",
+   "name": "Quantinuum Inc.",
    "exchange": "NASDAQ Global",
-   "price": 10.0,
+   "price": 60.0,
    "date": "2026-06-04",
-   "shares": 15000000.0,
-   "amount": 150000000.0,
-   "spac": true,
-   "lockup": "2026-12-01"
+   "shares": 28000000.0,
+   "amount": 1680000000.0,
+   "spac": false,
+   "lockup": "2026-12-01",
+   "perf": {
+    "first_day_pct": 0.6,
+    "now_pct": -6.4,
+    "last": 56.15,
+    "last_date": "2026-12-03",
+    "first_trade": "2026-06-04"
+   }
   },
   {
    "sym": "LFTO",
@@ -1649,28 +1656,39 @@
    "lockup": "2026-12-01",
    "perf": {
     "first_day_pct": 23.7,
-    "now_pct": 10.8,
-    "last": 25.49,
+    "now_pct": 9.9,
+    "last": 25.28,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-04"
    }
   },
   {
-   "sym": "SSMR",
-   "name": "Sunshine Silver Mining & Refining Co",
-   "exchange": "NYSE",
-   "price": 13.5,
+   "sym": "LTGRU",
+   "name": "Long Table Growth Corp.",
+   "exchange": "NASDAQ Global",
+   "price": 10.0,
    "date": "2026-06-04",
-   "shares": 20000000.0,
-   "amount": 270000000.0,
+   "shares": 15000000.0,
+   "amount": 150000000.0,
+   "spac": true,
+   "lockup": "2026-12-01"
+  },
+  {
+   "sym": "INIO",
+   "name": "Innio N.V.",
+   "exchange": "NASDAQ Global Select",
+   "price": 27.0,
+   "date": "2026-06-04",
+   "shares": 90000000.0,
+   "amount": 2430000000.0,
    "spac": false,
    "lockup": "2026-12-01",
    "perf": {
-    "first_day_pct": 27.0,
-    "now_pct": 5.9,
-    "last": 14.3,
+    "first_day_pct": 24.9,
+    "now_pct": -41.4,
+    "last": 15.82,
     "last_date": "2026-12-03",
-    "first_trade": "2026-06-04"
+    "first_trade": "2026-06-08"
    }
   },
   {
@@ -1685,40 +1703,33 @@
    "lockup": "2026-12-01"
   },
   {
-   "sym": "QNT",
-   "name": "Quantinuum Inc.",
-   "exchange": "NASDAQ Global",
-   "price": 60.0,
+   "sym": "SSMR",
+   "name": "Sunshine Silver Mining & Refining Co",
+   "exchange": "NYSE",
+   "price": 13.5,
    "date": "2026-06-04",
-   "shares": 28000000.0,
-   "amount": 1680000000.0,
+   "shares": 20000000.0,
+   "amount": 270000000.0,
    "spac": false,
    "lockup": "2026-12-01",
    "perf": {
-    "first_day_pct": 0.6,
-    "now_pct": -15.4,
-    "last": 50.75,
+    "first_day_pct": 27.0,
+    "now_pct": 4.8,
+    "last": 14.15,
     "last_date": "2026-12-03",
     "first_trade": "2026-06-04"
    }
   },
   {
-   "sym": "INIO",
-   "name": "Innio N.V.",
-   "exchange": "NASDAQ Global Select",
-   "price": 27.0,
-   "date": "2026-06-04",
-   "shares": 90000000.0,
-   "amount": 2430000000.0,
-   "spac": false,
-   "lockup": "2026-12-01",
-   "perf": {
-    "first_day_pct": 24.9,
-    "now_pct": -40.6,
-    "last": 16.04,
-    "last_date": "2026-12-03",
-    "first_trade": "2026-06-08"
-   }
+   "sym": "AESPU",
+   "name": "Aeon Acquisition I Corp.",
+   "exchange": "NASDAQ Global",
+   "price": 10.0,
+   "date": "2026-06-03",
+   "shares": 12500000.0,
+   "amount": 125000000.0,
+   "spac": true,
+   "lockup": "2026-11-30"
   },
   {
    "sym": "AADX",
@@ -1731,23 +1742,12 @@
    "spac": false,
    "lockup": "2026-11-30",
    "perf": {
-    "first_day_pct": -4.9,
-    "now_pct": -56.4,
-    "last": 8.72,
+    "first_day_pct": -7.0,
+    "now_pct": -56.8,
+    "last": 8.65,
     "last_date": "2026-12-03",
-    "first_trade": "2026-06-03"
+    "first_trade": "2026-06-04"
    }
-  },
-  {
-   "sym": "KEYYU",
-   "name": "Keystone Acquisition Corp.",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
-   "date": "2026-06-03",
-   "shares": 25000000.0,
-   "amount": 250000000.0,
-   "spac": true,
-   "lockup": "2026-11-30"
   },
   {
    "sym": "APMCU",
@@ -1761,13 +1761,13 @@
    "lockup": "2026-11-30"
   },
   {
-   "sym": "AESPU",
-   "name": "Aeon Acquisition I Corp.",
+   "sym": "KEYYU",
+   "name": "Keystone Acquisition Corp.",
    "exchange": "NASDAQ Global",
    "price": 10.0,
    "date": "2026-06-03",
-   "shares": 12500000.0,
-   "amount": 125000000.0,
+   "shares": 25000000.0,
+   "amount": 250000000.0,
    "spac": true,
    "lockup": "2026-11-30"
   },
