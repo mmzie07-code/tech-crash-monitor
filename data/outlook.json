@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:54:13.447430Z",
+ "generated": "2026-12-04T11:32:48.008694Z",
  "as_of": "2026-12-03",
  "regime": "S&P 500 above its 200-day average and the market is normal (VIX 15-20)",
  "history_from": "1985-01-02",
@@ -35,34 +35,15 @@
     "best": 2.9
    },
    "bull": [
-    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
     "S&P 500 is 5.3% below its 1-year high.",
+    "VIX at 20.5: investors are nervous.",
     "10-year yield is high at 5.08%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100."
    ],
-   "events": [
-    {
-     "date": "2026-12-03",
-     "time": "Before open",
-     "title": "Royal Bank Of Canada (RY) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "Before open",
-     "title": "Toronto Dominion Bank (The) (TD) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "Before open",
-     "title": "Canadian Imperial Bank of Commerce (CM) reports earnings",
-     "importance": "medium"
-    }
-   ]
+   "events": []
   },
   "tomorrow": {
    "label": "Tomorrow",
@@ -95,11 +76,11 @@
     "best": 2.9
    },
    "bull": [
-    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
     "S&P 500 is 5.3% below its 1-year high.",
+    "VIX at 20.5: investors are nervous.",
     "10-year yield is high at 5.08%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100."
    ],
@@ -136,34 +117,16 @@
     "best": 7.3
    },
    "bull": [
-    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
     "S&P 500 is 5.3% below its 1-year high.",
+    "VIX at 20.5: investors are nervous.",
     "10-year yield is high at 5.08%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
-    {
-     "date": "2026-12-03",
-     "time": "Before open",
-     "title": "Royal Bank Of Canada (RY) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "Before open",
-     "title": "Toronto Dominion Bank (The) (TD) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "Before open",
-     "title": "Canadian Imperial Bank of Commerce (CM) reports earnings",
-     "importance": "medium"
-    },
     {
      "date": "2026-12-08",
      "time": "Time TBA",
@@ -205,6 +168,18 @@
      "time": "After close",
      "title": "Costco Wholesale (COST) reports earnings",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "2:15 PM",
+     "title": "Fed speaks: Governor Lisa D. Cook",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "2:00 PM",
+     "title": "Fed speaks: Governor Christopher J. Waller",
+     "importance": "medium"
     }
    ]
   },
@@ -239,11 +214,11 @@
     "best": 13.6
    },
    "bull": [
-    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
     "S&P 500 is 5.3% below its 1-year high.",
+    "VIX at 20.5: investors are nervous.",
     "10-year yield is high at 5.08%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
@@ -306,12 +281,12 @@
     "best": 50.4
    },
    "bull": [
-    "VIX at 18.6: investors are relatively calm.",
     "Chip stocks are not lagging the market (our best-tested warning is quiet).",
-    "QQQ trailing P/E is 27.7, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
+    "QQQ trailing P/E is 25.2, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
    ],
    "bear": [
     "S&P 500 is 5.3% below its 1-year high.",
+    "VIX at 20.5: investors are nervous.",
     "10-year yield is high at 5.08%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."

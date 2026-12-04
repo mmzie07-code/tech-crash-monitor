@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated": "2026-12-03T21:07:37.259027Z",
+ "generated": "2026-12-04T10:46:08.812294Z",
  "level": "Elevated",
  "health": 75,
  "score": 25,
@@ -15,9 +15,9 @@
    "name": "Valuation (QQQ trailing P/E)",
    "group": "stretch",
    "status": "ok",
-   "value": 27.7,
+   "value": 25.2,
    "threshold": "P/E > 32 (2021 peak zone ~35-40; 2015-24 typical ~22-28)",
-   "detail": "QQQ trailing P/E 27.7; price is -1.9% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
+   "detail": "QQQ trailing P/E 25.2; price is -1.9% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
    "source": "Yahoo Finance (yfinance)",
    "proxy": false,
    "weight": 0
@@ -75,9 +75,9 @@
    "name": "Credit stress (junk bonds vs Treasuries)",
    "group": "trigger",
    "status": "ok",
-   "value": -0.1,
+   "value": -0.2,
    "threshold": "HYG falls > 2% vs IEF in 20 days",
-   "detail": "High-yield bond fund is -0.1% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
+   "detail": "High-yield bond fund is -0.2% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
    "source": "Yahoo Finance (HYG, IEF)",
    "proxy": true,
    "weight": 1
@@ -87,9 +87,9 @@
    "name": "Fear spike",
    "group": "trigger",
    "status": "ok",
-   "value": 18.6,
+   "value": 20.5,
    "threshold": "VIX > 1.25x its 50-day avg",
-   "detail": "VIX 18.6 is 0.94x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
+   "detail": "VIX 20.5 is 1.03x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
    "source": "Yahoo Finance (^VIX)",
    "proxy": true,
    "weight": 1
@@ -1135,9 +1135,9 @@
   ]
  ],
  "disclaimer": "Educational analysis only. Not investment advice. Past signals do not predict future returns.",
- "ai_heat": 61.1,
+ "ai_heat": 61.3,
  "ai_health": 39,
  "ai_zone": "Warning",
  "ai_indicators": 62,
- "ai_updated": "2026-12-03T21:56:14.732407Z"
+ "ai_updated": "2026-12-04T11:34:35.818111Z"
 }

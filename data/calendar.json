@@ -1,77 +1,8 @@
 {
- "generated": "2026-12-03T21:54:05.985624Z",
- "today": "2026-12-03",
+ "generated": "2026-12-04T11:32:41.374172Z",
+ "today": "2026-12-04",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-03-earnings-royal-bank-of-canada-ry-reports-earnings",
-   "date": "2026-12-03",
-   "time": "Before open",
-   "kind": "earnings",
-   "title": "Royal Bank Of Canada (RY) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $2.94.",
-   "extra": {
-    "market_cap_b": 261,
-    "eps_forecast": "$2.94"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-03-earnings-toronto-dominion-bank-the-td-reports-earnings",
-   "date": "2026-12-03",
-   "time": "Before open",
-   "kind": "earnings",
-   "title": "Toronto Dominion Bank (The) (TD) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.76.",
-   "extra": {
-    "market_cap_b": 192,
-    "eps_forecast": "$1.76"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-03-earnings-canadian-imperial-bank-of-commerce-cm-reports-ea",
-   "date": "2026-12-03",
-   "time": "Before open",
-   "kind": "earnings",
-   "title": "Canadian Imperial Bank of Commerce (CM) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.73.",
-   "extra": {
-    "market_cap_b": 96,
-    "eps_forecast": "$1.73"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-03-data-h-4-1-factors-affecting-reserve-balances",
-   "date": "2026-12-03",
-   "time": "4:30 PM",
-   "kind": "data",
-   "title": "H.4.1 - Factors Affecting Reserve Balances",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. ",
-   "extra": null,
-   "source": "Federal Reserve",
-   "link": null
-  },
-  {
-   "id": "2026-12-03-data-weekly-jobless-claims",
-   "date": "2026-12-03",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "Weekly jobless claims",
-   "importance": "low",
-   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
-   "extra": null,
-   "source": "",
-   "link": null
-  },
   {
    "id": "2026-12-04-data-h-8-assets-and-liabilities-of-commercial-banks-i",
    "date": "2026-12-04",
@@ -350,6 +281,18 @@
     "bea_key": "gdp"
    },
    "source": "BEA",
+   "link": null
+  },
+  {
+   "id": "2026-12-24-data-weekly-jobless-claims",
+   "date": "2026-12-24",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Weekly jobless claims",
+   "importance": "low",
+   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
+   "extra": null,
+   "source": "",
    "link": null
   },
   {

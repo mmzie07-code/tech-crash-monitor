@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated": "2026-12-03T22:05:25.758306Z",
+ "generated": "2026-12-04T11:46:00.125677Z",
  "headline": "US stocks finished little changed. The S&P 500 rose 0.06%, with 6 of 11 sectors up.",
  "sections": [
   {
@@ -9,34 +9,34 @@
     "S&P 500: +0.06% today, -2.15% this month, +7.98% this year",
     "Dow Jones: -0.20% today, -1.22% this month, +5.73% this year",
     "Nasdaq Composite: +0.34% today, -2.36% this month, +6.62% this year",
-    "Russell 2000: -0.15% today, -1.26% this month, +10.72% this year"
+    "Russell 2000: -0.09% today, -1.20% this month, +10.78% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Technology +1.83%, Materials +1.24%, Industrials +0.83%",
-    "Lagging: Communication -1.75%, Energy -1.29%, Financials -1.08%",
+    "Leading: Technology +1.84%, Materials +1.24%, Industrials +0.83%",
+    "Lagging: Communication -1.75%, Energy -1.27%, Financials -1.07%",
     "6 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 18.63 (+1.36% today)",
-    "10-year Treasury yield: 5.08% (-0.00 pts today)",
-    "US dollar index: 105.08 (+0.23% today)",
-    "Crude oil: 84.26 (-3.14% today)",
-    "Gold: 3,769.50 (+2.45% today)",
-    "Bitcoin: 52,057.89 (-11.57% today)"
+    "VIX (fear gauge): 20.46 (+10.83% today)",
+    "10-year Treasury yield: 5.08% (+0.00 pts today)",
+    "US dollar index: 105.24 (+0.19% today)",
+    "Crude oil: 82.55 (-2.15% today)",
+    "Gold: 3,668.20 (-2.72% today)",
+    "Bitcoin: 51,445.01 (-2.49% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Oil -3.14% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
-    "Gold moved +2.45%. Investors often buy gold when they are worried about inflation or turmoil.",
-    "Bitcoin moved -11.57%, showing appetite (or lack of it) for speculative assets.",
+    "Oil -2.15% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "The VIX (expected volatility) jumped +10.83% to 20.5. Rising fear often accompanies sharp stock drops, but spikes usually fade quickly.",
+    "Gold moved -2.72%. Investors often buy gold when they are worried about inflation or turmoil.",
     "A 3.6-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
@@ -66,52 +66,52 @@
  ],
  "headlines": [
   {
-   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "published": "Thu, 03 Dec 2026 21:28:10"
+  },
+  {
+   "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "published": "Thu, 03 Dec 2026 21:59:18"
+   "published": "Thu, 03 Dec 2026 22:08:09"
   },
   {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "title": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "published": "Thu, 03 Dec 2026 21:13:49"
+   "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+   "published": "Fri, 04 Dec 2026 11:00:01"
   },
   {
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "published": "Thu, 03 Dec 2026 20:49:14"
+   "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+   "published": "Fri, 04 Dec 2026 11:45:30"
   },
   {
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "published": "Thu, 03 Dec 2026 21:37:14"
-  },
-  {
-   "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+   "title": "Fortune 500 companies aren\u2019t driving the AI boom, JPMorgan warns. Who\u2019s actually buying is a red flag.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-   "published": "Thu, 03 Dec 2026 21:39:00"
+   "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+   "published": "Fri, 04 Dec 2026 11:32:00"
   },
   {
-   "title": "Micron\u2019s stock is now a \u2018buy\u2019 \u2014 and more of Goldman Sachs\u2019s new calls on the chip sector",
+   "title": "Cybersecurity stocks rallied on encryption warnings \u2014 but these analysts warn the revenue boost won\u2019t follow",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
-   "published": "Thu, 03 Dec 2026 21:33:00"
+   "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+   "published": "Fri, 04 Dec 2026 11:26:00"
   },
   {
-   "title": "Belief in \u2018buying the dip\u2019 is near an all-time high. Why that\u2019s a warning sign for stocks.",
+   "title": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
-   "published": "Thu, 03 Dec 2026 21:29:00"
+   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "published": "Fri, 04 Dec 2026 11:15:00"
   },
   {
-   "title": "Congress is fired up about Nvidia. Jensen Huang\u2019s Washington problems are just beginning.",
+   "title": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
-   "published": "Thu, 03 Dec 2026 21:26:00"
+   "link": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+   "published": "Fri, 04 Dec 2026 09:58:00"
   }
  ],
  "summary": null,
