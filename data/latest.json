@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "generated": "2026-12-04T10:46:08.812294Z",
+ "date": "2026-12-04",
+ "generated": "2026-12-05T02:59:59.036238Z",
  "level": "Elevated",
  "health": 75,
  "score": 25,
@@ -15,9 +15,9 @@
    "name": "Valuation (QQQ trailing P/E)",
    "group": "stretch",
    "status": "ok",
-   "value": 25.2,
+   "value": 24.6,
    "threshold": "P/E > 32 (2021 peak zone ~35-40; 2015-24 typical ~22-28)",
-   "detail": "QQQ trailing P/E 25.2; price is -1.9% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
+   "detail": "QQQ trailing P/E 24.6; price is -4.5% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
    "source": "Yahoo Finance (yfinance)",
    "proxy": false,
    "weight": 0
@@ -27,9 +27,9 @@
    "name": "Mega-cap concentration",
    "group": "stretch",
    "status": "ok",
-   "value": -4.0,
+   "value": -5.3,
    "threshold": "> +5% in 6mo and at 1y high",
-   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -4.0% over 6 months.",
+   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -5.3% over 6 months.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 1
@@ -63,9 +63,9 @@
    "name": "Rates rising",
    "group": "trigger",
    "status": "ok",
-   "value": 0.29,
+   "value": 0.22,
    "threshold": "> +0.40 pts in 3mo",
-   "detail": "10Y yield 5.08%, +0.29 pts over 3 months.",
+   "detail": "10Y yield 5.02%, +0.22 pts over 3 months.",
    "source": "Yahoo Finance (^TNX)",
    "proxy": false,
    "weight": 0
@@ -75,9 +75,9 @@
    "name": "Credit stress (junk bonds vs Treasuries)",
    "group": "trigger",
    "status": "ok",
-   "value": -0.2,
+   "value": -0.0,
    "threshold": "HYG falls > 2% vs IEF in 20 days",
-   "detail": "High-yield bond fund is -0.2% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
+   "detail": "High-yield bond fund is -0.0% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
    "source": "Yahoo Finance (HYG, IEF)",
    "proxy": true,
    "weight": 1
@@ -87,9 +87,9 @@
    "name": "Fear spike",
    "group": "trigger",
    "status": "ok",
-   "value": 20.5,
+   "value": 21.7,
    "threshold": "VIX > 1.25x its 50-day avg",
-   "detail": "VIX 20.5 is 1.03x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
+   "detail": "VIX 21.7 is 1.09x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
    "source": "Yahoo Finance (^VIX)",
    "proxy": true,
    "weight": 1
@@ -99,9 +99,9 @@
    "name": "Trend breakdown",
    "group": "trigger",
    "status": "warn",
-   "value": -11.5,
+   "value": -13.9,
    "threshold": "below 50-day avg or > 7% off high",
-   "detail": "QQQ -11.5% from 1y high; below 50-day, below 200-day avg.",
+   "detail": "QQQ -13.9% from 1y high; below 50-day, below 200-day avg.",
    "source": "Yahoo Finance",
    "proxy": false,
    "weight": 1
@@ -111,9 +111,9 @@
    "name": "Insider selling",
    "group": "trigger",
    "status": "ok",
-   "value": 0.96,
+   "value": 1.03,
    "threshold": "last-90d sales > 1.5x prior average, with ~no buying (unvalidated)",
-   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $975M in 90 days vs $1014M per-90d baseline (0.96x); bought $0.0M.",
+   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $975M in 90 days vs $950M per-90d baseline (1.03x); bought $0.0M.",
    "source": "SEC EDGAR Form 4",
    "proxy": false,
    "weight": 1
@@ -123,20 +123,16 @@
    "name": "Semiconductor leadership break (AI narrative proxy)",
    "group": "trigger",
    "status": "ok",
-   "value": 0.2,
+   "value": -2.9,
    "threshold": "SMH lags QQQ by > 5pts over 10 days",
-   "detail": "SMH +2.1% over 10 days (+0.2 pts vs QQQ). Best-performing signal in backtests.",
+   "detail": "SMH -1.5% over 10 days (-2.9 pts vs QQQ). Best-performing signal in backtests.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 2
   }
  ],
- "qqq_last": 672.16,
+ "qqq_last": 654.41,
  "qqq_series": [
-  [
-   "2025-12-05",
-   625.48
-  ],
   [
    "2025-12-08",
    624.28
@@ -1132,12 +1128,16 @@
   [
    "2026-12-03",
    672.16
+  ],
+  [
+   "2026-12-04",
+   654.41
   ]
  ],
  "disclaimer": "Educational analysis only. Not investment advice. Past signals do not predict future returns.",
- "ai_heat": 61.5,
+ "ai_heat": 61.4,
  "ai_health": 39,
  "ai_zone": "Warning",
  "ai_indicators": 62,
- "ai_updated": "2026-12-04T21:17:09.310231Z"
+ "ai_updated": "2026-12-05T03:51:45.247626Z"
 }
