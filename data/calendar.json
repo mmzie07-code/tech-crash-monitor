@@ -1,32 +1,8 @@
 {
- "generated": "2026-12-05T03:49:16.013652Z",
- "today": "2026-12-05",
+ "generated": "2026-12-08T02:38:37.125647Z",
+ "today": "2026-12-08",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-07-data-g-19-consumer-credit",
-   "date": "2026-12-07",
-   "time": "3:00 PM",
-   "kind": "data",
-   "title": "G.19 - Consumer Credit",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. ",
-   "extra": null,
-   "source": "Federal Reserve",
-   "link": null
-  },
-  {
-   "id": "2026-12-07-data-h-10-foreign-exchange-rates",
-   "date": "2026-12-07",
-   "time": "4:15 PM",
-   "kind": "data",
-   "title": "H.10 - Foreign Exchange Rates",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. ",
-   "extra": null,
-   "source": "Federal Reserve",
-   "link": null
-  },
   {
    "id": "2026-12-08-earnings-bhp-group-limited-bhp-reports-earnings",
    "date": "2026-12-08",
@@ -36,7 +12,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
    "extra": {
-    "market_cap_b": 192,
+    "market_cap_b": 193,
     "eps_forecast": ""
    },
    "source": "",
@@ -51,7 +27,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.09.",
    "extra": {
-    "market_cap_b": 82,
+    "market_cap_b": 78,
     "eps_forecast": "$3.09"
    },
    "source": "",
@@ -107,7 +83,7 @@
    "importance": "high",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.45.",
    "extra": {
-    "market_cap_b": 1643,
+    "market_cap_b": 1514,
     "eps_forecast": "$3.45"
    },
    "source": "",
@@ -135,10 +111,10 @@
    "kind": "earnings",
    "title": "Costco Wholesale (COST) reports earnings",
    "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $4.88.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $4.90.",
    "extra": {
-    "market_cap_b": 485,
-    "eps_forecast": "$4.88"
+    "market_cap_b": 490,
+    "eps_forecast": "$4.90"
    },
    "source": "",
    "link": null
@@ -206,7 +182,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.56.",
    "extra": {
-    "market_cap_b": 326,
+    "market_cap_b": 295,
     "eps_forecast": "$1.56"
    },
    "source": "",
@@ -222,6 +198,96 @@
    "why": "A routine Federal Reserve statistical release. ",
    "extra": null,
    "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-earnings-micron-technology-mu-reports-earnings",
+   "date": "2026-12-17",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Micron Technology (MU) reports earnings",
+   "importance": "high",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $37.95.",
+   "extra": {
+    "market_cap_b": 824,
+    "eps_forecast": "$37.95"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-earnings-accenture-acn-reports-earnings",
+   "date": "2026-12-17",
+   "time": "Before open",
+   "kind": "earnings",
+   "title": "Accenture (ACN) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.90.",
+   "extra": {
+    "market_cap_b": 172,
+    "eps_forecast": "$3.90"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-earnings-cintas-ctas-reports-earnings",
+   "date": "2026-12-17",
+   "time": "Before open",
+   "kind": "earnings",
+   "title": "Cintas (CTAS) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.36.",
+   "extra": {
+    "market_cap_b": 88,
+    "eps_forecast": "$1.36"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-earnings-nike-nke-reports-earnings",
+   "date": "2026-12-17",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Nike (NKE) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $0.34.",
+   "extra": {
+    "market_cap_b": 52,
+    "eps_forecast": "$0.34"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-earnings-heico-hei-reports-earnings",
+   "date": "2026-12-17",
+   "time": "Time TBA",
+   "kind": "earnings",
+   "title": "Heico (HEI) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.62.",
+   "extra": {
+    "market_cap_b": 51,
+    "eps_forecast": "$1.62"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-17-earnings-heico-hei-a-reports-earnings",
+   "date": "2026-12-17",
+   "time": "Time TBA",
+   "kind": "earnings",
+   "title": "Heico (HEI.A) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
+   "extra": {
+    "market_cap_b": 51,
+    "eps_forecast": ""
+   },
+   "source": "",
    "link": null
   },
   {
