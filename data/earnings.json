@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-08T07:58:33.632847Z",
+ "generated": "2026-12-08T23:47:48.470228Z",
  "ai_summaries": false,
  "days": [
   {
    "date": "2026-12-08",
-   "reported_total": 45,
+   "reported_total": 40,
    "top": [
     {
      "symbol": "BHP",
      "name": "BHP Group Limited",
-     "market_cap_b": 193.1,
+     "market_cap_b": 192.6,
      "eps": null,
      "eps_estimate": null,
      "surprise_pct": null,
@@ -25,7 +25,7 @@
     {
      "symbol": "SNPS",
      "name": "Synopsys",
-     "market_cap_b": 77.9,
+     "market_cap_b": 76.6,
      "eps": null,
      "eps_estimate": 3.09,
      "surprise_pct": null,
@@ -41,7 +41,7 @@
     {
      "symbol": "AZO",
      "name": "AutoZone",
-     "market_cap_b": 50.6,
+     "market_cap_b": 52.1,
      "eps": null,
      "eps_estimate": 36.06,
      "surprise_pct": null,
@@ -55,25 +55,9 @@
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AZO&type=8-K&dateb=&owner=include&count=10"
     },
     {
-     "symbol": "SUNB",
-     "name": "Sunbelt Rentals Holdings",
-     "market_cap_b": 33.7,
-     "eps": null,
-     "eps_estimate": 1.16,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
-     "bullets": [
-      "Scheduled to report before the open.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $1.16.",
-      "Covers the quarter ending Oct 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SUNB&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
      "symbol": "CASY",
      "name": "Caseys General Stores",
-     "market_cap_b": 26.7,
+     "market_cap_b": 26.6,
      "eps": null,
      "eps_estimate": 5.78,
      "surprise_pct": null,
@@ -89,7 +73,7 @@
     {
      "symbol": "SAIL",
      "name": "SailPoint",
-     "market_cap_b": 15.0,
+     "market_cap_b": 13.5,
      "eps": null,
      "eps_estimate": 0.08,
      "surprise_pct": null,
@@ -105,13 +89,13 @@
     {
      "symbol": "GME",
      "name": "GameStop",
-     "market_cap_b": 12.7,
+     "market_cap_b": 13.0,
      "eps": null,
      "eps_estimate": 0.2,
      "surprise_pct": null,
-     "timing": "time-not-supplied",
+     "timing": "time-pre-market",
      "bullets": [
-      "Report time wasn't listed by the data source.",
+      "Scheduled to report before the open.",
       "Results aren't posted in our data yet. Analysts expected EPS of $0.20.",
       "Covers the quarter ending Oct 2026."
      ],
@@ -121,7 +105,7 @@
     {
      "symbol": "LULU",
      "name": "lululemon athletica inc.",
-     "market_cap_b": 10.8,
+     "market_cap_b": 10.2,
      "eps": null,
      "eps_estimate": 0.99,
      "surprise_pct": null,
@@ -137,7 +121,7 @@
     {
      "symbol": "NAVN",
      "name": "Navan",
-     "market_cap_b": 7.7,
+     "market_cap_b": 7.6,
      "eps": null,
      "eps_estimate": -0.01,
      "surprise_pct": null,
@@ -153,7 +137,7 @@
     {
      "symbol": "CNM",
      "name": "Core & Main",
-     "market_cap_b": 7.7,
+     "market_cap_b": 7.4,
      "eps": null,
      "eps_estimate": 0.86,
      "surprise_pct": null,
@@ -165,24 +149,40 @@
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CNM&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "OLLI",
+     "name": "Ollie's Bargain Outlet Holdings",
+     "market_cap_b": 5.5,
+     "eps": null,
+     "eps_estimate": 0.77,
+     "surprise_pct": null,
+     "timing": "time-pre-market",
+     "bullets": [
+      "Scheduled to report before the open.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $0.77.",
+      "Covers the quarter ending Oct 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=OLLI&type=8-K&dateb=&owner=include&count=10"
     }
    ]
   },
   {
    "date": "2026-12-07",
-   "reported_total": 11,
+   "reported_total": 7,
    "top": [
     {
      "symbol": "TOL",
      "name": "Toll Brothers",
-     "market_cap_b": 13.4,
-     "eps": 4.58,
+     "market_cap_b": 13.3,
+     "eps": 4.11,
      "eps_estimate": 4.88,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": -15.78,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $4.58 versus $4.88 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $4.11 versus $4.88 expected, so the company missed estimates by 15.8%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,

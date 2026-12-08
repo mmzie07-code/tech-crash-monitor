@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:00:21.277190Z",
+ "generated": "2026-12-08T23:48:39.591189Z",
  "today": "2026-12-08",
  "timezone": "US Eastern",
  "events": [
@@ -27,7 +27,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.09.",
    "extra": {
-    "market_cap_b": 78,
+    "market_cap_b": 77,
     "eps_forecast": "$3.09"
    },
    "source": "",
@@ -42,7 +42,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $36.06.",
    "extra": {
-    "market_cap_b": 51,
+    "market_cap_b": 52,
     "eps_forecast": "$36.06"
    },
    "source": "",
@@ -55,10 +55,12 @@
    "kind": "data",
    "title": "Trade balance (imports and exports)",
    "importance": "low",
-   "why": "Shows whether the US is buying more from the world than it sells. Matters more when tariffs and trade policy are in the news.",
-   "extra": null,
-   "source": "",
-   "link": null
+   "why": "A US government economic release.",
+   "extra": {
+    "bea_key": "u.s. international trade in goods and se"
+   },
+   "source": "BEA",
+   "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
   },
   {
    "id": "2026-12-09-fed-fed-interest-rate-decision-fomc",
@@ -83,7 +85,7 @@
    "importance": "high",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.45.",
    "extra": {
-    "market_cap_b": 1514,
+    "market_cap_b": 1481,
     "eps_forecast": "$3.45"
    },
    "source": "",
@@ -98,7 +100,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $5.11.",
    "extra": {
-    "market_cap_b": 85,
+    "market_cap_b": 84,
     "eps_forecast": "$5.11"
    },
    "source": "",
@@ -113,7 +115,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $4.90.",
    "extra": {
-    "market_cap_b": 490,
+    "market_cap_b": 486,
     "eps_forecast": "$4.90"
    },
    "source": "",
@@ -182,7 +184,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.56.",
    "extra": {
-    "market_cap_b": 295,
+    "market_cap_b": 287,
     "eps_forecast": "$1.56"
    },
    "source": "",
@@ -209,7 +211,7 @@
    "importance": "high",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $37.95.",
    "extra": {
-    "market_cap_b": 824,
+    "market_cap_b": 768,
     "eps_forecast": "$37.95"
    },
    "source": "",
@@ -224,7 +226,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.90.",
    "extra": {
-    "market_cap_b": 172,
+    "market_cap_b": 166,
     "eps_forecast": "$3.90"
    },
    "source": "",
@@ -239,7 +241,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.36.",
    "extra": {
-    "market_cap_b": 88,
+    "market_cap_b": 87,
     "eps_forecast": "$1.36"
    },
    "source": "",
@@ -252,40 +254,10 @@
    "kind": "earnings",
    "title": "Nike (NKE) reports earnings",
    "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $0.34.",
-   "extra": {
-    "market_cap_b": 52,
-    "eps_forecast": "$0.34"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-17-earnings-heico-hei-reports-earnings",
-   "date": "2026-12-17",
-   "time": "Time TBA",
-   "kind": "earnings",
-   "title": "Heico (HEI) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.62.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $0.36.",
    "extra": {
     "market_cap_b": 51,
-    "eps_forecast": "$1.62"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-17-earnings-heico-hei-a-reports-earnings",
-   "date": "2026-12-17",
-   "time": "Time TBA",
-   "kind": "earnings",
-   "title": "Heico (HEI.A) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
-   "extra": {
-    "market_cap_b": 51,
-    "eps_forecast": ""
+    "eps_forecast": "$0.36"
    },
    "source": "",
    "link": null
