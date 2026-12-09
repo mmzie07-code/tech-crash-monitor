@@ -1,40 +1,40 @@
 {
- "date": "2026-12-07",
- "generated": "2026-12-08T08:15:53.004696Z",
- "headline": "US stocks finished lower. The S&P 500 fell 1.02%, with 1 of 11 sectors up.",
+ "date": "2026-12-08",
+ "generated": "2026-12-09T06:59:52.702936Z",
+ "headline": "US stocks finished higher. The S&P 500 rose 0.48%, with 4 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: -1.02% today, -1.78% this month, +5.31% this year",
-    "Dow Jones: -0.67% today, -2.14% this month, +4.21% this year",
-    "Nasdaq Composite: -1.49% today, -2.01% this month, +2.54% this year",
-    "Russell 2000: -1.72% today, -0.17% this month, +8.65% this year"
+    "S&P 500: +0.48% today, -1.62% this month, +5.81% this year",
+    "Dow Jones: +0.63% today, -1.07% this month, +4.87% this year",
+    "Nasdaq Composite: +0.84% today, -2.25% this month, +3.40% this year",
+    "Russell 2000: -0.32% today, -1.37% this month, +8.30% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Communication +1.74%, Health Care -0.02%, Consumer Staples -0.18%",
-    "Lagging: Technology -2.23%, Industrials -2.19%, Consumer Discretionary -2.18%",
-    "1 of 11 sectors rose."
+    "Leading: Communication +1.69%, Technology +1.48%, Energy +0.27%",
+    "Lagging: Materials -1.14%, Utilities -1.00%, Consumer Staples -0.51%",
+    "4 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 23.26 (+7.34% today)",
-    "10-year Treasury yield: 5.00% (-0.02 pts today)",
-    "US dollar index: 104.63 (-0.01% today)",
-    "Crude oil: 81.08 (-0.63% today)",
-    "Gold: 3,814.80 (+0.79% today)",
-    "Bitcoin: 47,483.20 (+0.17% today)"
+    "VIX (fear gauge): 21.83 (-6.15% today)",
+    "10-year Treasury yield: 5.00% (+0.00 pts today)",
+    "US dollar index: 104.78 (+0.04% today)",
+    "Crude oil: 82.28 (-0.01% today)",
+    "Gold: 3,781.30 (-0.42% today)",
+    "Bitcoin: 47,481.16 (+0.16% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "A 4.0-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "A 2.8-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
@@ -49,60 +49,60 @@
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-04).",
-    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
+    "Market health score 50 out of 100 (Warning; higher is better) (-25 from 75 on 2026-12-07).",
+    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy).",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
   }
  ],
  "headlines": [
   {
-   "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "published": "Tue, 08 Dec 2026 00:00:31"
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "published": "Wed, 09 Dec 2026 03:01:08"
   },
   {
-   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "published": "Tue, 08 Dec 2026 07:53:49"
+   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "published": "Wed, 09 Dec 2026 06:24:15"
   },
   {
-   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "published": "Tue, 08 Dec 2026 06:31:53"
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "published": "Wed, 09 Dec 2026 06:00:01"
   },
   {
-   "title": "Treasury yields little changed ahead of Fed\u2019s December meeting",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-   "published": "Tue, 08 Dec 2026 07:17:47"
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "published": "Wed, 09 Dec 2026 06:03:11"
   },
   {
-   "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
+   "title": "How to stop money anxiety from ruining your holidays",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-   "published": "Tue, 08 Dec 2026 00:38:00"
+   "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "published": "Wed, 09 Dec 2026 04:08:00"
   },
   {
-   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-   "published": "Tue, 08 Dec 2026 00:27:00"
+   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "published": "Wed, 09 Dec 2026 02:30:00"
   },
   {
-   "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+   "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "published": "Mon, 07 Dec 2026 23:15:00"
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "published": "Wed, 09 Dec 2026 02:15:00"
   },
   {
-   "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-   "published": "Mon, 07 Dec 2026 21:51:00"
+   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "published": "Wed, 09 Dec 2026 01:03:00"
   }
  ],
  "summary": null,

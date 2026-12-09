@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:48:46.909131Z",
+ "generated": "2026-12-09T06:48:23.413506Z",
  "as_of": "2026-12-08",
  "regime": "S&P 500 below its 200-day average and the market is nervous (VIX 20-30)",
  "history_from": "1985-01-02",
@@ -34,32 +34,30 @@
     "worst": -4.8,
     "best": 5.5
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 7.6% below its 1-year high.",
-    "VIX at 23.3: investors are nervous.",
+    "S&P 500 is 7.2% below its 1-year high.",
+    "VIX at 21.8: investors are nervous.",
     "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100."
+    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100."
    ],
    "events": [
     {
-     "date": "2026-12-08",
-     "time": "Time TBA",
-     "title": "BHP Group Limited (BHP) reports earnings",
-     "importance": "medium"
+     "date": "2026-12-09",
+     "time": "2:00 PM",
+     "title": "Fed interest-rate decision (FOMC)",
+     "importance": "high"
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "time": "After close",
-     "title": "Synopsys (SNPS) reports earnings",
-     "importance": "medium"
+     "title": "Broadcom (AVGO) reports earnings",
+     "importance": "high"
     },
     {
-     "date": "2026-12-08",
-     "time": "Before open",
-     "title": "AutoZone (AZO) reports earnings",
+     "date": "2026-12-09",
+     "time": "After close",
+     "title": "Adobe (ADBE) reports earnings",
      "importance": "medium"
     }
    ]
@@ -94,32 +92,18 @@
     "worst": -4.8,
     "best": 5.5
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 7.6% below its 1-year high.",
-    "VIX at 23.3: investors are nervous.",
+    "S&P 500 is 7.2% below its 1-year high.",
+    "VIX at 21.8: investors are nervous.",
     "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100."
+    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100."
    ],
    "events": [
     {
-     "date": "2026-12-09",
-     "time": "2:00 PM",
-     "title": "Fed interest-rate decision (FOMC)",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "time": "After close",
-     "title": "Broadcom (AVGO) reports earnings",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "After close",
-     "title": "Adobe (ADBE) reports earnings",
+     "title": "Costco Wholesale (COST) reports earnings",
      "importance": "medium"
     }
    ]
@@ -154,35 +138,15 @@
     "worst": -11.5,
     "best": 9.9
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 7.6% below its 1-year high.",
-    "VIX at 23.3: investors are nervous.",
+    "S&P 500 is 7.2% below its 1-year high.",
+    "VIX at 21.8: investors are nervous.",
     "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
+    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
-    {
-     "date": "2026-12-08",
-     "time": "Time TBA",
-     "title": "BHP Group Limited (BHP) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "After close",
-     "title": "Synopsys (SNPS) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "Before open",
-     "title": "AutoZone (AZO) reports earnings",
-     "importance": "medium"
-    },
     {
      "date": "2026-12-09",
      "time": "2:00 PM",
@@ -257,14 +221,12 @@
     "worst": -28.0,
     "best": 14.6
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 7.6% below its 1-year high.",
-    "VIX at 23.3: investors are nervous.",
+    "S&P 500 is 7.2% below its 1-year high.",
+    "VIX at 21.8: investors are nervous.",
     "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
+    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
@@ -331,14 +293,13 @@
     "best": 49.5
    },
    "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet).",
-    "QQQ trailing P/E is 24.2, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
+    "QQQ trailing P/E is 24.4, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
    ],
    "bear": [
-    "S&P 500 is 7.6% below its 1-year high.",
-    "VIX at 23.3: investors are nervous.",
+    "S&P 500 is 7.2% below its 1-year high.",
+    "VIX at 21.8: investors are nervous.",
     "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
+    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [

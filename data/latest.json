@@ -1,12 +1,12 @@
 {
- "date": "2026-12-07",
- "generated": "2026-12-08T07:14:11.156170Z",
- "level": "Elevated",
- "health": 75,
- "score": 25,
+ "date": "2026-12-08",
+ "generated": "2026-12-09T06:01:45.206733Z",
+ "level": "High",
+ "health": 50,
+ "score": 50,
  "stretch": 33,
- "trigger": 17,
- "warnings": 2,
+ "trigger": 50,
+ "warnings": 3,
  "evaluated": 9,
  "total": 10,
  "checks": [
@@ -15,9 +15,9 @@
    "name": "Valuation (QQQ trailing P/E)",
    "group": "stretch",
    "status": "ok",
-   "value": 24.2,
+   "value": 24.4,
    "threshold": "P/E > 32 (2021 peak zone ~35-40; 2015-24 typical ~22-28)",
-   "detail": "QQQ trailing P/E 24.2; price is -6.0% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
+   "detail": "QQQ trailing P/E 24.4; price is -5.2% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
    "source": "Yahoo Finance (yfinance)",
    "proxy": false,
    "weight": 0
@@ -27,9 +27,9 @@
    "name": "Mega-cap concentration",
    "group": "stretch",
    "status": "ok",
-   "value": -5.3,
+   "value": -5.1,
    "threshold": "> +5% in 6mo and at 1y high",
-   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -5.3% over 6 months.",
+   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -5.1% over 6 months.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 1
@@ -63,9 +63,9 @@
    "name": "Rates rising",
    "group": "trigger",
    "status": "ok",
-   "value": 0.17,
+   "value": 0.06,
    "threshold": "> +0.40 pts in 3mo",
-   "detail": "10Y yield 5.00%, +0.17 pts over 3 months.",
+   "detail": "10Y yield 5.00%, +0.06 pts over 3 months.",
    "source": "Yahoo Finance (^TNX)",
    "proxy": false,
    "weight": 0
@@ -75,9 +75,9 @@
    "name": "Credit stress (junk bonds vs Treasuries)",
    "group": "trigger",
    "status": "ok",
-   "value": -0.4,
+   "value": -0.7,
    "threshold": "HYG falls > 2% vs IEF in 20 days",
-   "detail": "High-yield bond fund is -0.4% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
+   "detail": "High-yield bond fund is -0.7% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
    "source": "Yahoo Finance (HYG, IEF)",
    "proxy": true,
    "weight": 1
@@ -87,9 +87,9 @@
    "name": "Fear spike",
    "group": "trigger",
    "status": "ok",
-   "value": 23.3,
+   "value": 21.8,
    "threshold": "VIX > 1.25x its 50-day avg",
-   "detail": "VIX 23.3 is 1.17x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
+   "detail": "VIX 21.8 is 1.09x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
    "source": "Yahoo Finance (^VIX)",
    "proxy": true,
    "weight": 1
@@ -99,9 +99,9 @@
    "name": "Trend breakdown",
    "group": "trigger",
    "status": "warn",
-   "value": -15.2,
+   "value": -14.5,
    "threshold": "below 50-day avg or > 7% off high",
-   "detail": "QQQ -15.2% from 1y high; below 50-day, below 200-day avg.",
+   "detail": "QQQ -14.5% from 1y high; below 50-day, below 200-day avg.",
    "source": "Yahoo Finance",
    "proxy": false,
    "weight": 1
@@ -122,21 +122,17 @@
    "id": 10,
    "name": "Semiconductor leadership break (AI narrative proxy)",
    "group": "trigger",
-   "status": "ok",
-   "value": -0.1,
+   "status": "warn",
+   "value": -7.9,
    "threshold": "SMH lags QQQ by > 5pts over 10 days",
-   "detail": "SMH +5.8% over 10 days (-0.1 pts vs QQQ). Best-performing signal in backtests.",
+   "detail": "SMH -8.1% over 10 days (-7.9 pts vs QQQ). Best-performing signal in backtests.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 2
   }
  ],
- "qqq_last": 644.16,
+ "qqq_last": 649.73,
  "qqq_series": [
-  [
-   "2025-12-09",
-   625.05
-  ],
   [
    "2025-12-10",
    627.61
@@ -1132,12 +1128,16 @@
   [
    "2026-12-07",
    644.16
+  ],
+  [
+   "2026-12-08",
+   649.73
   ]
  ],
  "disclaimer": "Educational analysis only. Not investment advice. Past signals do not predict future returns.",
- "ai_heat": 60.2,
- "ai_health": 40,
+ "ai_heat": 56.7,
+ "ai_health": 43,
  "ai_zone": "Warning",
- "ai_indicators": 62,
- "ai_updated": "2026-12-08T23:51:17.627078Z"
+ "ai_indicators": 58,
+ "ai_updated": "2026-12-09T06:50:24.319850Z"
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T23:48:22.444002Z",
- "asof": "2026-12-08",
+ "generated": "2026-12-09T06:47:59.813663Z",
+ "asof": "2026-12-09",
  "priced": [
   {
    "sym": "FBLLU",
@@ -977,7 +977,7 @@
    "perf": {
     "first_day_pct": 26.5,
     "now_pct": -17.8,
-    "last": 12.32,
+    "last": 12.33,
     "last_date": "2026-12-08",
     "first_trade": "2026-07-27"
    }
@@ -1487,7 +1487,7 @@
    "perf": {
     "first_day_pct": 19.2,
     "now_pct": 0.1,
-    "last": 135.12,
+    "last": 135.13,
     "last_date": "2026-12-08",
     "first_trade": "2026-06-12"
    }
@@ -1609,8 +1609,8 @@
    "lockup": "2026-12-06",
    "perf": {
     "first_day_pct": 0.1,
-    "now_pct": 8.2,
-    "last": 11.9,
+    "now_pct": 8.3,
+    "last": 11.91,
     "last_date": "2026-12-08",
     "first_trade": "2026-06-09"
    }
@@ -2008,27 +2008,6 @@
    "date": "2026-10-13",
    "amount": 287500000.0,
    "spac": true
-  },
-  {
-   "sym": "PTRT",
-   "name": "Patriot Mobile Inc.",
-   "date": "2026-10-09",
-   "amount": 10000000.0,
-   "spac": false
-  },
-  {
-   "sym": "OPAY",
-   "name": "OPAY Ltd",
-   "date": "2026-10-09",
-   "amount": 386400000.0,
-   "spac": false
-  },
-  {
-   "sym": "SWA",
-   "name": "Simwon America Corp.",
-   "date": "2026-10-09",
-   "amount": 41250000.0,
-   "spac": false
   }
  ],
  "withdrawn_30d": 14,
