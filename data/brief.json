@@ -1,108 +1,116 @@
 {
- "date": "2026-12-08",
- "generated": "2026-12-09T06:59:52.702936Z",
- "headline": "US stocks finished higher. The S&P 500 rose 0.48%, with 4 of 11 sectors up.",
+ "date": "2026-12-09",
+ "generated": "2026-12-10T10:51:47.902789Z",
+ "headline": "US stocks finished little changed. The S&P 500 rose 0.01%, with 5 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: +0.48% today, -1.62% this month, +5.81% this year",
-    "Dow Jones: +0.63% today, -1.07% this month, +4.87% this year",
-    "Nasdaq Composite: +0.84% today, -2.25% this month, +3.40% this year",
-    "Russell 2000: -0.32% today, -1.37% this month, +8.30% this year"
+    "S&P 500: +0.01% today, -3.87% this month, +5.83% this year",
+    "Dow Jones: -0.01% today, -3.16% this month, +4.86% this year",
+    "Nasdaq Composite: +0.16% today, -4.71% this month, +3.56% this year",
+    "Russell 2000: +0.68% today, -3.73% this month, +9.04% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Communication +1.69%, Technology +1.48%, Energy +0.27%",
-    "Lagging: Materials -1.14%, Utilities -1.00%, Consumer Staples -0.51%",
-    "4 of 11 sectors rose."
+    "Leading: Materials +1.27%, Industrials +1.09%, Technology +0.83%",
+    "Lagging: Health Care -0.70%, Consumer Staples -0.64%, Consumer Discretionary -0.41%",
+    "5 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 21.83 (-6.15% today)",
-    "10-year Treasury yield: 5.00% (+0.00 pts today)",
-    "US dollar index: 104.78 (+0.04% today)",
-    "Crude oil: 82.28 (-0.01% today)",
-    "Gold: 3,781.30 (-0.42% today)",
-    "Bitcoin: 47,481.16 (+0.16% today)"
+    "VIX (fear gauge): 21.55 (+3.96% today)",
+    "10-year Treasury yield: 4.94% (-0.07 pts today)",
+    "US dollar index: 104.80 (+0.15% today)",
+    "Crude oil: 82.15 (+0.17% today)",
+    "Gold: 3,787.60 (-0.37% today)",
+    "Bitcoin: 47,783.83 (-5.23% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "A 2.8-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "The 10-year yield moved -0.07 points to 4.94%. Higher yields make safer bonds more competitive with stocks and can weigh on expensive growth and tech shares.",
+    "Bitcoin moved -5.23%, showing appetite (or lack of it) for speculative assets."
    ]
   },
   {
    "title": "Coming up",
    "bullets": [
-    "Wed Dec 9, 2:00 PM ET: Fed interest-rate decision (FOMC)",
-    "Wed Dec 9, After close: Broadcom (AVGO) reports earnings",
     "Thu Dec 17, After close: Micron Technology (MU) reports earnings",
-    "Wed Dec 23, 8:30 AM ET: Personal income and spending, including PCE inflation"
+    "Wed Dec 23, 8:30 AM ET: Personal income and spending, including PCE inflation",
+    "Wed Dec 30, 2:00 PM ET: FOMC minutes (meeting of December 8-9)",
+    "Wed Jan 27, 2:00 PM ET: Fed interest-rate decision (FOMC)"
+   ]
+  },
+  {
+   "title": "Just happened",
+   "bullets": [
+    "Broadcom: Broadcom reported after the close: missed estimates.",
+    "Fed interest-rate decision: The Fed raised interest rates to a target range of 4 to 4-1/4 percent."
    ]
   },
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 50 out of 100 (Warning; higher is better) (-25 from 75 on 2026-12-07).",
-    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy).",
+    "Market health score 75 out of 100 (Caution; higher is better) (+25 from 50 on 2026-12-08).",
+    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
   }
  ],
  "headlines": [
   {
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "published": "Wed, 09 Dec 2026 03:01:08"
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "published": "Wed, 09 Dec 2026 21:38:45"
   },
   {
-   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-   "published": "Wed, 09 Dec 2026 06:24:15"
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "published": "Wed, 09 Dec 2026 22:10:57"
   },
   {
-   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "title": "Assassin\u2019s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
-   "published": "Wed, 09 Dec 2026 06:00:01"
+   "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "published": "Thu, 10 Dec 2026 10:45:21"
   },
   {
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "published": "Wed, 09 Dec 2026 06:03:11"
+   "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+   "published": "Thu, 10 Dec 2026 05:47:09"
   },
   {
-   "title": "How to stop money anxiety from ruining your holidays",
+   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "published": "Wed, 09 Dec 2026 04:08:00"
+   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "published": "Thu, 10 Dec 2026 10:42:00"
   },
   {
-   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "title": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-   "published": "Wed, 09 Dec 2026 02:30:00"
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "Thu, 10 Dec 2026 10:16:00"
   },
   {
-   "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "published": "Wed, 09 Dec 2026 02:15:00"
+   "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+   "published": "Thu, 10 Dec 2026 10:09:00"
   },
   {
-   "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+   "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "published": "Wed, 09 Dec 2026 01:03:00"
+   "link": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
+   "published": "Thu, 10 Dec 2026 10:03:00"
   }
  ],
  "summary": null,
