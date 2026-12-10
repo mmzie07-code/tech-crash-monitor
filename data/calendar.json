@@ -1,52 +1,8 @@
 {
- "generated": "2026-12-09T06:48:14.053958Z",
- "today": "2026-12-09",
+ "generated": "2026-12-10T03:44:46.708228Z",
+ "today": "2026-12-10",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-09-fed-fed-interest-rate-decision-fomc",
-   "date": "2026-12-09",
-   "time": "2:00 PM",
-   "kind": "fed",
-   "title": "Fed interest-rate decision (FOMC)",
-   "importance": "high",
-   "why": "The Fed sets short-term interest rates. Changes ripple through mortgage and loan rates, savings yields, and stock valuations, especially growth and tech stocks. A press conference follows at 2:30 PM. This meeting also includes new economic projections.",
-   "extra": {
-    "meeting": "2026-12-09"
-   },
-   "source": "Federal Reserve",
-   "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
-  {
-   "id": "2026-12-09-earnings-broadcom-avgo-reports-earnings",
-   "date": "2026-12-09",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Broadcom (AVGO) reports earnings",
-   "importance": "high",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.45.",
-   "extra": {
-    "market_cap_b": 1481,
-    "eps_forecast": "$3.45"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-09-earnings-adobe-adbe-reports-earnings",
-   "date": "2026-12-09",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Adobe (ADBE) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $5.11.",
-   "extra": {
-    "market_cap_b": 84,
-    "eps_forecast": "$5.11"
-   },
-   "source": "",
-   "link": null
-  },
   {
    "id": "2026-12-10-earnings-costco-wholesale-cost-reports-earnings",
    "date": "2026-12-10",
@@ -56,7 +12,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $4.90.",
    "extra": {
-    "market_cap_b": 486,
+    "market_cap_b": 481,
     "eps_forecast": "$4.90"
    },
    "source": "",
@@ -125,8 +81,23 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.56.",
    "extra": {
-    "market_cap_b": 287,
+    "market_cap_b": 294,
     "eps_forecast": "$1.56"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-15-earnings-bhp-group-limited-bhp-reports-earnings",
+   "date": "2026-12-15",
+   "time": "Time TBA",
+   "kind": "earnings",
+   "title": "BHP Group Limited (BHP) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
+   "extra": {
+    "market_cap_b": 192,
+    "eps_forecast": ""
    },
    "source": "",
    "link": null
@@ -152,7 +123,7 @@
    "importance": "high",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $37.95.",
    "extra": {
-    "market_cap_b": 768,
+    "market_cap_b": 753,
     "eps_forecast": "$37.95"
    },
    "source": "",
@@ -167,7 +138,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.90.",
    "extra": {
-    "market_cap_b": 166,
+    "market_cap_b": 169,
     "eps_forecast": "$3.90"
    },
    "source": "",
@@ -182,7 +153,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.36.",
    "extra": {
-    "market_cap_b": 87,
+    "market_cap_b": 88,
     "eps_forecast": "$1.36"
    },
    "source": "",

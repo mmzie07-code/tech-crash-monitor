@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T06:48:23.413506Z",
- "as_of": "2026-12-08",
+ "generated": "2026-12-10T03:44:53.278471Z",
+ "as_of": "2026-12-09",
  "regime": "S&P 500 below its 200-day average and the market is nervous (VIX 20-30)",
  "history_from": "1985-01-02",
  "horizons": {
@@ -9,7 +9,7 @@
    "trading_days": 1,
    "threshold": 1.0,
    "all": {
-    "n": 10364,
+    "n": 10365,
     "up": 54,
     "median": 0.1,
     "p10": -1.1,
@@ -22,65 +22,7 @@
     "best": 11.6
    },
    "similar": {
-    "n": 1209,
-    "up": 50,
-    "median": 0.0,
-    "p10": -1.7,
-    "p25": -0.9,
-    "p75": 0.8,
-    "p90": 1.7,
-    "below": 23,
-    "above": 21,
-    "worst": -4.8,
-    "best": 5.5
-   },
-   "bull": [],
-   "bear": [
-    "S&P 500 is 7.2% below its 1-year high.",
-    "VIX at 21.8: investors are nervous.",
-    "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100."
-   ],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "time": "2:00 PM",
-     "title": "Fed interest-rate decision (FOMC)",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "After close",
-     "title": "Broadcom (AVGO) reports earnings",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "After close",
-     "title": "Adobe (ADBE) reports earnings",
-     "importance": "medium"
-    }
-   ]
-  },
-  "tomorrow": {
-   "label": "Tomorrow",
-   "trading_days": 1,
-   "threshold": 1.0,
-   "all": {
-    "n": 10364,
-    "up": 54,
-    "median": 0.1,
-    "p10": -1.1,
-    "p25": -0.4,
-    "p75": 0.6,
-    "p90": 1.2,
-    "below": 12,
-    "above": 13,
-    "worst": -20.5,
-    "best": 11.6
-   },
-   "similar": {
-    "n": 1209,
+    "n": 1210,
     "up": 50,
     "median": 0.0,
     "p10": -1.7,
@@ -108,12 +50,64 @@
     }
    ]
   },
+  "tomorrow": {
+   "label": "Tomorrow",
+   "trading_days": 1,
+   "threshold": 1.0,
+   "all": {
+    "n": 10365,
+    "up": 54,
+    "median": 0.1,
+    "p10": -1.1,
+    "p25": -0.4,
+    "p75": 0.6,
+    "p90": 1.2,
+    "below": 12,
+    "above": 13,
+    "worst": -20.5,
+    "best": 11.6
+   },
+   "similar": {
+    "n": 1210,
+    "up": 50,
+    "median": 0.0,
+    "p10": -1.7,
+    "p25": -0.9,
+    "p75": 0.8,
+    "p90": 1.7,
+    "below": 23,
+    "above": 21,
+    "worst": -4.8,
+    "best": 5.5
+   },
+   "bull": [],
+   "bear": [
+    "S&P 500 is 7.2% below its 1-year high.",
+    "VIX at 21.8: investors are nervous.",
+    "10-year yield is high at 5.00%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 50 out of 100."
+   ],
+   "events": [
+    {
+     "date": "2026-12-11",
+     "time": "2:15 PM",
+     "title": "Fed speaks: Governor Lisa D. Cook",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "2:00 PM",
+     "title": "Fed speaks: Governor Christopher J. Waller",
+     "importance": "medium"
+    }
+   ]
+  },
   "week": {
    "label": "Next week",
    "trading_days": 5,
    "threshold": 2.5,
    "all": {
-    "n": 10360,
+    "n": 10361,
     "up": 58,
     "median": 0.4,
     "p10": -2.5,
@@ -148,24 +142,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-09",
-     "time": "2:00 PM",
-     "title": "Fed interest-rate decision (FOMC)",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "After close",
-     "title": "Broadcom (AVGO) reports earnings",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "After close",
-     "title": "Adobe (ADBE) reports earnings",
-     "importance": "medium"
-    },
-    {
      "date": "2026-12-10",
      "time": "After close",
      "title": "Costco Wholesale (COST) reports earnings",
@@ -188,6 +164,36 @@
      "time": "After close",
      "title": "Oracle (ORCL) reports earnings",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "Time TBA",
+     "title": "BHP Group Limited (BHP) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "After close",
+     "title": "Micron Technology (MU) reports earnings",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "Before open",
+     "title": "Accenture (ACN) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "Before open",
+     "title": "Cintas (CTAS) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "After close",
+     "title": "Nike (NKE) reports earnings",
+     "importance": "medium"
     }
    ]
   },
@@ -196,7 +202,7 @@
    "trading_days": 21,
    "threshold": 5.0,
    "all": {
-    "n": 10344,
+    "n": 10345,
     "up": 64,
     "median": 1.3,
     "p10": -4.5,
@@ -231,18 +237,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-09",
-     "time": "2:00 PM",
-     "title": "Fed interest-rate decision (FOMC)",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "After close",
-     "title": "Broadcom (AVGO) reports earnings",
-     "importance": "high"
-    },
-    {
      "date": "2026-12-17",
      "time": "After close",
      "title": "Micron Technology (MU) reports earnings",
@@ -267,7 +261,7 @@
    "trading_days": 252,
    "threshold": 15.0,
    "all": {
-    "n": 10113,
+    "n": 10114,
     "up": 80,
     "median": 12.0,
     "p10": -11.8,
@@ -303,12 +297,6 @@
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
-    {
-     "date": "2026-12-09",
-     "time": "2:00 PM",
-     "title": "Fed interest-rate decision (FOMC)",
-     "importance": "high"
-    },
     {
      "date": "2026-12-30",
      "time": "2:00 PM",
