@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:12:54.445075Z",
+ "generated": "2026-12-11T11:52:06.592060Z",
  "as_of": "2026-12-10",
  "regime": "S&P 500 below its 200-day average and the market is nervous (VIX 20-30)",
  "history_from": "1985-01-02",
@@ -38,10 +38,10 @@
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
-    "S&P 500 is 7.2% below its 1-year high.",
-    "VIX at 21.6: investors are nervous.",
-    "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100."
+    "S&P 500 is 9.9% below its 1-year high.",
+    "VIX at 25.8: investors are nervous.",
+    "10-year yield is high at 4.93%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Fear spike; Trend breakdown); health score 50 out of 100."
    ],
    "events": [
     {
@@ -92,10 +92,10 @@
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
-    "S&P 500 is 7.2% below its 1-year high.",
-    "VIX at 21.6: investors are nervous.",
-    "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100."
+    "S&P 500 is 9.9% below its 1-year high.",
+    "VIX at 25.8: investors are nervous.",
+    "10-year yield is high at 4.93%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Fear spike; Trend breakdown); health score 50 out of 100."
    ],
    "events": [
     {
@@ -140,10 +140,10 @@
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
-    "S&P 500 is 7.2% below its 1-year high.",
-    "VIX at 21.6: investors are nervous.",
-    "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
+    "S&P 500 is 9.9% below its 1-year high.",
+    "VIX at 25.8: investors are nervous.",
+    "10-year yield is high at 4.93%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Fear spike; Trend breakdown); health score 50 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
@@ -255,10 +255,10 @@
     "Chip stocks are not lagging the market (our best-tested warning is quiet)."
    ],
    "bear": [
-    "S&P 500 is 7.2% below its 1-year high.",
-    "VIX at 21.6: investors are nervous.",
-    "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
+    "S&P 500 is 9.9% below its 1-year high.",
+    "VIX at 25.8: investors are nervous.",
+    "10-year yield is high at 4.93%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Fear spike; Trend breakdown); health score 50 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
@@ -314,13 +314,13 @@
    },
    "bull": [
     "Chip stocks are not lagging the market (our best-tested warning is quiet).",
-    "QQQ trailing P/E is 24.6, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
+    "QQQ trailing P/E is 23.8, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
    ],
    "bear": [
-    "S&P 500 is 7.2% below its 1-year high.",
-    "VIX at 21.6: investors are nervous.",
-    "10-year yield is high at 4.94%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 2 warning sign(s) flashing (AI capex vs revenue gap; Trend breakdown); health score 75 out of 100.",
+    "S&P 500 is 9.9% below its 1-year high.",
+    "VIX at 25.8: investors are nervous.",
+    "10-year yield is high at 4.93%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Fear spike; Trend breakdown); health score 50 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
