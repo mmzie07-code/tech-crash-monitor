@@ -1,47 +1,8 @@
 {
- "generated": "2026-12-10T10:40:31.102091Z",
- "today": "2026-12-10",
+ "generated": "2026-12-11T06:12:47.539272Z",
+ "today": "2026-12-11",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-10-earnings-costco-wholesale-cost-reports-earnings",
-   "date": "2026-12-10",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Costco Wholesale (COST) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $4.90.",
-   "extra": {
-    "market_cap_b": 481,
-    "eps_forecast": "$4.90"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-10-data-z-1-financial-accounts-of-the-united-states",
-   "date": "2026-12-10",
-   "time": "12:00 PM",
-   "kind": "data",
-   "title": "Z.1 - Financial Accounts of the United States",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. ",
-   "extra": null,
-   "source": "Federal Reserve",
-   "link": null
-  },
-  {
-   "id": "2026-12-10-data-weekly-jobless-claims",
-   "date": "2026-12-10",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "Weekly jobless claims",
-   "importance": "low",
-   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
-   "extra": null,
-   "source": "",
-   "link": null
-  },
   {
    "id": "2026-12-11-fed-fed-speaks-governor-lisa-d-cook",
    "date": "2026-12-11",
@@ -81,10 +42,25 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.56.",
    "extra": {
-    "market_cap_b": 294,
+    "market_cap_b": 300,
     "eps_forecast": "$1.56"
    },
    "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-15-fed-fed-speaks-vice-chair-for-supervision-michelle-w",
+   "date": "2026-12-15",
+   "time": "7:00 AM",
+   "kind": "fed",
+   "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
+   "importance": "medium",
+   "why": "Topic: Opening Remarks (via pre-recorded video). Fed officials' remarks can move markets when they hint at where interest rates are headed. The Chair's words carry the most weight.",
+   "extra": {
+    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+    "location": "At the Financial Stability Board Modernisation Virtual Outreach (Virtual)"
+   },
+   "source": "Federal Reserve",
    "link": null
   },
   {
@@ -96,10 +72,55 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
    "extra": {
-    "market_cap_b": 192,
+    "market_cap_b": 195,
     "eps_forecast": ""
    },
    "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-15-earnings-heico-hei-reports-earnings",
+   "date": "2026-12-15",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Heico (HEI) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.62.",
+   "extra": {
+    "market_cap_b": 50,
+    "eps_forecast": "$1.62"
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-15-earnings-heico-hei-a-reports-earnings",
+   "date": "2026-12-15",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Heico (HEI.A) reports earnings",
+   "importance": "medium",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
+   "extra": {
+    "market_cap_b": 50,
+    "eps_forecast": ""
+   },
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2026-12-16-fed-fed-speaks-vice-chair-for-supervision-michelle-w",
+   "date": "2026-12-16",
+   "time": "9:00 AM",
+   "kind": "fed",
+   "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
+   "importance": "medium",
+   "why": "Topic: Monetary Policy and Supervision and Regulation. Fed officials' remarks can move markets when they hint at where interest rates are headed. The Chair's words carry the most weight.",
+   "extra": {
+    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+    "location": "At the Yale CEO Summit, New York, N.Y. "
+   },
+   "source": "Federal Reserve",
    "link": null
   },
   {
@@ -123,7 +144,7 @@
    "importance": "high",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $37.95.",
    "extra": {
-    "market_cap_b": 753,
+    "market_cap_b": 837,
     "eps_forecast": "$37.95"
    },
    "source": "",
@@ -138,7 +159,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.90.",
    "extra": {
-    "market_cap_b": 169,
+    "market_cap_b": 163,
     "eps_forecast": "$3.90"
    },
    "source": "",
@@ -153,7 +174,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.36.",
    "extra": {
-    "market_cap_b": 88,
+    "market_cap_b": 89,
     "eps_forecast": "$1.36"
    },
    "source": "",
@@ -168,7 +189,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $0.36.",
    "extra": {
-    "market_cap_b": 51,
+    "market_cap_b": 52,
     "eps_forecast": "$0.36"
    },
    "source": "",
@@ -275,6 +296,18 @@
    "link": null
   },
   {
+   "id": "2026-12-31-data-weekly-jobless-claims",
+   "date": "2026-12-31",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Weekly jobless claims",
+   "importance": "low",
+   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
+   "extra": null,
+   "source": "",
+   "link": null
+  },
+  {
    "id": "2027-01-27-fed-fed-interest-rate-decision-fomc",
    "date": "2027-01-27",
    "time": "2:00 PM",
@@ -295,7 +328,7 @@
    "kind": "fed",
    "title": "Fed interest-rate decision (FOMC)",
    "importance": "high",
-   "why": "The Fed sets short-term interest rates. Changes ripple through mortgage and loan rates, savings yields, and stock valuations, especially growth and tech stocks. A press conference follows at 2:30 PM.",
+   "why": "The Fed sets short-term interest rates. Changes ripple through mortgage and loan rates, savings yields, and stock valuations, especially growth and tech stocks. A press conference follows at 2:30 PM. This meeting also includes new economic projections.",
    "extra": {
     "meeting": "2027-03-17"
    },
@@ -323,7 +356,7 @@
    "kind": "fed",
    "title": "Fed interest-rate decision (FOMC)",
    "importance": "high",
-   "why": "The Fed sets short-term interest rates. Changes ripple through mortgage and loan rates, savings yields, and stock valuations, especially growth and tech stocks. A press conference follows at 2:30 PM.",
+   "why": "The Fed sets short-term interest rates. Changes ripple through mortgage and loan rates, savings yields, and stock valuations, especially growth and tech stocks. A press conference follows at 2:30 PM. This meeting also includes new economic projections.",
    "extra": {
     "meeting": "2027-06-09"
    },
