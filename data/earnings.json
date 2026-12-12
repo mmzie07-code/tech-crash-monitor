@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-11T11:48:39.925910Z",
+ "generated": "2026-12-12T06:11:31.005625Z",
  "ai_summaries": false,
  "days": [
   {
    "date": "2026-12-10",
-   "reported_total": 33,
+   "reported_total": 31,
    "top": [
     {
      "symbol": "COST",
      "name": "Costco Wholesale",
-     "market_cap_b": 479.1,
-     "eps": 4.34,
+     "market_cap_b": 473.2,
+     "eps": 4.93,
      "eps_estimate": 4.92,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 0.2,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $4.34 versus $4.92 expected, so the company missed estimates.",
-      "Stock moved -1.4% on Dec 10 (before the report came out). Reaction comes the next session.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $4.93 versus $4.92 expected, so the company beat estimates by 0.2%.",
+      "Stock moved -1.4% on Dec 10.",
       "Covers the quarter ending Nov 2026."
      ],
      "ai_summary": null,
@@ -26,78 +26,94 @@
     {
      "symbol": "CIEN",
      "name": "Ciena",
-     "market_cap_b": 37.5,
-     "eps": 0.64,
-     "eps_estimate": 1.76,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
+     "market_cap_b": 33.1,
+     "eps": 1.6,
+     "eps_estimate": 1.77,
+     "surprise_pct": -9.6,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported before the open.",
-      "Earnings per share were $0.64 versus $1.76 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $1.60 versus $1.77 expected, so the company missed estimates by 9.6%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CIEN&type=8-K&dateb=&owner=include&count=10"
     },
     {
-     "symbol": "BIRK",
-     "name": "Birkenstock Holding",
-     "market_cap_b": 5.4,
-     "eps": 0.6,
-     "eps_estimate": 0.51,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
-     "bullets": [
-      "Reported before the open.",
-      "Earnings per share were $0.60 versus $0.51 expected, so the company beat estimates.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BIRK&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
      "symbol": "PL",
      "name": "Planet Labs PBC",
-     "market_cap_b": 4.3,
-     "eps": -0.19,
+     "market_cap_b": 4.5,
+     "eps": -0.05,
      "eps_estimate": -0.08,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 37.5,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $-0.19 versus $-0.08 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.05 versus $-0.08 expected, so the company beat estimates by 37.5%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PL&type=8-K&dateb=&owner=include&count=10"
     },
     {
+     "symbol": "BIRK",
+     "name": "Birkenstock Holding",
+     "market_cap_b": 4.1,
+     "eps": 0.6,
+     "eps_estimate": 0.51,
+     "surprise_pct": 17.65,
+     "timing": "time-not-supplied",
+     "bullets": [
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $0.60 versus $0.51 expected, so the company beat estimates by 17.6%.",
+      "Covers the quarter ending Sep 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BIRK&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
      "symbol": "FIZZ",
      "name": "National Beverage",
-     "market_cap_b": 3.8,
-     "eps": 0.49,
+     "market_cap_b": 3.7,
+     "eps": 0.36,
      "eps_estimate": null,
      "surprise_pct": null,
      "timing": "time-not-supplied",
      "bullets": [
       "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.49 (no analyst consensus available).",
+      "Earnings per share were $0.36 (no analyst consensus available).",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FIZZ&type=8-K&dateb=&owner=include&count=10"
     },
     {
+     "symbol": "KEN",
+     "name": "Kenon Holdings",
+     "market_cap_b": 3.2,
+     "eps": 1.13,
+     "eps_estimate": null,
+     "surprise_pct": null,
+     "timing": "time-not-supplied",
+     "bullets": [
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $1.13 (no analyst consensus available).",
+      "Covers the quarter ending Sep 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KEN&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
      "symbol": "UEC",
      "name": "Uranium Energy",
-     "market_cap_b": 3.0,
-     "eps": -0.02,
-     "eps_estimate": -0.09,
-     "surprise_pct": null,
-     "timing": "time-pre-market",
+     "market_cap_b": 2.5,
+     "eps": -0.09,
+     "eps_estimate": -0.04,
+     "surprise_pct": -125.0,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported before the open.",
-      "Earnings per share were $-0.02 versus $-0.09 expected, so the company beat estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.09 versus $-0.04 expected, so the company missed estimates by 125.0%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -106,39 +122,23 @@
     {
      "symbol": "RH",
      "name": "RH",
-     "market_cap_b": 1.7,
-     "eps": 1.71,
+     "market_cap_b": 1.6,
+     "eps": -0.16,
      "eps_estimate": 0.67,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": -123.88,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $1.71 versus $0.67 expected, so the company beat estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.16 versus $0.67 expected, so the company missed estimates by 123.9%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RH&type=8-K&dateb=&owner=include&count=10"
     },
     {
-     "symbol": "HUBG",
-     "name": "Hub Group",
-     "market_cap_b": 1.4,
-     "eps": 0.49,
-     "eps_estimate": 0.26,
-     "surprise_pct": null,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.49 versus $0.26 expected, so the company beat estimates.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HUBG&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
      "symbol": "VZLA",
      "name": "Vizsla Silver",
-     "market_cap_b": 1.2,
+     "market_cap_b": 1.1,
      "eps": -0.01,
      "eps_estimate": null,
      "surprise_pct": null,
@@ -160,7 +160,7 @@
     {
      "symbol": "AVGO",
      "name": "Broadcom",
-     "market_cap_b": 1510.2,
+     "market_cap_b": 1540.3,
      "eps": 3.6,
      "eps_estimate": 3.45,
      "surprise_pct": 4.35,
@@ -177,7 +177,7 @@
     {
      "symbol": "ADBE",
      "name": "Adobe",
-     "market_cap_b": 81.0,
+     "market_cap_b": 79.4,
      "eps": 5.14,
      "eps_estimate": 5.11,
      "surprise_pct": 0.59,
@@ -194,7 +194,7 @@
     {
      "symbol": "CHWY",
      "name": "Chewy",
-     "market_cap_b": 10.6,
+     "market_cap_b": 10.1,
      "eps": 0.19,
      "eps_estimate": 0.19,
      "surprise_pct": null,
@@ -210,7 +210,7 @@
     {
      "symbol": "CPB",
      "name": "The Campbell's",
-     "market_cap_b": 6.5,
+     "market_cap_b": 6.6,
      "eps": 0.45,
      "eps_estimate": 0.44,
      "surprise_pct": 2.27,
@@ -226,7 +226,7 @@
     {
      "symbol": "MTN",
      "name": "Vail Resorts",
-     "market_cap_b": 4.9,
+     "market_cap_b": 4.7,
      "eps": -5.83,
      "eps_estimate": -5.42,
      "surprise_pct": -7.56,
@@ -242,7 +242,7 @@
     {
      "symbol": "VRSA",
      "name": "Versa Bancorp",
-     "market_cap_b": 1.3,
+     "market_cap_b": 1.2,
      "eps": 0.24,
      "eps_estimate": 0.35,
      "surprise_pct": null,

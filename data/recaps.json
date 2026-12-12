@@ -1,7 +1,47 @@
 {
- "generated": "2026-12-11T11:52:06.634179Z",
+ "generated": "2026-12-12T06:13:05.877805Z",
  "ai_analysis_enabled": false,
  "recaps": [
+  {
+   "id": "2026-12-11-fed-fed-speaks-governor-lisa-d-cook",
+   "date": "2026-12-11",
+   "time": "2:15 PM",
+   "kind": "fed",
+   "title": "Fed speaks: Governor Lisa D. Cook",
+   "status": "pending",
+   "headline": "Recap coming soon.",
+   "bullets": [
+    "The official results for this event haven't been published yet. We check again after each market day (speech text not published yet)."
+   ],
+   "reaction": [],
+   "sectors": null,
+   "changes": null,
+   "context": [],
+   "sources": [],
+   "ai_analysis": null,
+   "link": null,
+   "lesson": 3
+  },
+  {
+   "id": "2026-12-11-fed-fed-speaks-governor-christopher-j-waller",
+   "date": "2026-12-11",
+   "time": "2:00 PM",
+   "kind": "fed",
+   "title": "Fed speaks: Governor Christopher J. Waller",
+   "status": "pending",
+   "headline": "Recap coming soon.",
+   "bullets": [
+    "The official results for this event haven't been published yet. We check again after each market day (speech text not published yet)."
+   ],
+   "reaction": [],
+   "sectors": null,
+   "changes": null,
+   "context": [],
+   "sources": [],
+   "ai_analysis": null,
+   "link": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/",
+   "lesson": 3
+  },
   {
    "headline": "Broadcom reported after the close: missed estimates.",
    "bullets": [

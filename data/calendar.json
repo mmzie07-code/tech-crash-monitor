@@ -1,38 +1,8 @@
 {
- "generated": "2026-12-11T11:52:00.059600Z",
- "today": "2026-12-11",
+ "generated": "2026-12-12T06:12:59.185009Z",
+ "today": "2026-12-12",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-11-fed-fed-speaks-governor-lisa-d-cook",
-   "date": "2026-12-11",
-   "time": "2:15 PM",
-   "kind": "fed",
-   "title": "Fed speaks: Governor Lisa D. Cook",
-   "importance": "medium",
-   "why": "Topic: Continuous Improvement in Financial Stability Analysis. Fed officials' remarks can move markets when they hint at where interest rates are headed. The Chair's words carry the most weight.",
-   "extra": {
-    "speaker": "Governor Lisa D. Cook",
-    "location": "At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE), New York, N.Y."
-   },
-   "source": "Federal Reserve",
-   "link": null
-  },
-  {
-   "id": "2026-12-11-fed-fed-speaks-governor-christopher-j-waller",
-   "date": "2026-12-11",
-   "time": "2:00 PM",
-   "kind": "fed",
-   "title": "Fed speaks: Governor Christopher J. Waller",
-   "importance": "medium",
-   "why": "Topic: Payments. Fed officials' remarks can move markets when they hint at where interest rates are headed. The Chair's words carry the most weight.",
-   "extra": {
-    "speaker": "Governor Christopher J. Waller",
-    "location": "At the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics, Miami, Fla."
-   },
-   "source": "Federal Reserve",
-   "link": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/"
-  },
   {
    "id": "2026-12-14-earnings-oracle-orcl-reports-earnings",
    "date": "2026-12-14",
@@ -42,7 +12,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.56.",
    "extra": {
-    "market_cap_b": 300,
+    "market_cap_b": 293,
     "eps_forecast": "$1.56"
    },
    "source": "",
@@ -72,37 +42,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
    "extra": {
-    "market_cap_b": 195,
-    "eps_forecast": ""
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-15-earnings-heico-hei-reports-earnings",
-   "date": "2026-12-15",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Heico (HEI) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.62.",
-   "extra": {
-    "market_cap_b": 50,
-    "eps_forecast": "$1.62"
-   },
-   "source": "",
-   "link": null
-  },
-  {
-   "id": "2026-12-15-earnings-heico-hei-a-reports-earnings",
-   "date": "2026-12-15",
-   "time": "After close",
-   "kind": "earnings",
-   "title": "Heico (HEI.A) reports earnings",
-   "importance": "medium",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations.",
-   "extra": {
-    "market_cap_b": 50,
+    "market_cap_b": 190,
     "eps_forecast": ""
    },
    "source": "",
@@ -142,10 +82,10 @@
    "kind": "earnings",
    "title": "Micron Technology (MU) reports earnings",
    "importance": "high",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $37.95.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $38.01.",
    "extra": {
-    "market_cap_b": 837,
-    "eps_forecast": "$37.95"
+    "market_cap_b": 804,
+    "eps_forecast": "$38.01"
    },
    "source": "",
    "link": null
@@ -159,7 +99,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $3.90.",
    "extra": {
-    "market_cap_b": 163,
+    "market_cap_b": 161,
     "eps_forecast": "$3.90"
    },
    "source": "",
@@ -174,7 +114,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $1.36.",
    "extra": {
-    "market_cap_b": 89,
+    "market_cap_b": 87,
     "eps_forecast": "$1.36"
    },
    "source": "",
@@ -189,7 +129,7 @@
    "importance": "medium",
    "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $0.36.",
    "extra": {
-    "market_cap_b": 52,
+    "market_cap_b": 51,
     "eps_forecast": "$0.36"
    },
    "source": "",
