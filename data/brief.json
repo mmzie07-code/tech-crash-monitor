@@ -1,42 +1,43 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-11T12:19:12.477883Z",
- "headline": "US stocks finished lower. The S&P 500 fell 2.91%, with 0 of 11 sectors up.",
+ "date": "2026-12-11",
+ "generated": "2026-12-12T12:44:08.895935Z",
+ "headline": "US stocks finished little changed. The S&P 500 rose 0.28%, with 6 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: -2.91% today, -6.31% this month, +2.74% this year",
-    "Dow Jones: -3.13% today, -5.90% this month, +1.58% this year",
-    "Nasdaq Composite: -3.03% today, -6.91% this month, +0.42% this year",
-    "Russell 2000: -2.99% today, -5.97% this month, +5.77% this year"
+    "S&P 500: +0.28% today, -7.26% this month, +3.03% this year",
+    "Dow Jones: -0.31% today, -6.65% this month, +1.26% this year",
+    "Nasdaq Composite: +1.09% today, -7.38% this month, +1.52% this year",
+    "Russell 2000: -0.26% today, -7.03% this month, +5.50% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Consumer Staples -1.62%, Communication -1.63%, Energy -1.64%",
-    "Lagging: Technology -4.15%, Materials -3.92%, Industrials -3.63%",
-    "0 of 11 sectors rose."
+    "Leading: Communication +1.32%, Technology +1.21%, Consumer Discretionary +0.80%",
+    "Lagging: Energy -4.81%, Utilities -2.50%, Consumer Staples -0.70%",
+    "6 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 25.81 (-1.60% today)",
-    "10-year Treasury yield: 4.93% (-0.01 pts today)",
-    "US dollar index: 105.10 (-0.54% today)",
-    "Crude oil: 77.09 (-5.88% today)",
-    "Gold: 3,752.20 (+0.17% today)",
-    "Bitcoin: 46,770.61 (-0.23% today)"
+    "VIX (fear gauge): 23.25 (-11.36% today)",
+    "10-year Treasury yield: 4.88% (-0.05 pts today)",
+    "US dollar index: 105.51 (-0.15% today)",
+    "Crude oil: 77.20 (-5.75% today)",
+    "Gold: 3,743.70 (-0.06% today)",
+    "Bitcoin: 47,715.09 (+1.67% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Oil -5.88% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
-    "The US dollar moved -0.54%. A stronger dollar can squeeze the overseas profits of US multinationals; a weaker one tends to help them.",
-    "A 2.5-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Oil -5.75% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "The 10-year yield moved -0.05 points to 4.88%. Higher yields make safer bonds more competitive with stocks and can weigh on expensive growth and tech shares.",
+    "The VIX fell -11.36% to 23.2, a sign of calming nerves.",
+    "A 6.1-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
@@ -49,69 +50,62 @@
    ]
   },
   {
-   "title": "Just happened",
-   "bullets": [
-    "Broadcom: Broadcom reported after the close: missed estimates.",
-    "Fed interest-rate decision: The Fed raised interest rates to a target range of 4 to 4-1/4 percent."
-   ]
-  },
-  {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 50 out of 100 (Warning; higher is better) (-25 from 75 on 2026-12-09).",
-    "Warning signs flashing: AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Fear spike; Trend breakdown.",
+    "Market health score 62 out of 100 (Caution; higher is better) (+12 from 50 on 2026-12-10).",
+    "Warning signs flashing: AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
   }
  ],
  "headlines": [
   {
-   "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "published": "Fri, 11 Dec 2026 10:43:59"
+   "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "published": "Fri, 11 Dec 2026 22:29:18"
   },
   {
-   "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-   "published": "Fri, 11 Dec 2026 11:57:02"
+   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "published": "Sat, 12 Dec 2026 02:05:02"
   },
   {
-   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
+   "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-   "published": "Fri, 11 Dec 2026 12:05:24"
+   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "published": "Sat, 12 Dec 2026 11:05:01"
   },
   {
-   "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "published": "Fri, 11 Dec 2026 12:00:01"
+   "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "published": "Sat, 12 Dec 2026 12:00:01"
   },
   {
-   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-   "published": "Fri, 11 Dec 2026 12:04:00"
+   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "published": "Sat, 12 Dec 2026 12:30:00"
   },
   {
-   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "title": "Congress avoided a government shutdown \u2014 but get ready for more budget battles next year",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-   "published": "Fri, 11 Dec 2026 11:51:00"
+   "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+   "published": "Sat, 12 Dec 2026 12:30:00"
   },
   {
-   "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
-   "published": "Fri, 11 Dec 2026 11:47:00"
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "published": "Sat, 12 Dec 2026 02:30:00"
   },
   {
-   "title": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+   "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-   "published": "Fri, 11 Dec 2026 11:28:00"
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "Sat, 12 Dec 2026 02:01:00"
   }
  ],
  "summary": null,
