@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:21:42.655163Z",
+ "generated": "2026-12-15T17:06:00.291779Z",
  "today": "2026-12-15",
  "timezone": "US Eastern",
  "events": [
@@ -97,10 +97,10 @@
    "kind": "earnings",
    "title": "Micron Technology (MU) reports earnings",
    "importance": "high",
-   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $38.01.",
+   "why": "Companies report profits and give guidance for the future. Stocks often move sharply on the gap between results and expectations. Analysts expect EPS of $38.22.",
    "extra": {
     "market_cap_b": 857,
-    "eps_forecast": "$38.01"
+    "eps_forecast": "$38.22"
    },
    "source": "",
    "link": null

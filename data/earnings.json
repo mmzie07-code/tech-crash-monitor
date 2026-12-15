@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T10:20:47.452968Z",
+ "generated": "2026-12-15T17:03:06.878037Z",
  "ai_summaries": false,
  "days": [
   {
    "date": "2026-12-15",
-   "reported_total": 21,
+   "reported_total": 19,
    "top": [
     {
      "symbol": "BHP",
@@ -17,6 +17,7 @@
      "bullets": [
       "Report time wasn't listed by the data source.",
       "Results aren't posted in our data yet.",
+      "Stock moved +0.4% on Dec 15.",
       "Covers the quarter ending Sep 2026."
      ],
      "ai_summary": null,
@@ -33,6 +34,7 @@
      "bullets": [
       "Scheduled to report after the close.",
       "Results aren't posted in our data yet. Analysts expected EPS of $1.62.",
+      "Stock moved -0.9% on Dec 15 (before the report came out). Reaction comes the next session.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -106,19 +108,20 @@
   },
   {
    "date": "2026-12-14",
-   "reported_total": 17,
+   "reported_total": 16,
    "top": [
     {
      "symbol": "ORCL",
      "name": "Oracle",
      "market_cap_b": 293.8,
-     "eps": 1.95,
+     "eps": 1.68,
      "eps_estimate": 1.56,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 7.69,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $1.95 versus $1.56 expected, so the company beat estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $1.68 versus $1.56 expected, so the company beat estimates by 7.7%.",
+      "Stock moved +1.5% on Dec 14.",
       "Covers the quarter ending Nov 2026."
      ],
      "ai_summary": null,
@@ -128,13 +131,13 @@
      "symbol": "ABVX",
      "name": "Abivax SA",
      "market_cap_b": 6.3,
-     "eps": -2.45,
+     "eps": -0.93,
      "eps_estimate": -1.27,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 26.77,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $-2.45 versus $-1.27 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.93 versus $-1.27 expected, so the company beat estimates by 26.8%.",
       "Covers the quarter ending Sep 2026."
      ],
      "ai_summary": null,
@@ -144,13 +147,13 @@
      "symbol": "KMTS",
      "name": "Kestra Medical Technologies",
      "market_cap_b": 1.6,
-     "eps": -0.62,
+     "eps": -0.6,
      "eps_estimate": -0.61,
-     "surprise_pct": null,
-     "timing": "time-after-hours",
+     "surprise_pct": 1.64,
+     "timing": "time-not-supplied",
      "bullets": [
-      "Reported after the close.",
-      "Earnings per share were $-0.62 versus $-0.61 expected, so the company missed estimates.",
+      "Report time wasn't listed by the data source.",
+      "Earnings per share were $-0.60 versus $-0.61 expected, so the company beat estimates by 1.6%.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
