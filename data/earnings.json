@@ -1,7 +1,109 @@
 {
- "generated": "2026-12-15T17:03:06.878037Z",
+ "generated": "2026-12-16T06:08:08.678325Z",
  "ai_summaries": false,
  "days": [
+  {
+   "date": "2026-12-16",
+   "reported_total": 19,
+   "top": [
+    {
+     "symbol": "JBL",
+     "name": "Jabil",
+     "market_cap_b": 24.0,
+     "eps": null,
+     "eps_estimate": 3.54,
+     "surprise_pct": null,
+     "timing": "time-pre-market",
+     "bullets": [
+      "Scheduled to report before the open.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $3.54.",
+      "Covers the quarter ending Nov 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=JBL&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "LEN",
+     "name": "Lennar",
+     "market_cap_b": 17.3,
+     "eps": null,
+     "eps_estimate": 1.44,
+     "surprise_pct": null,
+     "timing": "time-after-hours",
+     "bullets": [
+      "Scheduled to report after the close.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $1.44.",
+      "Covers the quarter ending Nov 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEN&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "LEN.B",
+     "name": "Lennar",
+     "market_cap_b": 17.3,
+     "eps": null,
+     "eps_estimate": null,
+     "surprise_pct": null,
+     "timing": "time-after-hours",
+     "bullets": [
+      "Scheduled to report after the close.",
+      "Results aren't posted in our data yet.",
+      "Covers the quarter ending Nov 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEN.B&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "TTC",
+     "name": "Toro Company (The)",
+     "market_cap_b": 9.5,
+     "eps": null,
+     "eps_estimate": 0.97,
+     "surprise_pct": null,
+     "timing": "time-pre-market",
+     "bullets": [
+      "Scheduled to report before the open.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $0.97.",
+      "Covers the quarter ending Oct 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TTC&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "ABM",
+     "name": "ABM Industries Incorporated",
+     "market_cap_b": 3.1,
+     "eps": null,
+     "eps_estimate": 1.24,
+     "surprise_pct": null,
+     "timing": "time-pre-market",
+     "bullets": [
+      "Scheduled to report before the open.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $1.24.",
+      "Covers the quarter ending Oct 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABM&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "symbol": "MLKN",
+     "name": "MillerKnoll",
+     "market_cap_b": 1.2,
+     "eps": null,
+     "eps_estimate": 0.45,
+     "surprise_pct": null,
+     "timing": "time-after-hours",
+     "bullets": [
+      "Scheduled to report after the close.",
+      "Results aren't posted in our data yet. Analysts expected EPS of $0.45.",
+      "Covers the quarter ending Nov 2026."
+     ],
+     "ai_summary": null,
+     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MLKN&type=8-K&dateb=&owner=include&count=10"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "reported_total": 19,
@@ -9,7 +111,7 @@
     {
      "symbol": "BHP",
      "name": "BHP Group Limited",
-     "market_cap_b": 188.7,
+     "market_cap_b": 181.1,
      "eps": null,
      "eps_estimate": null,
      "surprise_pct": null,
@@ -26,14 +128,14 @@
     {
      "symbol": "HEI",
      "name": "Heico",
-     "market_cap_b": 50.9,
-     "eps": null,
+     "market_cap_b": 51.0,
+     "eps": 1.33,
      "eps_estimate": 1.62,
      "surprise_pct": null,
      "timing": "time-after-hours",
      "bullets": [
-      "Scheduled to report after the close.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $1.62.",
+      "Reported after the close.",
+      "Earnings per share were $1.33 versus $1.62 expected, so the company missed estimates.",
       "Stock moved -0.9% on Dec 15 (before the report came out). Reaction comes the next session.",
       "Covers the quarter ending Oct 2026."
      ],
@@ -43,14 +145,14 @@
     {
      "symbol": "HEI.A",
      "name": "Heico",
-     "market_cap_b": 50.9,
-     "eps": null,
+     "market_cap_b": 51.0,
+     "eps": 1.33,
      "eps_estimate": null,
      "surprise_pct": null,
      "timing": "time-after-hours",
      "bullets": [
-      "Scheduled to report after the close.",
-      "Results aren't posted in our data yet.",
+      "Reported after the close.",
+      "Earnings per share were $1.33 (no analyst consensus available).",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -59,14 +161,14 @@
     {
      "symbol": "NDSN",
      "name": "Nordson",
-     "market_cap_b": 18.2,
-     "eps": null,
+     "market_cap_b": 18.1,
+     "eps": 3.03,
      "eps_estimate": 3.46,
      "surprise_pct": null,
      "timing": "time-after-hours",
      "bullets": [
-      "Scheduled to report after the close.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $3.46.",
+      "Reported after the close.",
+      "Earnings per share were $3.03 versus $3.46 expected, so the company missed estimates.",
       "Covers the quarter ending Oct 2026."
      ],
      "ai_summary": null,
@@ -75,14 +177,14 @@
     {
      "symbol": "WOR",
      "name": "Worthington Enterprises",
-     "market_cap_b": 2.8,
-     "eps": null,
+     "market_cap_b": 2.7,
+     "eps": 0.65,
      "eps_estimate": 0.7,
      "surprise_pct": null,
      "timing": "time-after-hours",
      "bullets": [
-      "Scheduled to report after the close.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $0.70.",
+      "Reported after the close.",
+      "Earnings per share were $0.65 versus $0.70 expected, so the company missed estimates.",
       "Covers the quarter ending Nov 2026."
      ],
      "ai_summary": null,
@@ -91,14 +193,14 @@
     {
      "symbol": "DRVN",
      "name": "Driven Brands Holdings",
-     "market_cap_b": 1.8,
-     "eps": null,
+     "market_cap_b": 1.7,
+     "eps": 0.32,
      "eps_estimate": 0.26,
      "surprise_pct": null,
      "timing": "time-not-supplied",
      "bullets": [
       "Report time wasn't listed by the data source.",
-      "Results aren't posted in our data yet. Analysts expected EPS of $0.26.",
+      "Earnings per share were $0.32 versus $0.26 expected, so the company beat estimates.",
       "Covers the quarter ending Sep 2026."
      ],
      "ai_summary": null,
@@ -108,12 +210,12 @@
   },
   {
    "date": "2026-12-14",
-   "reported_total": 16,
+   "reported_total": 17,
    "top": [
     {
      "symbol": "ORCL",
      "name": "Oracle",
-     "market_cap_b": 293.8,
+     "market_cap_b": 298.1,
      "eps": 1.68,
      "eps_estimate": 1.56,
      "surprise_pct": 7.69,
@@ -130,7 +232,7 @@
     {
      "symbol": "ABVX",
      "name": "Abivax SA",
-     "market_cap_b": 6.3,
+     "market_cap_b": 6.2,
      "eps": -0.93,
      "eps_estimate": -1.27,
      "surprise_pct": 26.77,
@@ -146,7 +248,7 @@
     {
      "symbol": "KMTS",
      "name": "Kestra Medical Technologies",
-     "market_cap_b": 1.6,
+     "market_cap_b": 1.7,
      "eps": -0.6,
      "eps_estimate": -0.61,
      "surprise_pct": 1.64,
@@ -2290,173 +2392,6 @@
      ],
      "ai_summary": null,
      "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SQM&type=8-K&dateb=&owner=include&count=10"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "reported_total": 266,
-   "top": [
-    {
-     "symbol": "KB",
-     "name": "KB Financial Group",
-     "market_cap_b": 40.6,
-     "eps": 3.42,
-     "eps_estimate": 3.94,
-     "surprise_pct": -13.2,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $3.42 versus $3.94 expected, so the company missed estimates by 13.2%.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KB&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "BIDU",
-     "name": "Baidu",
-     "market_cap_b": 23.5,
-     "eps": 0.58,
-     "eps_estimate": 0.57,
-     "surprise_pct": 1.75,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.58 versus $0.57 expected, so the company beat estimates by 1.8%.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BIDU&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "TSN",
-     "name": "Tyson Foods",
-     "market_cap_b": 22.1,
-     "eps": 0.61,
-     "eps_estimate": 0.65,
-     "surprise_pct": -6.15,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.61 versus $0.65 expected, so the company missed estimates by 6.2%.",
-      "Stock moved +8.7% on Nov 16.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TSN&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "BEKE",
-     "name": "KE Holdings",
-     "market_cap_b": 20.9,
-     "eps": 0.3,
-     "eps_estimate": 0.21,
-     "surprise_pct": 42.86,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.30 versus $0.21 expected, so the company beat estimates by 42.9%.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BEKE&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "WF",
-     "name": "Woori Bank",
-     "market_cap_b": 17.4,
-     "eps": 2.94,
-     "eps_estimate": null,
-     "surprise_pct": null,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $2.94 (no analyst consensus available).",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=WF&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "HTHT",
-     "name": "H World Group Limited",
-     "market_cap_b": 16.1,
-     "eps": 0.89,
-     "eps_estimate": 0.75,
-     "surprise_pct": 18.67,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.89 versus $0.75 expected, so the company beat estimates by 18.7%.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HTHT&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "ARMK",
-     "name": "Aramark",
-     "market_cap_b": 15.0,
-     "eps": 0.78,
-     "eps_estimate": 0.75,
-     "surprise_pct": 4.0,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.78 versus $0.75 expected, so the company beat estimates by 4.0%.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARMK&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "ACM",
-     "name": "AECOM",
-     "market_cap_b": 10.6,
-     "eps": 1.63,
-     "eps_estimate": 1.59,
-     "surprise_pct": 2.52,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $1.63 versus $1.59 expected, so the company beat estimates by 2.5%.",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ACM&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "FRHC",
-     "name": "Freedom Holding",
-     "market_cap_b": 9.6,
-     "eps": 0.76,
-     "eps_estimate": null,
-     "surprise_pct": null,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $0.76 (no analyst consensus available).",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FRHC&type=8-K&dateb=&owner=include&count=10"
-    },
-    {
-     "symbol": "XPEV",
-     "name": "XPeng",
-     "market_cap_b": 9.3,
-     "eps": -0.14,
-     "eps_estimate": null,
-     "surprise_pct": null,
-     "timing": "time-not-supplied",
-     "bullets": [
-      "Report time wasn't listed by the data source.",
-      "Earnings per share were $-0.14 (no analyst consensus available).",
-      "Covers the quarter ending Sep 2026."
-     ],
-     "ai_summary": null,
-     "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XPEV&type=8-K&dateb=&owner=include&count=10"
     }
    ]
   }

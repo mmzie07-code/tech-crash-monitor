@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T17:06:07.703243Z",
- "as_of": "2026-12-15",
+ "generated": "2026-12-16T06:09:05.573887Z",
+ "as_of": "2026-12-14",
  "regime": "S&P 500 below its 200-day average and the market is nervous (VIX 20-30)",
  "history_from": "1985-01-02",
  "horizons": {
@@ -9,7 +9,7 @@
    "trading_days": 1,
    "threshold": 1.0,
    "all": {
-    "n": 10369,
+    "n": 10368,
     "up": 54,
     "median": 0.1,
     "p10": -1.1,
@@ -22,74 +22,9 @@
     "best": 11.6
    },
    "similar": {
-    "n": 1214,
+    "n": 1213,
     "up": 50,
-    "median": -0.0,
-    "p10": -1.7,
-    "p25": -0.9,
-    "p75": 0.8,
-    "p90": 1.7,
-    "below": 23,
-    "above": 21,
-    "worst": -4.8,
-    "best": 5.5
-   },
-   "bull": [
-    "10-year yield fell 0.29 points in a month to 4.86%, which eases pressure on stocks."
-   ],
-   "bear": [
-    "S&P 500 is 11.0% below its 1-year high.",
-    "VIX at 25.0: investors are nervous.",
-    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
-   ],
-   "events": [
-    {
-     "date": "2026-12-15",
-     "time": "7:00 AM",
-     "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "Time TBA",
-     "title": "BHP Group Limited (BHP) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "After close",
-     "title": "Heico (HEI) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "After close",
-     "title": "Heico (HEI.A) reports earnings",
-     "importance": "medium"
-    }
-   ]
-  },
-  "tomorrow": {
-   "label": "Tomorrow",
-   "trading_days": 1,
-   "threshold": 1.0,
-   "all": {
-    "n": 10369,
-    "up": 54,
-    "median": 0.1,
-    "p10": -1.1,
-    "p25": -0.4,
-    "p75": 0.6,
-    "p90": 1.2,
-    "below": 12,
-    "above": 13,
-    "worst": -20.5,
-    "best": 11.6
-   },
-   "similar": {
-    "n": 1214,
-    "up": 50,
-    "median": -0.0,
+    "median": 0.0,
     "p10": -1.7,
     "p25": -0.9,
     "p75": 0.8,
@@ -116,12 +51,77 @@
     }
    ]
   },
+  "tomorrow": {
+   "label": "Tomorrow",
+   "trading_days": 1,
+   "threshold": 1.0,
+   "all": {
+    "n": 10368,
+    "up": 54,
+    "median": 0.1,
+    "p10": -1.1,
+    "p25": -0.4,
+    "p75": 0.6,
+    "p90": 1.2,
+    "below": 12,
+    "above": 13,
+    "worst": -20.5,
+    "best": 11.6
+   },
+   "similar": {
+    "n": 1213,
+    "up": 50,
+    "median": 0.0,
+    "p10": -1.7,
+    "p25": -0.9,
+    "p75": 0.8,
+    "p90": 1.7,
+    "below": 23,
+    "above": 21,
+    "worst": -4.8,
+    "best": 5.5
+   },
+   "bull": [
+    "10-year yield fell 0.29 points in a month to 4.86%, which eases pressure on stocks."
+   ],
+   "bear": [
+    "S&P 500 is 11.0% below its 1-year high.",
+    "VIX at 25.0: investors are nervous.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
+   ],
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "After close",
+     "title": "Micron Technology (MU) reports earnings",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "Before open",
+     "title": "Accenture (ACN) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "Before open",
+     "title": "Cintas (CTAS) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "After close",
+     "title": "Nike (NKE) reports earnings",
+     "importance": "medium"
+    }
+   ]
+  },
   "week": {
    "label": "Next week",
    "trading_days": 5,
    "threshold": 2.5,
    "all": {
-    "n": 10365,
+    "n": 10364,
     "up": 58,
     "median": 0.4,
     "p10": -2.5,
@@ -134,14 +134,14 @@
     "best": 19.1
    },
    "similar": {
-    "n": 1210,
-    "up": 51,
+    "n": 1209,
+    "up": 52,
     "median": 0.2,
     "p10": -3.7,
     "p25": -1.9,
     "p75": 1.8,
     "p90": 3.5,
-    "below": 20,
+    "below": 19,
     "above": 17,
     "worst": -11.5,
     "best": 9.9
@@ -156,30 +156,6 @@
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
-    {
-     "date": "2026-12-15",
-     "time": "7:00 AM",
-     "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "Time TBA",
-     "title": "BHP Group Limited (BHP) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "After close",
-     "title": "Heico (HEI) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "After close",
-     "title": "Heico (HEI.A) reports earnings",
-     "importance": "medium"
-    },
     {
      "date": "2026-12-16",
      "time": "9:00 AM",
@@ -209,6 +185,18 @@
      "time": "After close",
      "title": "Nike (NKE) reports earnings",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "8:30 AM",
+     "title": "Personal income and spending, including PCE inflation",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "8:30 AM",
+     "title": "GDP third estimate: revised economic growth",
+     "importance": "medium"
     }
    ]
   },
@@ -217,7 +205,7 @@
    "trading_days": 21,
    "threshold": 5.0,
    "all": {
-    "n": 10349,
+    "n": 10348,
     "up": 64,
     "median": 1.3,
     "p10": -4.5,
@@ -277,7 +265,7 @@
    "trading_days": 252,
    "threshold": 15.0,
    "all": {
-    "n": 10118,
+    "n": 10117,
     "up": 80,
     "median": 12.0,
     "p10": -11.8,
