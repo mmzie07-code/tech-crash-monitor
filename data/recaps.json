@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-16T10:30:11.172578Z",
+ "generated": "2026-12-16T21:25:59.110186Z",
  "ai_analysis_enabled": false,
  "recaps": [
+  {
+   "id": "2026-12-16-fed-fed-speaks-vice-chair-for-supervision-michelle-w",
+   "date": "2026-12-16",
+   "time": "9:00 AM",
+   "kind": "fed",
+   "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
+   "status": "pending",
+   "headline": "Recap coming soon.",
+   "bullets": [
+    "The official results for this event haven't been published yet. We check again after each market day (speech text not published yet)."
+   ],
+   "reaction": [],
+   "sectors": null,
+   "changes": null,
+   "context": [],
+   "sources": [],
+   "ai_analysis": null,
+   "link": "https://www.youtube.com/watch?v=NHMgQdgGyRM",
+   "lesson": 3
+  },
   {
    "id": "2026-12-15-fed-fed-speaks-vice-chair-for-supervision-michelle-w",
    "date": "2026-12-15",
