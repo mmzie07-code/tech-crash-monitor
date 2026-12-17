@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T21:25:37.001545Z",
- "asof": "2026-12-16",
+ "generated": "2026-12-17T04:38:30.834198Z",
+ "asof": "2026-12-17",
  "priced": [
   {
    "sym": "FBLLU",
@@ -684,8 +684,8 @@
    "lockup": "2027-02-08",
    "perf": {
     "first_day_pct": -38.6,
-    "now_pct": -94.1,
-    "last": 0.29,
+    "now_pct": -94.0,
+    "last": 0.3,
     "last_date": "2026-12-16",
     "first_trade": "2026-08-12"
    }
@@ -1447,7 +1447,7 @@
    "perf": {
     "first_day_pct": -9.0,
     "now_pct": -75.4,
-    "last": 3.93,
+    "last": 3.94,
     "last_date": "2026-12-16",
     "first_trade": "2026-06-18"
    }
@@ -1567,64 +1567,6 @@
    "amount": 200000000.0,
    "spac": true,
    "lockup": "2026-12-07"
-  },
-  {
-   "sym": "WHK",
-   "name": "WhiteHawk Minerals Corp.",
-   "exchange": "NYSE",
-   "price": 26.0,
-   "date": "2026-06-09",
-   "shares": 7700000.0,
-   "amount": 200200000.0,
-   "spac": false,
-   "lockup": "2026-12-06",
-   "perf": {
-    "first_day_pct": 4.3,
-    "now_pct": -3.7,
-    "last": 25.05,
-    "last_date": "2026-12-16",
-    "first_trade": "2026-06-17"
-   }
-  },
-  {
-   "sym": "OCACU",
-   "name": "Ocean Capital Acquisition Corp",
-   "exchange": "NYSE",
-   "price": 10.0,
-   "date": "2026-06-09",
-   "shares": 10000000.0,
-   "amount": 100000000.0,
-   "spac": true,
-   "lockup": "2026-12-06"
-  },
-  {
-   "sym": "ELOX",
-   "name": "Eloxx Pharmaceuticals, Inc.",
-   "exchange": "NASDAQ Capital",
-   "price": 11.0,
-   "date": "2026-06-09",
-   "shares": 2975000.0,
-   "amount": 32725000.0,
-   "spac": false,
-   "lockup": "2026-12-06",
-   "perf": {
-    "first_day_pct": 27.3,
-    "now_pct": 27.3,
-    "last": 14.0,
-    "last_date": "2026-12-16",
-    "first_trade": "2026-06-17"
-   }
-  },
-  {
-   "sym": "ISNRU",
-   "name": "Snow Rothschild Acquisition Corp.",
-   "exchange": "NASDAQ Global",
-   "price": 10.0,
-   "date": "2026-06-09",
-   "shares": 20000000.0,
-   "amount": 200000000.0,
-   "spac": true,
-   "lockup": "2026-12-06"
   }
  ],
  "upcoming": [
@@ -1637,16 +1579,6 @@
    "amount": 115000000.0,
    "date": "2026-12-16",
    "spac": true
-  },
-  {
-   "sym": "LIS",
-   "name": "LIS Technologies Inc",
-   "exchange": "NASDAQ Capital",
-   "price": "6.00",
-   "shares": 3100000.0,
-   "amount": 18600000.0,
-   "date": "2026-12-16",
-   "spac": false
   }
  ],
  "filed": [
@@ -1875,15 +1807,15 @@
    "spac": false
   }
  ],
- "withdrawn_30d": 13,
+ "withdrawn_30d": 12,
  "stats": {
   "window_days": 190,
-  "priced": 59,
-  "spacs": 56,
-  "traded": 50,
-  "raised": 195993287635.0,
-  "median_first_day": 2.0,
-  "below_offer": 30
+  "priced": 57,
+  "spacs": 54,
+  "traded": 48,
+  "raised": 195760362635.0,
+  "median_first_day": 1.1,
+  "below_offer": 29
  },
  "disclaimer": "Facts from Nasdaq's public IPO calendar and Yahoo Finance prices. Educational only; not investment advice."
 }

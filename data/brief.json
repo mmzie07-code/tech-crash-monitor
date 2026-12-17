@@ -1,41 +1,44 @@
 {
- "date": "2026-12-14",
- "generated": "2026-12-16T10:55:03.708304Z",
- "headline": "US stocks finished lower. The S&P 500 fell 1.15%, with 2 of 11 sectors up.",
+ "date": "2026-12-16",
+ "generated": "2026-12-17T05:15:40.434769Z",
+ "headline": "US stocks finished higher. The S&P 500 rose 1.17%, with 0 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: -1.15% today, -8.01% this month, +1.84% this year",
-    "Dow Jones: -1.01% today, -7.26% this month, +0.24% this year",
-    "Nasdaq Composite: -1.18% today, -8.11% this month, +0.31% this year",
-    "Russell 2000: -0.97% today, -6.38% this month, +4.48% this year"
+    "S&P 500: +1.17% today, -5.97% this month, +1.69% this year",
+    "Dow Jones: +0.43% today, -7.15% this month, -0.96% this year",
+    "Nasdaq Composite: +1.48% today, -4.33% this month, +0.92% this year",
+    "Russell 2000: +0.82% today, -4.96% this month, +3.93% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Utilities +0.81%, Consumer Discretionary +0.14%, Real Estate -0.07%",
-    "Lagging: Communication -1.92%, Technology -1.85%, Materials -1.52%",
-    "2 of 11 sectors rose."
+    "Leading: Real Estate -0.07%, Utilities -0.62%, Communication -0.77%",
+    "Lagging: Energy -2.26%, Materials -2.24%, Industrials -1.83%",
+    "0 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 24.28 (-1.34% today)",
-    "10-year Treasury yield: 4.86% (-0.02 pts today)",
-    "US dollar index: 106.26 (+0.32% today)",
-    "Crude oil: 76.24 (+0.21% today)",
-    "Gold: 3,677.40 (-1.62% today)",
-    "Bitcoin: 43,834.30 (-0.90% today)"
+    "VIX (fear gauge): 23.77 (-6.42% today)",
+    "10-year Treasury yield: 4.89% (+0.06 pts today)",
+    "US dollar index: 106.48 (+0.72% today)",
+    "Crude oil: 79.16 (+4.05% today)",
+    "Gold: 3,690.10 (-1.28% today)",
+    "Bitcoin: 44,915.07 (+1.54% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Gold moved -1.62%. Investors often buy gold when they are worried about inflation or turmoil.",
-    "A 2.7-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Oil +4.05% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "The 10-year yield moved +0.06 points to 4.89%. Higher yields make safer bonds more competitive with stocks and can weigh on expensive growth and tech shares.",
+    "The US dollar moved +0.72%. A stronger dollar can squeeze the overseas profits of US multinationals; a weaker one tends to help them.",
+    "Gold moved -1.28%. Investors often buy gold when they are worried about inflation or turmoil.",
+    "A 2.2-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
@@ -50,60 +53,60 @@
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 62 out of 100 (Caution; higher is better) (unchanged from 62 on 2026-12-11).",
-    "Warning signs flashing: AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown.",
+    "Market health score 38 out of 100 (Warning; higher is better) (-24 from 62 on 2026-12-14).",
+    "Warning signs flashing: AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy).",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
   }
  ],
  "headlines": [
   {
-   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "published": "Wed, 16 Dec 2026 10:12:03"
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "published": "Wed, 16 Dec 2026 22:44:02"
   },
   {
-   "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "published": "Wed, 16 Dec 2026 07:25:17"
+   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "published": "Thu, 17 Dec 2026 01:34:16"
   },
   {
-   "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+   "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
-   "published": "Wed, 16 Dec 2026 10:30:01"
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "Thu, 17 Dec 2026 00:01:01"
   },
   {
-   "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-   "published": "Wed, 16 Dec 2026 10:21:11"
+   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "published": "Thu, 17 Dec 2026 00:52:38"
   },
   {
-   "title": "The scandal that \u2018shook Warren to his core\u2019 \u2014 and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
-   "published": "Wed, 16 Dec 2026 10:49:00"
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "published": "Thu, 17 Dec 2026 01:30:00"
   },
   {
-   "title": "\u2018We want to avoid any costly mistakes\u2019: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "published": "Thu, 17 Dec 2026 01:16:00"
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "published": "Wed, 16 Dec 2026 10:30:00"
+   "published": "Thu, 17 Dec 2026 01:15:00"
   },
   {
-   "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+   "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
-   "published": "Wed, 16 Dec 2026 10:28:00"
-  },
-  {
-   "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
-   "published": "Wed, 16 Dec 2026 10:11:00"
+   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "published": "Wed, 16 Dec 2026 23:27:00"
   }
  ],
  "summary": null,

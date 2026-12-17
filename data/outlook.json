@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:25:59.059464Z",
+ "generated": "2026-12-17T04:39:43.111968Z",
  "as_of": "2026-12-16",
  "regime": "S&P 500 below its 200-day average and the market is nervous (VIX 20-30)",
  "history_from": "1985-01-02",
@@ -34,20 +34,36 @@
     "worst": -4.8,
     "best": 5.5
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 10.7% below its 1-year high.",
-    "VIX at 24.3: investors are nervous.",
-    "10-year yield is high at 4.86%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown); health score 62 out of 100."
+    "S&P 500 is 10.8% below its 1-year high.",
+    "VIX at 23.8: investors are nervous.",
+    "10-year yield is high at 4.89%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
    ],
    "events": [
     {
-     "date": "2026-12-16",
-     "time": "9:00 AM",
-     "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
+     "date": "2026-12-17",
+     "time": "After close",
+     "title": "Micron Technology (MU) reports earnings",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "Before open",
+     "title": "Accenture (ACN) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "Before open",
+     "title": "Cintas (CTAS) reports earnings",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "After close",
+     "title": "Nike (NKE) reports earnings",
      "importance": "medium"
     }
    ]
@@ -82,41 +98,14 @@
     "worst": -4.8,
     "best": 5.5
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 10.7% below its 1-year high.",
-    "VIX at 24.3: investors are nervous.",
-    "10-year yield is high at 4.86%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown); health score 62 out of 100."
+    "S&P 500 is 10.8% below its 1-year high.",
+    "VIX at 23.8: investors are nervous.",
+    "10-year yield is high at 4.89%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
    ],
-   "events": [
-    {
-     "date": "2026-12-17",
-     "time": "After close",
-     "title": "Micron Technology (MU) reports earnings",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "Before open",
-     "title": "Accenture (ACN) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "Before open",
-     "title": "Cintas (CTAS) reports earnings",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "After close",
-     "title": "Nike (NKE) reports earnings",
-     "importance": "medium"
-    }
-   ]
+   "events": []
   },
   "week": {
    "label": "Next week",
@@ -148,23 +137,15 @@
     "worst": -11.5,
     "best": 9.9
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 10.7% below its 1-year high.",
-    "VIX at 24.3: investors are nervous.",
-    "10-year yield is high at 4.86%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown); health score 62 out of 100.",
+    "S&P 500 is 10.8% below its 1-year high.",
+    "VIX at 23.8: investors are nervous.",
+    "10-year yield is high at 4.89%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
-    {
-     "date": "2026-12-16",
-     "time": "9:00 AM",
-     "title": "Fed speaks: Vice Chair for Supervision Michelle W. Bowman",
-     "importance": "medium"
-    },
     {
      "date": "2026-12-17",
      "time": "After close",
@@ -239,14 +220,12 @@
     "worst": -28.0,
     "best": 14.6
    },
-   "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet)."
-   ],
+   "bull": [],
    "bear": [
-    "S&P 500 is 10.7% below its 1-year high.",
-    "VIX at 24.3: investors are nervous.",
-    "10-year yield is high at 4.86%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown); health score 62 out of 100.",
+    "S&P 500 is 10.8% below its 1-year high.",
+    "VIX at 23.8: investors are nervous.",
+    "10-year yield is high at 4.89%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
@@ -301,14 +280,13 @@
     "best": 49.5
    },
    "bull": [
-    "Chip stocks are not lagging the market (our best-tested warning is quiet).",
-    "QQQ trailing P/E is 23.5, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
+    "QQQ trailing P/E is 24.0, under our 32 warning line. Over a year, profit growth and interest rates have mattered more than starting valuation."
    ],
    "bear": [
-    "S&P 500 is 10.7% below its 1-year high.",
-    "VIX at 24.3: investors are nervous.",
-    "10-year yield is high at 4.86%, which makes bonds a strong competitor to stocks.",
-    "AI & Tech Watch has 3 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown); health score 62 out of 100.",
+    "S&P 500 is 10.8% below its 1-year high.",
+    "VIX at 23.8: investors are nervous.",
+    "10-year yield is high at 4.89%, which makes bonds a strong competitor to stocks.",
+    "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100.",
     "MSFT+GOOGL+AMZN+META capex $615B TTM (+87% YoY, 33% of revenue) vs revenue +20%."
    ],
    "events": [
