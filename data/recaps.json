@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-17T18:09:22.711905Z",
+ "generated": "2026-12-18T17:58:43.962453Z",
  "ai_analysis_enabled": false,
  "recaps": [
+  {
+   "id": "2026-12-17-earnings-micron-technology-mu-reports-earnings",
+   "date": "2026-12-17",
+   "time": "After close",
+   "kind": "earnings",
+   "title": "Micron Technology (MU) reports earnings",
+   "status": "pending",
+   "headline": "Recap coming soon.",
+   "bullets": [
+    "The official results for this event haven't been published yet. We check again after each market day (results not posted yet)."
+   ],
+   "reaction": [],
+   "sectors": null,
+   "changes": null,
+   "context": [],
+   "sources": [],
+   "ai_analysis": null,
+   "link": null,
+   "lesson": 3
+  },
   {
    "id": "2026-12-16-fed-fed-speaks-vice-chair-for-supervision-michelle-w",
    "date": "2026-12-16",

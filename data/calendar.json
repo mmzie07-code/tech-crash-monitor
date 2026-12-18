@@ -1,30 +1,21 @@
 {
- "generated": "2026-12-17T18:09:12.861799Z",
- "today": "2026-12-17",
+ "generated": "2026-12-18T17:58:35.073504Z",
+ "today": "2026-12-18",
  "timezone": "US Eastern",
  "events": [
   {
-   "id": "2026-12-17-data-senior-credit-officer-opinion-survey-on-dealer-f",
-   "date": "2026-12-17",
-   "time": "2:00 PM",
-   "kind": "data",
-   "title": "Senior Credit Officer Opinion Survey on Dealer Financing Terms (SCOOS)",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. ",
-   "extra": null,
+   "id": "2026-12-18-fed-fed-speaks-panel-discussion-vice-chair-for-super",
+   "date": "2026-12-18",
+   "time": "11:00 AM",
+   "kind": "fed",
+   "title": "Fed speaks: Panel Discussion - Vice Chair for Supervision Michelle W. Bowman",
+   "importance": "medium",
+   "why": "Topic: Supervision and Regulation. Fed officials' remarks can move markets when they hint at where interest rates are headed. The Chair's words carry the most weight.",
+   "extra": {
+    "speaker": "Panel Discussion - Vice Chair for Supervision Michelle W. Bowman",
+    "location": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark."
+   },
    "source": "Federal Reserve",
-   "link": null
-  },
-  {
-   "id": "2026-12-17-data-weekly-jobless-claims",
-   "date": "2026-12-17",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "Weekly jobless claims",
-   "importance": "low",
-   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
-   "extra": null,
-   "source": "",
    "link": null
   },
   {
@@ -106,6 +97,18 @@
   {
    "id": "2026-12-31-data-weekly-jobless-claims",
    "date": "2026-12-31",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Weekly jobless claims",
+   "importance": "low",
+   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
+   "extra": null,
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2027-01-07-data-weekly-jobless-claims",
+   "date": "2027-01-07",
    "time": "8:30 AM",
    "kind": "data",
    "title": "Weekly jobless claims",
