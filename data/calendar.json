@@ -1,23 +1,8 @@
 {
- "generated": "2026-12-18T17:58:35.073504Z",
- "today": "2026-12-18",
+ "generated": "2026-12-21T21:22:51.778454Z",
+ "today": "2026-12-21",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-18-fed-fed-speaks-panel-discussion-vice-chair-for-super",
-   "date": "2026-12-18",
-   "time": "11:00 AM",
-   "kind": "fed",
-   "title": "Fed speaks: Panel Discussion - Vice Chair for Supervision Michelle W. Bowman",
-   "importance": "medium",
-   "why": "Topic: Supervision and Regulation. Fed officials' remarks can move markets when they hint at where interest rates are headed. The Chair's words carry the most weight.",
-   "extra": {
-    "speaker": "Panel Discussion - Vice Chair for Supervision Michelle W. Bowman",
-    "location": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark."
-   },
-   "source": "Federal Reserve",
-   "link": null
-  },
   {
    "id": "2026-12-22-data-h-6-money-stock-measures",
    "date": "2026-12-22",
@@ -107,6 +92,66 @@
    "link": null
   },
   {
+   "id": "2027-01-04-data-g-5-foreign-exchange-rates",
+   "date": "2027-01-04",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "G.5 - Foreign Exchange Rates",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-04-data-h-10-foreign-exchange-rates",
+   "date": "2027-01-04",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "H.10 - Foreign Exchange Rates",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-04-data-h-15-selected-interest-rates",
+   "date": "2027-01-04",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "H.15 - Selected Interest Rates",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-04-data-cp-commercial-paper",
+   "date": "2027-01-04",
+   "time": "1:00 PM",
+   "kind": "data",
+   "title": "CP - Commercial Paper",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-07-data-h-4-1-factors-affecting-reserve-balances",
+   "date": "2027-01-07",
+   "time": "4:30 PM",
+   "kind": "data",
+   "title": "H.4.1 - Factors Affecting Reserve Balances",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
    "id": "2027-01-07-data-weekly-jobless-claims",
    "date": "2027-01-07",
    "time": "8:30 AM",
@@ -116,6 +161,54 @@
    "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
    "extra": null,
    "source": "",
+   "link": null
+  },
+  {
+   "id": "2027-01-08-data-h-8-assets-and-liabilities-of-commercial-banks-i",
+   "date": "2027-01-08",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "H.8 - Assets and Liabilities of Commercial Banks in the U.S.",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-08-data-g-19-consumer-credit",
+   "date": "2027-01-08",
+   "time": "3:00 PM",
+   "kind": "data",
+   "title": "G.19 - Consumer Credit",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-15-data-g-17-industrial-production-and-capacity-utilizat",
+   "date": "2027-01-15",
+   "time": "9:15 AM",
+   "kind": "data",
+   "title": "G.17 - Industrial Production and Capacity Utilization",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-26-data-h-6-money-stock-measures",
+   "date": "2027-01-26",
+   "time": "1:00 PM",
+   "kind": "data",
+   "title": "H.6 - Money Stock Measures",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
    "link": null
   },
   {
@@ -131,6 +224,66 @@
    },
    "source": "Federal Reserve",
    "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "id": "2027-02-01-data-h-10-foreign-exchange-rates",
+   "date": "2027-02-01",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "H.10 - Foreign Exchange Rates",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-02-01-data-g-5-foreign-exchange-rates",
+   "date": "2027-02-01",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "G.5 - Foreign Exchange Rates",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-02-01-data-cp-commercial-paper",
+   "date": "2027-02-01",
+   "time": "1:00 PM",
+   "kind": "data",
+   "title": "CP - Commercial Paper",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-02-01-data-h-15-selected-interest-rates",
+   "date": "2027-02-01",
+   "time": "4:15 PM",
+   "kind": "data",
+   "title": "H.15 - Selected Interest Rates",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-02-04-data-h-4-1-factors-affecting-reserve-balances",
+   "date": "2027-02-04",
+   "time": "4:30 PM",
+   "kind": "data",
+   "title": "H.4.1 - Factors Affecting Reserve Balances",
+   "importance": "low",
+   "why": "A routine Federal Reserve statistical release. ",
+   "extra": null,
+   "source": "Federal Reserve",
+   "link": null
   },
   {
    "id": "2027-03-17-fed-fed-interest-rate-decision-fomc",
