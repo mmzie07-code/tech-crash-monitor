@@ -1,6 +1,6 @@
 // Accounts (Supabase Auth) + owner bypass key. Dormant until js/config.js has a supabaseUrl.
 const AUTH = { enabled: !!(window.ANALYTIC && window.ANALYTIC.supabaseUrl), sb: null, user: null, owner: false, ready: false };
-const OPEN_ROUTES = ["home", "about", "login", "terms", "privacy", "methodology", "pricing"];
+const OPEN_ROUTES = ["home", "about", "login", "terms", "privacy", "methodology", "pricing", "learn", "fund"];   // lessons and the published strategies need no account, so a whole class can use them at once
 const fnUrl = () => window.ANALYTIC.supabaseUrl.replace(/\/$/, "") + "/functions/v1/market";
 
 function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
@@ -75,7 +75,7 @@ function loginView(title) {
   if (AUTH.failed) return `<div class="lesson"><h1>Sign in</h1><div class="card">We couldn't reach the sign-in service. Please try again in a moment.</div></div>`;
   const up = loginMode === "up";
   return `<div class="lesson" style="max-width:440px"><h1 style="font-size:30px">${esc(title || (up ? "Create your account" : "Welcome back"))}</h1>
-  <p class="muted">${up ? "Free. Takes a minute." : "Sign in to use lessons, live markets, and practice trading."}</p>
+  <p class="muted">${up ? "Free. Takes a minute." : "Sign in for stock pages, live markets and practice trading. Lessons and the map need no account."}</p>
   <div class="tabs"><a href="#" data-lm="in" class="${up ? "" : "on"}">Sign in</a><a href="#" data-lm="up" class="${up ? "on" : ""}">Create account</a></div>
   <form id="af" class="card ctl"><label>Email<input name="email" type="email" required autocomplete="email" style="display:block;width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit"></label>
    <label>Password<input name="pw" type="password" required minlength="${up ? 10 : 1}" autocomplete="${up ? "new-password" : "current-password"}" style="display:block;width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit"></label>

@@ -1,5 +1,5 @@
 // Terms of Use and Privacy Policy. DRAFTS written in plain language to match what the site actually does; have a lawyer review before promoting the site.
-const LEGAL_UPDATED = "September 30, 2026";
+const LEGAL_UPDATED = "December 22, 2026";
 const contactLine = () => {
   const e = window.ANALYTIC && window.ANALYTIC.contactEmail;
   return e ? `<a href="mailto:${esc(e)}">${esc(e)}</a>` : `<i>contact address to be added</i>`;
@@ -11,6 +11,7 @@ function termsPage() {
   <h2>1. What The Analytic is</h2><p>The Analytic ("we", "us", "the site") is an educational website about investing and financial markets. It offers lessons, market data and summaries, sector and stock charts, and a practice trading tool that uses pretend money.</p>
   <h2>2. Not advice, not a broker</h2>
   <p>We are <b>not</b> a broker, investment adviser, financial planner or tax adviser. Nothing on the site is a recommendation to buy, sell or hold any investment, or a suggestion that any investment is right for you. Scores, outlooks, "warning signs", summaries and charts are educational tools built from public data. They can be wrong, and past performance does not predict future results. Investing involves risk, including the loss of all the money you invest. Talk to a qualified professional before making real financial decisions.</p>
+  <p>Everything published here, including the practice strategies, scores, screens and forecast ranges, is the same for every visitor. We do not give personalised advice, manage anyone's money, place trades for anyone, or accept payment to mention, rank or hold any company. The practice strategies are fixed rules run with pretend money to show how different styles behave; their past figures are hypothetical.</p>
   <p>Practice trading is a simulation. It uses end-of-day prices, no fees and no bid-ask spread, so results will differ from real trading. No real money or securities are ever bought or sold.</p>
   <h2>3. Who can use the site</h2>
   <p>You must be <b>at least 16 years old</b>. If you are under the age of adulthood where you live (18 in many places), you confirm that a parent or guardian knows you are using the site and agrees to these terms and the Privacy Policy on your behalf.</p>
@@ -42,7 +43,7 @@ function privacyPage() {
    <tr><td><b>Practice trading data</b>: your pretend holdings, trades, and any notes you write about why you made a trade</td><td>To run the practice tool and sync it across your devices. <i>Please don't put sensitive personal information in trade notes.</i></td></tr>
    <tr><td><b>Lesson progress</b> (which lessons you've completed)</td><td>To save your place across devices.</td></tr>
    <tr><td><b>Technical data</b> such as IP address, browser type and request times</td><td>Collected automatically in server logs by our hosting and sign-in providers, for security and to keep the service running.</td></tr></table></div>
-  <p>If you use the site without signing in (only possible where accounts are not required), your progress stays in your own browser and is not sent to us.</p>
+  <p>If you use the site without signing in (for example the lessons), your progress stays in your own browser and is not sent to us.</p>
   <h2>2. What we don't do</h2>
   <p>We don't run advertising, we don't use analytics or tracking cookies, we don't sell or rent your personal information, and we don't ask for real financial account details, card numbers or government IDs. <b>Never enter those anywhere on this site.</b></p>
   <h2>3. Stored in your browser</h2>
