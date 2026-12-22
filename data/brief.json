@@ -1,112 +1,110 @@
 {
- "date": "2026-12-16",
- "generated": "2026-12-17T05:15:40.434769Z",
- "headline": "US stocks finished higher. The S&P 500 rose 1.17%, with 0 of 11 sectors up.",
+ "date": "2026-12-22",
+ "generated": "2026-12-22T22:39:30.679931Z",
+ "headline": "US stocks finished lower. The S&P 500 fell 0.42%, with 9 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: +1.17% today, -5.97% this month, +1.69% this year",
-    "Dow Jones: +0.43% today, -7.15% this month, -0.96% this year",
-    "Nasdaq Composite: +1.48% today, -4.33% this month, +0.92% this year",
-    "Russell 2000: +0.82% today, -4.96% this month, +3.93% this year"
+    "S&P 500: -0.42% today, +5.90% this month, +6.70% this year",
+    "Dow Jones: -0.04% today, +3.39% this month, +2.89% this year",
+    "Nasdaq Composite: -1.08% today, +9.41% this month, +6.50% this year",
+    "Russell 2000: -0.70% today, +3.68% this month, +6.72% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Real Estate -0.07%, Utilities -0.62%, Communication -0.77%",
-    "Lagging: Energy -2.26%, Materials -2.24%, Industrials -1.83%",
-    "0 of 11 sectors rose."
+    "Leading: Energy +1.49%, Communication +0.87%, Consumer Staples +0.80%",
+    "Lagging: Technology -2.28%, Industrials -0.19%, Materials +0.08%",
+    "9 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 23.77 (-6.42% today)",
-    "10-year Treasury yield: 4.89% (+0.06 pts today)",
-    "US dollar index: 106.48 (+0.72% today)",
-    "Crude oil: 79.16 (+4.05% today)",
-    "Gold: 3,690.10 (-1.28% today)",
-    "Bitcoin: 44,915.07 (+1.54% today)"
+    "VIX (fear gauge): 17.35 (+2.06% today)",
+    "10-year Treasury yield: 5.01% (+0.00 pts today)",
+    "US dollar index: 106.13 (-0.03% today)",
+    "Crude oil: 84.50 (+3.12% today)",
+    "Gold: 3,613.50 (-0.62% today)",
+    "Bitcoin: 47,730.43 (+6.10% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Oil +4.05% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
-    "The 10-year yield moved +0.06 points to 4.89%. Higher yields make safer bonds more competitive with stocks and can weigh on expensive growth and tech shares.",
-    "The US dollar moved +0.72%. A stronger dollar can squeeze the overseas profits of US multinationals; a weaker one tends to help them.",
-    "Gold moved -1.28%. Investors often buy gold when they are worried about inflation or turmoil.",
-    "A 2.2-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Oil +3.12% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "Bitcoin moved +6.10%, showing appetite (or lack of it) for speculative assets.",
+    "A 3.8-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
    "title": "Coming up",
    "bullets": [
-    "Thu Dec 17, After close: Micron Technology (MU) reports earnings",
     "Wed Dec 23, 8:30 AM ET: Personal income and spending, including PCE inflation",
     "Wed Dec 30, 2:00 PM ET: FOMC minutes (meeting of December 8-9)",
-    "Wed Jan 27, 2:00 PM ET: Fed interest-rate decision (FOMC)"
+    "Wed Jan 27, 2:00 PM ET: Fed interest-rate decision (FOMC)",
+    "Wed Mar 17, 2:00 PM ET: Fed interest-rate decision (FOMC)"
    ]
   },
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 38 out of 100 (Warning; higher is better) (-24 from 62 on 2026-12-14).",
-    "Warning signs flashing: AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy).",
+    "Market health score 75 out of 100 (Caution; higher is better) (+37 from 38 on 2026-12-15).",
+    "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
   }
  ],
  "headlines": [
   {
-   "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "published": "Wed, 16 Dec 2026 22:44:02"
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "published": "Tue, 22 Dec 2026 22:38:03"
   },
   {
-   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-   "published": "Thu, 17 Dec 2026 01:34:16"
+   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "published": "Tue, 22 Dec 2026 21:20:44"
   },
   {
-   "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "published": "Thu, 17 Dec 2026 00:01:01"
+   "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+   "published": "Tue, 22 Dec 2026 13:12:44"
   },
   {
-   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "published": "Thu, 17 Dec 2026 00:52:38"
+   "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "published": "Tue, 22 Dec 2026 17:03:30"
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "published": "Thu, 17 Dec 2026 01:30:00"
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "published": "Tue, 22 Dec 2026 21:45:00"
   },
   {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "published": "Thu, 17 Dec 2026 01:16:00"
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "published": "Tue, 22 Dec 2026 21:30:00"
   },
   {
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "published": "Thu, 17 Dec 2026 01:15:00"
+   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "published": "Tue, 22 Dec 2026 21:18:00"
   },
   {
-   "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "published": "Wed, 16 Dec 2026 23:27:00"
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "Tue, 22 Dec 2026 21:00:00"
   }
  ],
  "summary": null,

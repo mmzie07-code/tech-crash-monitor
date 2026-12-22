@@ -400,5 +400,13 @@
   "stretch": 33,
   "trigger": 67,
   "level": "High"
+ },
+ {
+  "date": "2026-12-22",
+  "score": 25,
+  "health": 75,
+  "stretch": 33,
+  "trigger": 17,
+  "level": "Elevated"
  }
 ]

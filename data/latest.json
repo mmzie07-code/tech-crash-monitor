@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
- "generated": "2026-12-17T01:53:04.340977Z",
- "level": "High",
- "health": 38,
- "score": 62,
+ "date": "2026-12-22",
+ "generated": "2026-12-22T21:50:29.050392Z",
+ "level": "Elevated",
+ "health": 75,
+ "score": 25,
  "stretch": 33,
- "trigger": 67,
- "warnings": 4,
+ "trigger": 17,
+ "warnings": 2,
  "evaluated": 9,
  "total": 10,
  "checks": [
@@ -15,9 +15,9 @@
    "name": "Valuation (QQQ trailing P/E)",
    "group": "stretch",
    "status": "ok",
-   "value": 24.0,
+   "value": 25.1,
    "threshold": "P/E > 32 (2021 peak zone ~35-40; 2015-24 typical ~22-28)",
-   "detail": "QQQ trailing P/E 24.0; price is -8.7% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
+   "detail": "QQQ trailing P/E 25.1; price is -2.7% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
    "source": "Yahoo Finance (yfinance)",
    "proxy": false,
    "weight": 0
@@ -27,9 +27,9 @@
    "name": "Mega-cap concentration",
    "group": "stretch",
    "status": "ok",
-   "value": -4.6,
+   "value": -2.3,
    "threshold": "> +5% in 6mo and at 1y high",
-   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -4.6% over 6 months.",
+   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -2.3% over 6 months.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 1
@@ -63,9 +63,9 @@
    "name": "Rates rising",
    "group": "trigger",
    "status": "ok",
-   "value": -0.1,
+   "value": -0.15,
    "threshold": "> +0.40 pts in 3mo",
-   "detail": "10Y yield 4.89%, -0.10 pts over 3 months.",
+   "detail": "10Y yield 5.01%, -0.15 pts over 3 months.",
    "source": "Yahoo Finance (^TNX)",
    "proxy": false,
    "weight": 0
@@ -74,10 +74,10 @@
    "id": 6,
    "name": "Credit stress (junk bonds vs Treasuries)",
    "group": "trigger",
-   "status": "warn",
-   "value": -2.9,
+   "status": "ok",
+   "value": 0.4,
    "threshold": "HYG falls > 2% vs IEF in 20 days",
-   "detail": "High-yield bond fund is -2.9% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
+   "detail": "High-yield bond fund is +0.4% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
    "source": "Yahoo Finance (HYG, IEF)",
    "proxy": true,
    "weight": 1
@@ -87,9 +87,9 @@
    "name": "Fear spike",
    "group": "trigger",
    "status": "ok",
-   "value": 23.8,
+   "value": 17.4,
    "threshold": "VIX > 1.25x its 50-day avg",
-   "detail": "VIX 23.8 is 1.13x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
+   "detail": "VIX 17.4 is 0.81x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
    "source": "Yahoo Finance (^VIX)",
    "proxy": true,
    "weight": 1
@@ -99,9 +99,9 @@
    "name": "Trend breakdown",
    "group": "trigger",
    "status": "warn",
-   "value": -17.5,
+   "value": -11.9,
    "threshold": "below 50-day avg or > 7% off high",
-   "detail": "QQQ -17.5% from 1y high; below 50-day, below 200-day avg.",
+   "detail": "QQQ -11.9% from 1y high; below 50-day, below 200-day avg.",
    "source": "Yahoo Finance",
    "proxy": false,
    "weight": 1
@@ -111,9 +111,9 @@
    "name": "Insider selling",
    "group": "trigger",
    "status": "ok",
-   "value": 0.95,
+   "value": 0.59,
    "threshold": "last-90d sales > 1.5x prior average, with ~no buying (unvalidated)",
-   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $943M in 90 days vs $997M per-90d baseline (0.95x); bought $0.0M.",
+   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $635M in 90 days vs $1070M per-90d baseline (0.59x); bought $0.0M.",
    "source": "SEC EDGAR Form 4",
    "proxy": false,
    "weight": 1
@@ -122,37 +122,17 @@
    "id": 10,
    "name": "Semiconductor leadership break (AI narrative proxy)",
    "group": "trigger",
-   "status": "warn",
-   "value": -5.8,
+   "status": "ok",
+   "value": 2.0,
    "threshold": "SMH lags QQQ by > 5pts over 10 days",
-   "detail": "SMH -12.3% over 10 days (-5.8 pts vs QQQ). Best-performing signal in backtests.",
+   "detail": "SMH +5.0% over 10 days (+2.0 pts vs QQQ). Best-performing signal in backtests.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 2
   }
  ],
- "qqq_last": 626.53,
+ "qqq_last": 669.19,
  "qqq_series": [
-  [
-   "2025-12-17",
-   600.41
-  ],
-  [
-   "2025-12-18",
-   609.11
-  ],
-  [
-   "2025-12-19",
-   617.05
-  ],
-  [
-   "2025-12-22",
-   619.21
-  ],
-  [
-   "2025-12-23",
-   622.11
-  ],
   [
    "2025-12-24",
    623.93
@@ -1132,12 +1112,32 @@
   [
    "2026-12-15",
    626.53
+  ],
+  [
+   "2026-12-16",
+   638.94
+  ],
+  [
+   "2026-12-17",
+   667.39
+  ],
+  [
+   "2026-12-18",
+   677.9
+  ],
+  [
+   "2026-12-21",
+   677.99
+  ],
+  [
+   "2026-12-22",
+   669.19
   ]
  ],
  "disclaimer": "Educational analysis only. Not investment advice. Past signals do not predict future returns.",
- "ai_heat": 58.9,
+ "ai_heat": 58.5,
  "ai_health": 41,
  "ai_zone": "Warning",
  "ai_indicators": 61,
- "ai_updated": "2026-12-22T19:50:45.844465Z"
+ "ai_updated": "2026-12-22T22:23:07.902630Z"
 }
