@@ -1,6 +1,7 @@
 // The AI-run practice portfolios (public). Three managers on the same stock list, from cautious to hedge-fund style; the numbers come from engine/ai_fund.py (data/ai_fund.json).
 // Hypothetical money only. The replay before the live start date is a sanity check and is flattered by hindsight (see the page); only the live record counts.
 let FUND = { level: "experienced", d: null };
+const FD_NAME = { beginner: "Cautious", intermediate: "Balanced", experienced: "Active" };   // named for how they behave, not for who should use them
 const fdIso = (t) => new Date(Date.UTC(2000, 0, 1) + t * 864e5).toISOString().slice(0, 10);
 const fdDate = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 const fdP = (v, d = 1) => (v == null ? "-" : (v > 0 ? "+" : "") + (v * 100).toFixed(d) + "%");
@@ -20,7 +21,7 @@ function fdChart(L, d) {
     <polyline points="${line(L.nav, 0, hasLive ? live0 : n - 1)}" fill="none" stroke="var(--brand)" stroke-opacity="${hasLive ? 0.45 : 1}" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"${hasLive ? ' stroke-dasharray="5 4"' : ""}/>
     ${hasLive ? `<polyline points="${line(L.nav, live0, n - 1)}" fill="none" stroke="var(--brand)" stroke-width="2.8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><line x1="${x0}" x2="${x0}" y1="${top}" y2="${H - bot}" stroke="var(--ok)" stroke-dasharray="3 3"/><text x="${(+x0 - 4).toFixed(1)}" y="${top + 10}" text-anchor="end" class="pf-ax">live record starts</text>` : ""}
     <text x="4" y="${(Y(hi) + 11).toFixed(1)}" class="pf-ax">${hi.toFixed(0)}</text><text x="4" y="${(Y(lo) - 4).toFixed(1)}" class="pf-ax">${lo.toFixed(0)}</text></svg>
-   <p class="small" style="margin:6px 0 0"><span style="color:var(--brand)">━</span> ${esc(L.label)} manager &nbsp; <span style="color:var(--mut)">━</span> S&amp;P 500 (price only) <span class="muted">(both start at 100 on ${esc(fdDate(d.start))}${hasLive ? "; faded = replay, solid = live" : ""})</span></p>`;
+   <p class="small" style="margin:6px 0 0"><span style="color:var(--brand)">━</span> ${FD_NAME[FUND.level]} manager &nbsp; <span style="color:var(--mut)">━</span> S&amp;P 500 (price only) <span class="muted">(both start at 100 on ${esc(fdDate(d.start))}${hasLive ? "; faded = replay, solid = live" : ""})</span></p>`;
 }
 
 function fdStats(s, caveat) {
@@ -44,7 +45,8 @@ async function fundPage() {
   const reg = L.regime;
   return `<h1>Practice fund managers</h1>
   <p class="muted" style="margin-top:0">Three managers working the same list of ${d.universe} large US companies, from cautious to hedge-fund style. Pretend money, long-only, a 0.1% cost on every trade. Run by a rules-based program, not a person, and not advice: use it to see how different styles of investing behave.</p>
-  <div class="tabs">${["beginner", "intermediate", "experienced"].map((k) => `<a href="#" data-fl="${k}" class="${FUND.level === k ? "on" : ""}">${esc(d.levels[k].label)}</a>`).join("")}</div>
+  <p class="small muted">All three are published strategies, the same for every visitor. Nothing here is chosen for you, and none of them is a suggestion that it suits you.</p>
+  <div class="tabs">${["beginner", "intermediate", "experienced"].map((k) => `<a href="#" data-fl="${k}" class="${FUND.level === k ? "on" : ""}">${FD_NAME[k]}</a>`).join("")}</div>
   <div class="card"><p style="margin:0 0 6px">${esc(L.blurb)}</p>
    <p class="small muted" style="margin:0">Invested ${((1 - L.cash) * 100).toFixed(0)}%, cash ${(L.cash * 100).toFixed(0)}%. The S&amp;P 500 is ${reg.down ? "<b>below</b>" : "above"} its 200-day average and its 3-month volatility is ${(reg.vol * 100).toFixed(0)}%. Next review: ${L.next_review ? esc(fdDate(L.next_review)) : "-"}.</p></div>
   <div class="card"><h3 style="margin:0 0 2px">Live record</h3>

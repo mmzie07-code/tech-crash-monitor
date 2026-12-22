@@ -24,11 +24,11 @@ COST = 0.001
 WARM = 273                 # 252 trading days for the 12-month trend skipping the last month, plus a little slack
 
 LEVELS = {
-    "beginner": dict(label="Beginner", n=10, per_sector=2, months={1, 7}, cap_min=100, vol_max=0.40, w_each=0.09, stop=None, regime=False,
+    "beginner": dict(label="Cautious", n=10, per_sector=2, months={1, 7}, cap_min=100, vol_max=0.40, w_each=0.09, stop=None, regime=False,
                      mix=dict(m12=0.4, m6=0.0, lowvol=0.6, near=0.0), need_trend=False),
-    "intermediate": dict(label="Intermediate", n=15, per_sector=4, months={1, 4, 7, 10}, cap_min=0, vol_max=0.45, w_each=None, gross=0.95, gross_down=0.75, stop=None, regime=True,
+    "intermediate": dict(label="Balanced", n=15, per_sector=4, months={1, 4, 7, 10}, cap_min=0, vol_max=0.45, w_each=None, gross=0.95, gross_down=0.75, stop=None, regime=True,
                          mix=dict(m12=0.4, m6=0.2, lowvol=0.3, near=0.1), need_trend=False),
-    "experienced": dict(label="Experienced", n=20, per_sector=4, months=set(range(1, 13)), cap_min=0, vol_max=0.70, w_each=None, stop=0.18, regime=True, target_vol=0.20, wcap=0.08,
+    "experienced": dict(label="Active", n=20, per_sector=4, months=set(range(1, 13)), cap_min=0, vol_max=0.70, w_each=None, stop=0.18, regime=True, target_vol=0.20, wcap=0.08,
                         mix=dict(m12=0.45, m6=0.25, lowvol=0.20, near=0.10), need_trend=True),
 }
 BLURB = {
