@@ -220,9 +220,12 @@ def main():
         json.dump(sec, open(os.path.join(DATA, "sectors.json"), "w"), separators=(",", ":"))
         json.dump(srch, open(os.path.join(DATA, "search.json"), "w"), separators=(",", ":"))
         print("sectors + search written")
+    except Exception as e:
+        print("universe failed:", e)
+    try:   # works from last night's stock list, so an unreachable screener doesn't also stop the price history
         history.main()
     except Exception as e:
-        print("universe/history failed:", e)
+        print("history failed:", e)
     try:
         fo, missing, bs = fundamentals.build()
         json.dump(fo, open(os.path.join(DATA, "fundamentals.json"), "w"), separators=(",", ":"))
