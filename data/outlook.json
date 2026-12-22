@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T21:23:00.446010Z",
- "as_of": "2026-12-21",
+ "generated": "2026-12-22T19:43:59.298603Z",
+ "as_of": "2026-12-22",
  "regime": "S&P 500 below its 200-day average and the market is normal (VIX 15-20)",
  "history_from": "1985-01-02",
  "horizons": {
@@ -9,7 +9,7 @@
    "trading_days": 1,
    "threshold": 1.0,
    "all": {
-    "n": 10373,
+    "n": 10374,
     "up": 54,
     "median": 0.1,
     "p10": -1.1,
@@ -22,11 +22,11 @@
     "best": 11.6
    },
    "similar": {
-    "n": 312,
+    "n": 313,
     "up": 55,
     "median": 0.1,
     "p10": -1.2,
-    "p25": -0.5,
+    "p25": -0.6,
     "p75": 0.7,
     "p90": 1.2,
     "below": 14,
@@ -48,7 +48,7 @@
    "trading_days": 1,
    "threshold": 1.0,
    "all": {
-    "n": 10373,
+    "n": 10374,
     "up": 54,
     "median": 0.1,
     "p10": -1.1,
@@ -61,11 +61,11 @@
     "best": 11.6
    },
    "similar": {
-    "n": 312,
+    "n": 313,
     "up": 55,
     "median": 0.1,
     "p10": -1.2,
-    "p25": -0.5,
+    "p25": -0.6,
     "p75": 0.7,
     "p90": 1.2,
     "below": 14,
@@ -80,14 +80,27 @@
     "10-year yield is high at 4.89%, which makes bonds a strong competitor to stocks.",
     "AI & Tech Watch has 4 warning sign(s) flashing (AI capex vs revenue gap; Credit stress (junk bonds vs Treasuries); Trend breakdown; Semiconductor leadership break (AI narrative proxy)); health score 38 out of 100."
    ],
-   "events": []
+   "events": [
+    {
+     "date": "2026-12-23",
+     "time": "8:30 AM",
+     "title": "Personal income and spending, including PCE inflation",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "8:30 AM",
+     "title": "GDP third estimate: revised economic growth",
+     "importance": "medium"
+    }
+   ]
   },
   "week": {
    "label": "Next week",
    "trading_days": 5,
    "threshold": 2.5,
    "all": {
-    "n": 10369,
+    "n": 10370,
     "up": 58,
     "median": 0.4,
     "p10": -2.5,
@@ -140,7 +153,7 @@
    "trading_days": 21,
    "threshold": 5.0,
    "all": {
-    "n": 10353,
+    "n": 10354,
     "up": 64,
     "median": 1.3,
     "p10": -4.5,
@@ -193,7 +206,7 @@
    "trading_days": 252,
    "threshold": 15.0,
    "all": {
-    "n": 10122,
+    "n": 10123,
     "up": 80,
     "median": 12.0,
     "p10": -11.8,
