@@ -48,6 +48,12 @@ jobs:
           key: about-${{ github.run_id }}
           restore-keys: about-
       - run: pip install yfinance
+      - name: Keep the account database awake   # the free Supabase plan pauses a project after about a week without use
+        continue-on-error: true
+        run: |
+          K=$(grep -o 'sb_publishable_[A-Za-z0-9_-]*' web/js/config.js)
+          U=$(grep -o 'https://[a-z0-9]*\.supabase\.co' web/js/config.js | head -1)
+          curl -s -m 20 -o /dev/null -w "database: %{http_code}\n" "$U/rest/v1/pro_data?select=*&limit=1" -H "apikey: $K"
       - name: Run engine
         timeout-minutes: 140
         env:
