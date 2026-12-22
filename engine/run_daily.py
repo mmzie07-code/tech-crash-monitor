@@ -1,10 +1,54 @@
 """Run once per day after US close. Writes data/latest.json and appends data/history.json."""
-import json, os, sys, datetime as dt
+import importlib, json, os, signal, socket, sys, time, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from checks import load_data, run_all
 import aiwatch, crypto, currencies, economy, oil, world, markets, brief, calendar_feed, outlook, quotes, earnings, universe, history, recaps, fundamentals, snapshots, ipos, overlooked, housing, about
 
 DATA = os.path.join(os.path.dirname(__file__), "..", "data")
+
+
+# A data source that trickles or hangs used to stall the whole nightly run (one night it hit GitHub's 6-hour limit and nothing was saved).
+# Every step now has a time budget: past it, the step fails like any other error, keeps last night's file, and the run carries on.
+class StepTimeout(BaseException):   # BaseException so the broad `except Exception` retry loops inside a step can't swallow it
+    pass
+
+
+def _alarm(*_):
+    raise StepTimeout()
+
+
+def bounded(module, fn, seconds):
+    orig = getattr(module, fn)
+    name = "%s.%s" % (module.__name__, fn)
+
+    def run(*a, **k):
+        t0 = time.time()
+        signal.signal(signal.SIGALRM, _alarm)
+        signal.alarm(seconds)
+        try:
+            return orig(*a, **k)
+        except StepTimeout:
+            raise RuntimeError("%s timed out after %ds" % (name, seconds))
+        finally:
+            signal.alarm(0)
+            print("step %s: %.0fs" % (name, time.time() - t0))
+    setattr(module, fn, run)
+
+
+def add_time_limits():
+    socket.setdefaulttimeout(30)   # for any request that didn't set its own
+    for mod, fn, seconds in STEPS:
+        try:
+            bounded(importlib.import_module(mod), fn, seconds)
+        except Exception as e:
+            print("no time limit for %s.%s: %s" % (mod, fn, e))
+
+
+STEPS = [("universe", "build", 900), ("history", "main", 1200), ("fundamentals", "build", 900), ("snapshots", "main", 900), ("about", "main", 900), ("earnings", "build", 600),
+         ("quotes", "build", 600), ("housing", "build", 600), ("overlooked", "build", 600), ("ipos", "build", 300), ("calendar_feed", "build", 300), ("outlook", "build", 300),
+         ("recaps", "build", 600), ("markets", "build", 600), ("crypto", "build", 300), ("economy", "build", 600), ("oil", "build", 300), ("currencies", "build", 600),
+         ("currencies", "build_dollar100", 300), ("world", "build", 900), ("brief", "build", 300), ("aiwatch", "build", 900), ("ai_outlook", "run", 900), ("smallcaps", "refresh", 1800),
+         ("mscore", "main", 900), ("worldmix", "build", 600), ("worldmacro", "build", 600), ("snap", "update", 900)]
 
 
 def level(score):
@@ -274,4 +318,5 @@ def main():
 
 
 if __name__ == "__main__":
+    add_time_limits()
     main()

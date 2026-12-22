@@ -23,6 +23,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 180   # the default is 6 hours; a stuck run must not block the next one
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -48,12 +49,13 @@ jobs:
           restore-keys: about-
       - run: pip install yfinance
       - name: Run engine
+        timeout-minutes: 140
         env:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}   # optional: free key from eia.gov/opendata (without it we read EIA's public tables)
           SNAP_LIMIT: ${{ github.event.inputs.snap_limit || '200' }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}   # e.g. "CrashMonitor you@example.com"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: adds an AI-written summary paragraph
-        run: python engine/run_daily.py ${{ github.event.inputs.mode || (github.event.schedule == '45 12 * * 1-5' && 'morning' || '') }}
+        run: python -u engine/run_daily.py ${{ github.event.inputs.mode || (github.event.schedule == '45 12 * * 1-5' && 'morning' || '') }}
       - name: Save data back to the repo
         run: |
           git config user.name "crash-monitor-bot"
