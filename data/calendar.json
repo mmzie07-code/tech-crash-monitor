@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:07:41.039007Z",
+ "generated": "2026-12-23T19:24:23.322689Z",
  "today": "2026-12-23",
  "timezone": "US Eastern",
  "events": [
@@ -10,10 +10,12 @@
    "kind": "data",
    "title": "Personal income and spending, including PCE inflation",
    "importance": "high",
-   "why": "Includes the PCE price index, the inflation gauge the Fed watches most closely, plus how much households earn and spend. Hot inflation can push rate-cut hopes back and hit stocks.",
-   "extra": null,
-   "source": "",
-   "link": null
+   "why": "A US government economic release.",
+   "extra": {
+    "bea_key": "personal income and outlays, november 20"
+   },
+   "source": "BEA",
+   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
   },
   {
    "id": "2026-12-23-data-gdp-third-estimate-revised-economic-growth",
@@ -22,12 +24,12 @@
    "kind": "data",
    "title": "GDP third estimate: revised economic growth",
    "importance": "medium",
-   "why": "A revision to the earlier GDP number. Big revisions can change the story about how strong the economy is.",
+   "why": "A US government economic release.",
    "extra": {
-    "bea_key": "gdp"
+    "bea_key": "gdp, (third estimate), industries, corpo"
    },
    "source": "BEA",
-   "link": null
+   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
   },
   {
    "id": "2026-12-24-data-weekly-jobless-claims",
