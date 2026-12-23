@@ -1,20 +1,8 @@
 {
- "generated": "2026-12-22T22:14:59.354685Z",
- "today": "2026-12-22",
+ "generated": "2026-12-23T02:07:41.039007Z",
+ "today": "2026-12-23",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-22-data-h-6-money-stock-measures",
-   "date": "2026-12-22",
-   "time": "1:00 PM",
-   "kind": "data",
-   "title": "H.6 - Money Stock Measures",
-   "importance": "low",
-   "why": "A routine Federal Reserve statistical release. ",
-   "extra": null,
-   "source": "Federal Reserve",
-   "link": null
-  },
   {
    "id": "2026-12-23-data-personal-income-and-spending-including-pce-infla",
    "date": "2026-12-23",

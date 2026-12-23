@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T22:39:30.679931Z",
- "headline": "US stocks finished lower. The S&P 500 fell 0.42%, with 9 of 11 sectors up.",
+ "generated": "2026-12-23T02:30:40.058482Z",
+ "headline": "US stocks finished lower. The S&P 500 fell 0.42%, with 6 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
@@ -15,9 +15,9 @@
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Energy +1.49%, Communication +0.87%, Consumer Staples +0.80%",
-    "Lagging: Technology -2.28%, Industrials -0.19%, Materials +0.08%",
-    "9 of 11 sectors rose."
+    "Leading: Communication +1.09%, Energy +0.83%, Industrials +0.46%",
+    "Lagging: Consumer Staples -2.11%, Real Estate -0.81%, Utilities -0.30%",
+    "6 of 11 sectors rose."
    ]
   },
   {
@@ -25,18 +25,17 @@
    "bullets": [
     "VIX (fear gauge): 17.35 (+2.06% today)",
     "10-year Treasury yield: 5.01% (+0.00 pts today)",
-    "US dollar index: 106.13 (-0.03% today)",
-    "Crude oil: 84.50 (+3.12% today)",
-    "Gold: 3,613.50 (-0.62% today)",
-    "Bitcoin: 47,730.43 (+6.10% today)"
+    "US dollar index: 106.16 (+0.00% today)",
+    "Crude oil: 84.17 (-0.20% today)",
+    "Gold: 3,614.70 (+0.21% today)",
+    "Bitcoin: 47,141.40 (+4.80% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Oil +3.12% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
-    "Bitcoin moved +6.10%, showing appetite (or lack of it) for speculative assets.",
-    "A 3.8-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Bitcoin moved +4.80%, showing appetite (or lack of it) for speculative assets.",
+    "A 3.2-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
@@ -77,34 +76,34 @@
    "published": "Tue, 22 Dec 2026 13:12:44"
   },
   {
-   "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
+   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-   "published": "Tue, 22 Dec 2026 17:03:30"
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "published": "Tue, 22 Dec 2026 21:45:00"
+   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "published": "Tue, 22 Dec 2026 23:45:21"
   },
   {
    "title": "Is it fair to ask a family member for a loan right before Christmas?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "published": "Tue, 22 Dec 2026 21:30:00"
+   "published": "Wed, 23 Dec 2026 01:00:00"
   },
   {
-   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "published": "Tue, 22 Dec 2026 21:18:00"
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "published": "Wed, 23 Dec 2026 00:30:00"
   },
   {
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "published": "Tue, 22 Dec 2026 21:00:00"
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published": "Wed, 23 Dec 2026 00:16:00"
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "Wed, 23 Dec 2026 00:10:00"
   }
  ],
  "summary": null,
