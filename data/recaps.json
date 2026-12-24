@@ -1,7 +1,165 @@
 {
- "generated": "2026-12-23T19:24:33.294899Z",
+ "generated": "2026-12-24T02:12:56.087019Z",
  "ai_analysis_enabled": false,
  "recaps": [
+  {
+   "headline": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September).",
+   "bullets": [
+    "Bureau of Economic Analysis (BEA).",
+    "In the second quarter, real GDP increased 2.2 percent.",
+    "The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports."
+   ],
+   "changes": null,
+   "lesson": 3,
+   "context": [
+    "Headline economic numbers matter most when they differ from what analysts expected. We don't have consensus forecasts, so judge the market reaction below as a guide to whether this was a surprise."
+   ],
+   "sources": [
+    {
+     "label": "BEA release",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    }
+   ],
+   "reaction": [
+    {
+     "name": "S&P 500",
+     "move": 0.82,
+     "unit": "pct",
+     "symbol": "^GSPC"
+    },
+    {
+     "name": "Nasdaq",
+     "move": 1.14,
+     "unit": "pct",
+     "symbol": "^IXIC"
+    },
+    {
+     "name": "Dow",
+     "move": 0.65,
+     "unit": "pct",
+     "symbol": "^DJI"
+    },
+    {
+     "name": "Russell 2000",
+     "move": 0.44,
+     "unit": "pct",
+     "symbol": "^RUT"
+    },
+    {
+     "name": "10-year yield",
+     "move": 0.02,
+     "unit": "pts",
+     "symbol": "^TNX"
+    },
+    {
+     "name": "VIX (fear gauge)",
+     "move": -9.63,
+     "unit": "pct",
+     "symbol": "^VIX"
+    },
+    {
+     "name": "Gold",
+     "move": 0.31,
+     "unit": "pct",
+     "symbol": "GC=F"
+    },
+    {
+     "name": "Oil",
+     "move": -3.62,
+     "unit": "pct",
+     "symbol": "CL=F"
+    }
+   ],
+   "sectors": null,
+   "id": "2026-12-23-data-gdp-third-estimate-revised-economic-growth",
+   "date": "2026-12-23",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "GDP third estimate: revised economic growth",
+   "status": "final",
+   "ai_analysis": null,
+   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "generated": "2026-12-24T02:12:57.530902Z"
+  },
+  {
+   "headline": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November.",
+   "bullets": [
+    "Bureau of Economic Analysis (BEA).",
+    "Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent).",
+    "Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $96.0 billion in November."
+   ],
+   "changes": null,
+   "lesson": 3,
+   "context": [
+    "Headline economic numbers matter most when they differ from what analysts expected. We don't have consensus forecasts, so judge the market reaction below as a guide to whether this was a surprise."
+   ],
+   "sources": [
+    {
+     "label": "BEA release",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ],
+   "reaction": [
+    {
+     "name": "S&P 500",
+     "move": 0.82,
+     "unit": "pct",
+     "symbol": "^GSPC"
+    },
+    {
+     "name": "Nasdaq",
+     "move": 1.14,
+     "unit": "pct",
+     "symbol": "^IXIC"
+    },
+    {
+     "name": "Dow",
+     "move": 0.65,
+     "unit": "pct",
+     "symbol": "^DJI"
+    },
+    {
+     "name": "Russell 2000",
+     "move": 0.44,
+     "unit": "pct",
+     "symbol": "^RUT"
+    },
+    {
+     "name": "10-year yield",
+     "move": 0.02,
+     "unit": "pts",
+     "symbol": "^TNX"
+    },
+    {
+     "name": "VIX (fear gauge)",
+     "move": -9.63,
+     "unit": "pct",
+     "symbol": "^VIX"
+    },
+    {
+     "name": "Gold",
+     "move": 0.31,
+     "unit": "pct",
+     "symbol": "GC=F"
+    },
+    {
+     "name": "Oil",
+     "move": -3.62,
+     "unit": "pct",
+     "symbol": "CL=F"
+    }
+   ],
+   "sectors": null,
+   "id": "2026-12-23-data-personal-income-and-spending-including-pce-infla",
+   "date": "2026-12-23",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Personal income and spending, including PCE inflation",
+   "status": "final",
+   "ai_analysis": null,
+   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "generated": "2026-12-24T02:12:57.587542Z"
+  },
   {
    "id": "2026-12-18-fed-fed-speaks-panel-discussion-vice-chair-for-super",
    "date": "2026-12-18",

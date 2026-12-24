@@ -1,36 +1,8 @@
 {
- "generated": "2026-12-23T19:24:23.322689Z",
- "today": "2026-12-23",
+ "generated": "2026-12-24T02:12:49.007104Z",
+ "today": "2026-12-24",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-23-data-personal-income-and-spending-including-pce-infla",
-   "date": "2026-12-23",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "Personal income and spending, including PCE inflation",
-   "importance": "high",
-   "why": "A US government economic release.",
-   "extra": {
-    "bea_key": "personal income and outlays, november 20"
-   },
-   "source": "BEA",
-   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-  },
-  {
-   "id": "2026-12-23-data-gdp-third-estimate-revised-economic-growth",
-   "date": "2026-12-23",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "GDP third estimate: revised economic growth",
-   "importance": "medium",
-   "why": "A US government economic release.",
-   "extra": {
-    "bea_key": "gdp, (third estimate), industries, corpo"
-   },
-   "source": "BEA",
-   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
-  },
   {
    "id": "2026-12-24-data-weekly-jobless-claims",
    "date": "2026-12-24",

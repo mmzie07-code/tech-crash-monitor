@@ -1,56 +1,63 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-23T02:30:40.058482Z",
- "headline": "US stocks finished lower. The S&P 500 fell 0.42%, with 6 of 11 sectors up.",
+ "date": "2026-12-23",
+ "generated": "2026-12-24T02:35:29.031829Z",
+ "headline": "US stocks finished higher. The S&P 500 rose 0.82%, with 9 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: -0.42% today, +5.90% this month, +6.70% this year",
-    "Dow Jones: -0.04% today, +3.39% this month, +2.89% this year",
-    "Nasdaq Composite: -1.08% today, +9.41% this month, +6.50% this year",
-    "Russell 2000: -0.70% today, +3.68% this month, +6.72% this year"
+    "S&P 500: +0.82% today, +1.95% this month, +7.58% this year",
+    "Dow Jones: +0.65% today, +1.03% this month, +3.56% this year",
+    "Nasdaq Composite: +1.14% today, +3.90% this month, +7.72% this year",
+    "Russell 2000: +0.44% today, +0.72% this month, +7.20% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Communication +1.09%, Energy +0.83%, Industrials +0.46%",
-    "Lagging: Consumer Staples -2.11%, Real Estate -0.81%, Utilities -0.30%",
-    "6 of 11 sectors rose."
+    "Leading: Energy +1.49%, Communication +0.87%, Consumer Staples +0.80%",
+    "Lagging: Technology -2.28%, Industrials -0.19%, Materials +0.08%",
+    "9 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 17.35 (+2.06% today)",
-    "10-year Treasury yield: 5.01% (+0.00 pts today)",
-    "US dollar index: 106.16 (+0.00% today)",
-    "Crude oil: 84.17 (-0.20% today)",
-    "Gold: 3,614.70 (+0.21% today)",
-    "Bitcoin: 47,141.40 (+4.80% today)"
+    "VIX (fear gauge): 15.68 (-9.63% today)",
+    "10-year Treasury yield: 5.03% (+0.02 pts today)",
+    "US dollar index: 106.33 (+0.21% today)",
+    "Crude oil: 81.41 (+0.15% today)",
+    "Gold: 3,628.40 (+0.27% today)",
+    "Bitcoin: 47,084.25 (-1.87% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Bitcoin moved +4.80%, showing appetite (or lack of it) for speculative assets.",
-    "A 3.2-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "The VIX fell -9.63% to 15.7, a sign of calming nerves.",
+    "A 3.8-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
    "title": "Coming up",
    "bullets": [
-    "Wed Dec 23, 8:30 AM ET: Personal income and spending, including PCE inflation",
     "Wed Dec 30, 2:00 PM ET: FOMC minutes (meeting of December 8-9)",
     "Wed Jan 27, 2:00 PM ET: Fed interest-rate decision (FOMC)",
-    "Wed Mar 17, 2:00 PM ET: Fed interest-rate decision (FOMC)"
+    "Wed Mar 17, 2:00 PM ET: Fed interest-rate decision (FOMC)",
+    "Wed Apr 28, 2:00 PM ET: Fed interest-rate decision (FOMC)"
+   ]
+  },
+  {
+   "title": "Just happened",
+   "bullets": [
+    "GDP third estimate: revised economic growth: Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September).",
+    "Personal income and spending, including PCE inflation: Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November."
    ]
   },
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (+37 from 38 on 2026-12-15).",
+    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-21).",
     "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
@@ -58,52 +65,52 @@
  ],
  "headlines": [
   {
-   "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "published": "Tue, 22 Dec 2026 22:38:03"
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "published": "Wed, 23 Dec 2026 22:19:53"
   },
   {
-   "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "published": "Tue, 22 Dec 2026 21:20:44"
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "published": "Wed, 23 Dec 2026 12:00:01"
   },
   {
-   "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "published": "Tue, 22 Dec 2026 13:12:44"
+   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "published": "Thu, 24 Dec 2026 00:27:47"
   },
   {
-   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-   "published": "Tue, 22 Dec 2026 23:45:21"
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "published": "Wed, 23 Dec 2026 21:37:12"
   },
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "published": "Wed, 23 Dec 2026 01:00:00"
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "published": "Thu, 24 Dec 2026 00:45:00"
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "published": "Wed, 23 Dec 2026 00:30:00"
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "published": "Thu, 24 Dec 2026 00:45:00"
   },
   {
-   "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "published": "Wed, 23 Dec 2026 00:16:00"
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "published": "Wed, 23 Dec 2026 22:13:00"
   },
   {
-   "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "published": "Wed, 23 Dec 2026 00:10:00"
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published": "Wed, 23 Dec 2026 22:03:00"
   }
  ],
  "summary": null,
