@@ -1,20 +1,8 @@
 {
- "generated": "2026-12-24T19:20:35.318227Z",
- "today": "2026-12-24",
+ "generated": "2026-12-25T02:05:23.105629Z",
+ "today": "2026-12-25",
  "timezone": "US Eastern",
  "events": [
-  {
-   "id": "2026-12-24-data-weekly-jobless-claims",
-   "date": "2026-12-24",
-   "time": "8:30 AM",
-   "kind": "data",
-   "title": "Weekly jobless claims",
-   "importance": "low",
-   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
-   "extra": null,
-   "source": "",
-   "link": null
-  },
   {
    "id": "2026-12-30-fed-fomc-minutes-meeting-of-december-8-9",
    "date": "2026-12-30",
@@ -147,6 +135,18 @@
    "why": "A routine Federal Reserve statistical release. ",
    "extra": null,
    "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-01-14-data-weekly-jobless-claims",
+   "date": "2027-01-14",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Weekly jobless claims",
+   "importance": "low",
+   "why": "How many people filed for unemployment benefits last week. A quick read on the job market; a sustained rise can signal a weakening economy.",
+   "extra": null,
+   "source": "",
    "link": null
   },
   {
