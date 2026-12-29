@@ -1,34 +1,34 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-26T02:23:26.219175Z",
- "headline": "US stocks finished higher. The S&P 500 rose 0.71%, with 11 of 11 sectors up.",
+ "date": "2026-12-28",
+ "generated": "2026-12-29T04:44:37.576901Z",
+ "headline": "US stocks finished little changed. The S&P 500 fell 0.16%, with 4 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: +0.71% today, +3.19% this month, +8.35% this year",
-    "Dow Jones: +0.86% today, +1.04% this month, +4.46% this year",
-    "Nasdaq Composite: +0.63% today, +6.12% this month, +8.40% this year",
-    "Russell 2000: +0.47% today, +0.61% this month, +7.70% this year"
+    "S&P 500: -0.16% today, +3.29% this month, +8.17% this year",
+    "Dow Jones: -0.11% today, +0.60% this month, +4.34% this year",
+    "Nasdaq Composite: -0.38% today, +6.38% this month, +7.98% this year",
+    "Russell 2000: -0.34% today, -0.44% this month, +7.33% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Communication +1.21%, Real Estate +1.19%, Financials +1.04%",
-    "Lagging: Technology +0.45%, Consumer Discretionary +0.52%, Industrials +0.65%",
-    "11 of 11 sectors rose."
+    "Leading: Energy +0.35%, Consumer Staples +0.31%, Materials +0.28%",
+    "Lagging: Communication -0.87%, Consumer Discretionary -0.42%, Financials -0.21%",
+    "4 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 14.82 (-5.48% today)",
-    "10-year Treasury yield: 5.03% (+0.00 pts today)",
-    "US dollar index: 106.06 (-0.29% today)",
-    "Crude oil: 80.93 (-0.44% today)",
-    "Gold: 3,646.70 (+0.78% today)",
-    "Bitcoin: 50,014.88 (+1.68% today)"
+    "VIX (fear gauge): 15.43 (+4.12% today)",
+    "10-year Treasury yield: 5.04% (+0.01 pts today)",
+    "US dollar index: 106.46 (+0.06% today)",
+    "Crude oil: 80.77 (+1.10% today)",
+    "Gold: 3,624.50 (+0.59% today)",
+    "Bitcoin: 49,083.52 (-0.31% today)"
    ]
   },
   {
@@ -49,7 +49,7 @@
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-23).",
+    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-24).",
     "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
@@ -57,52 +57,52 @@
  ],
  "headlines": [
   {
-   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "published": "Fri, 25 Dec 2026 12:00:01"
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "published": "Tue, 29 Dec 2026 02:47:37"
   },
   {
-   "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "published": "Fri, 25 Dec 2026 00:22:25"
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "published": "Tue, 29 Dec 2026 03:59:33"
   },
   {
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "published": "Thu, 24 Dec 2026 16:34:28"
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "published": "Tue, 29 Dec 2026 04:42:42"
   },
   {
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "published": "Thu, 24 Dec 2026 14:18:35"
+   "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "published": "Tue, 29 Dec 2026 03:44:43"
   },
   {
    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "published": "Fri, 25 Dec 2026 20:30:00"
+   "published": "Tue, 29 Dec 2026 04:25:00"
   },
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+   "title": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "published": "Fri, 25 Dec 2026 20:12:00"
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "published": "Tue, 29 Dec 2026 02:39:00"
   },
   {
-   "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+   "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "published": "Fri, 25 Dec 2026 19:15:00"
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "published": "Tue, 29 Dec 2026 01:30:00"
   },
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "published": "Fri, 25 Dec 2026 18:33:00"
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "published": "Tue, 29 Dec 2026 01:15:00"
   }
  ],
  "summary": null,
