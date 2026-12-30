@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T03:55:02.893161Z",
+ "generated": "2026-12-30T02:05:01.688999Z",
  "level": "Elevated",
  "health": 75,
  "score": 25,
@@ -15,9 +15,9 @@
    "name": "Valuation (QQQ trailing P/E)",
    "group": "stretch",
    "status": "ok",
-   "value": 25.5,
+   "value": 25.3,
    "threshold": "P/E > 32 (2021 peak zone ~35-40; 2015-24 typical ~22-28)",
-   "detail": "QQQ trailing P/E 25.5; price is -1.5% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
+   "detail": "QQQ trailing P/E 25.3; price is -1.5% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
    "source": "Yahoo Finance (yfinance)",
    "proxy": false,
    "weight": 0
@@ -63,9 +63,9 @@
    "name": "Rates rising",
    "group": "trigger",
    "status": "ok",
-   "value": -0.22,
+   "value": -0.23,
    "threshold": "> +0.40 pts in 3mo",
-   "detail": "10Y yield 5.04%, -0.22 pts over 3 months.",
+   "detail": "10Y yield 5.06%, -0.23 pts over 3 months.",
    "source": "Yahoo Finance (^TNX)",
    "proxy": false,
    "weight": 0
@@ -87,9 +87,9 @@
    "name": "Fear spike",
    "group": "trigger",
    "status": "ok",
-   "value": 15.4,
+   "value": 15.6,
    "threshold": "VIX > 1.25x its 50-day avg",
-   "detail": "VIX 15.4 is 0.72x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
+   "detail": "VIX 15.6 is 0.73x its 50-day average. (Low VIX was NOT a useful warning in backtests.)",
    "source": "Yahoo Finance (^VIX)",
    "proxy": true,
    "weight": 1
@@ -113,7 +113,7 @@
    "status": "ok",
    "value": 0.31,
    "threshold": "last-90d sales > 1.5x prior average, with ~no buying (unvalidated)",
-   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $354M in 90 days vs $1156M per-90d baseline (0.31x); bought $0.0M.",
+   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $353M in 90 days vs $1157M per-90d baseline (0.31x); bought $0.0M.",
    "source": "SEC EDGAR Form 4",
    "proxy": false,
    "weight": 1
@@ -1135,9 +1135,9 @@
   ]
  ],
  "disclaimer": "Educational analysis only. Not investment advice. Past signals do not predict future returns.",
- "ai_heat": 56.5,
- "ai_health": 44,
+ "ai_heat": 57.4,
+ "ai_health": 43,
  "ai_zone": "Warning",
  "ai_indicators": 61,
- "ai_updated": "2026-12-29T20:41:04.191176Z"
+ "ai_updated": "2026-12-30T02:42:55.489743Z"
 }
