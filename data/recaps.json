@@ -1,7 +1,72 @@
 {
- "generated": "2026-12-30T20:00:18.570029Z",
+ "generated": "2026-12-31T02:22:10.182712Z",
  "ai_analysis_enabled": false,
  "recaps": [
+  {
+   "headline": "The Fed published the minutes of its last meeting.",
+   "bullets": [
+    "Markets read the minutes for hints about future rate changes and how divided officials were."
+   ],
+   "changes": null,
+   "context": [
+    "Minutes are backward-looking, so they move markets mainly when they reveal more disagreement or urgency than the original statement showed."
+   ],
+   "lesson": 3,
+   "sources": [
+    {
+     "label": "Minutes",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ],
+   "reaction": [
+    {
+     "name": "S&P 500",
+     "move": -0.84,
+     "unit": "pct",
+     "symbol": "^GSPC"
+    },
+    {
+     "name": "Nasdaq",
+     "move": -0.83,
+     "unit": "pct",
+     "symbol": "^IXIC"
+    },
+    {
+     "name": "Dow",
+     "move": -0.98,
+     "unit": "pct",
+     "symbol": "^DJI"
+    },
+    {
+     "name": "Russell 2000",
+     "move": -1.53,
+     "unit": "pct",
+     "symbol": "^RUT"
+    },
+    {
+     "name": "10-year yield",
+     "move": 0.0,
+     "unit": "pts",
+     "symbol": "^TNX"
+    },
+    {
+     "name": "VIX (fear gauge)",
+     "move": 8.17,
+     "unit": "pct",
+     "symbol": "^VIX"
+    }
+   ],
+   "sectors": null,
+   "id": "2026-12-30-fed-fomc-minutes-meeting-of-december-8-9",
+   "date": "2026-12-30",
+   "time": "2:00 PM",
+   "kind": "fed",
+   "title": "FOMC minutes (meeting of December 8-9)",
+   "status": "final",
+   "ai_analysis": null,
+   "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "generated": "2026-12-31T02:22:11.942098Z"
+  },
   {
    "headline": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September).",
    "bullets": [

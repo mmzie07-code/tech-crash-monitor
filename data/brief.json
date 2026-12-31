@@ -1,55 +1,64 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-30T02:56:25.366383Z",
- "headline": "US stocks finished lower. The S&P 500 fell 0.34%, with 4 of 11 sectors up.",
+ "date": "2026-12-30",
+ "generated": "2026-12-31T02:43:17.886182Z",
+ "headline": "US stocks finished lower. The S&P 500 fell 0.84%, with 3 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: -0.34% today, +1.31% this month, +7.80% this year",
-    "Dow Jones: -0.05% today, -0.63% this month, +4.29% this year",
-    "Nasdaq Composite: -0.61% today, +3.34% this month, +7.32% this year",
-    "Russell 2000: -0.22% today, -2.33% this month, +7.10% this year"
+    "S&P 500: -0.84% today, -0.18% this month, +6.90% this year",
+    "Dow Jones: -0.98% today, -1.69% this month, +3.27% this year",
+    "Nasdaq Composite: -0.83% today, +1.02% this month, +6.43% this year",
+    "Russell 2000: -1.53% today, -3.86% this month, +5.46% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Energy +0.35%, Consumer Staples +0.31%, Materials +0.28%",
-    "Lagging: Communication -0.87%, Consumer Discretionary -0.42%, Financials -0.21%",
-    "4 of 11 sectors rose."
+    "Leading: Energy +1.30%, Materials +0.22%, Health Care +0.20%",
+    "Lagging: Communication -0.84%, Real Estate -0.69%, Technology -0.62%",
+    "3 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 15.55 (+0.78% today)",
-    "10-year Treasury yield: 5.06% (+0.03 pts today)",
-    "US dollar index: 106.78 (+0.36% today)",
-    "Crude oil: 78.51 (-0.53% today)",
-    "Gold: 3,566.80 (+0.07% today)",
-    "Bitcoin: 48,162.96 (-1.64% today)"
+    "VIX (fear gauge): 16.82 (+8.17% today)",
+    "10-year Treasury yield: 5.06% (-0.01 pts today)",
+    "US dollar index: 106.98 (+0.16% today)",
+    "Crude oil: 77.74 (-1.51% today)",
+    "Gold: 3,521.60 (-1.20% today)",
+    "Bitcoin: 50,881.85 (+5.93% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "No unusually large moves in rates, oil, the dollar, gold or volatility today. Quiet days are normal, and most days are unremarkable."
+    "The VIX (expected volatility) jumped +8.17% to 16.8. Rising fear often accompanies sharp stock drops, but spikes usually fade quickly.",
+    "Gold moved -1.20%. Investors often buy gold when they are worried about inflation or turmoil.",
+    "Bitcoin moved +5.93%, showing appetite (or lack of it) for speculative assets.",
+    "A 2.1-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
    ]
   },
   {
    "title": "Coming up",
    "bullets": [
-    "Wed Dec 30, 2:00 PM ET: FOMC minutes (meeting of December 8-9)",
     "Wed Jan 27, 2:00 PM ET: Fed interest-rate decision (FOMC)",
     "Wed Mar 17, 2:00 PM ET: Fed interest-rate decision (FOMC)",
-    "Wed Apr 28, 2:00 PM ET: Fed interest-rate decision (FOMC)"
+    "Wed Apr 28, 2:00 PM ET: Fed interest-rate decision (FOMC)",
+    "Wed Jun 9, 2:00 PM ET: Fed interest-rate decision (FOMC)"
+   ]
+  },
+  {
+   "title": "Just happened",
+   "bullets": [
+    "FOMC minutes: The Fed published the minutes of its last meeting."
    ]
   },
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-24).",
+    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-28).",
     "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
@@ -57,52 +66,52 @@
  ],
  "headlines": [
   {
-   "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "published": "Tue, 29 Dec 2026 21:31:47"
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "published": "Wed, 30 Dec 2026 23:13:14"
   },
   {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "title": "China's factory activity contracts for a third straight month",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "published": "Wed, 30 Dec 2026 01:46:12"
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "published": "Thu, 31 Dec 2026 02:42:53"
   },
   {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "title": "Restaurant bankruptcies hit record high in 2026",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "published": "Tue, 29 Dec 2026 21:08:46"
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "published": "Wed, 30 Dec 2026 17:39:28"
   },
   {
-   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+   "title": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "published": "Tue, 29 Dec 2026 23:59:49"
+   "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+   "published": "Thu, 31 Dec 2026 00:24:13"
   },
   {
    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "published": "Wed, 30 Dec 2026 01:45:00"
+   "published": "Thu, 31 Dec 2026 02:15:00"
   },
   {
-   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "published": "Wed, 30 Dec 2026 01:33:00"
-  },
-  {
-   "title": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
+   "title": "My brother took in our father \u2014 but now he\u2019s evicting my two sisters from our family home. What can I do?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "published": "Wed, 30 Dec 2026 00:00:00"
+   "published": "Thu, 31 Dec 2026 02:00:00"
   },
   {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "published": "Tue, 29 Dec 2026 23:45:00"
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "published": "Thu, 31 Dec 2026 01:45:00"
+  },
+  {
+   "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "published": "Thu, 31 Dec 2026 00:22:00"
   }
  ],
  "summary": null,
