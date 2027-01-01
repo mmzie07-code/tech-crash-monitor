@@ -1,43 +1,42 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-31T02:43:17.886182Z",
- "headline": "US stocks finished lower. The S&P 500 fell 0.84%, with 3 of 11 sectors up.",
+ "date": "2026-12-31",
+ "generated": "2027-01-01T02:54:12.318480Z",
+ "headline": "US stocks finished lower. The S&P 500 fell 0.90%, with 0 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
    "bullets": [
-    "S&P 500: -0.84% today, -0.18% this month, +6.90% this year",
-    "Dow Jones: -0.98% today, -1.69% this month, +3.27% this year",
-    "Nasdaq Composite: -0.83% today, +1.02% this month, +6.43% this year",
-    "Russell 2000: -1.53% today, -3.86% this month, +5.46% this year"
+    "S&P 500: -0.90% today, -1.87% this month, +5.94% this year",
+    "Dow Jones: -0.88% today, -2.78% this month, +2.35% this year",
+    "Nasdaq Composite: -0.96% today, -1.24% this month, +5.41% this year",
+    "Russell 2000: -0.90% today, -5.23% this month, +4.51% this year"
    ]
   },
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Energy +1.30%, Materials +0.22%, Health Care +0.20%",
-    "Lagging: Communication -0.84%, Real Estate -0.69%, Technology -0.62%",
-    "3 of 11 sectors rose."
+    "Leading: Health Care -0.56%, Consumer Discretionary -0.62%, Technology -0.63%",
+    "Lagging: Materials -1.70%, Utilities -1.35%, Communication -1.31%",
+    "0 of 11 sectors rose."
    ]
   },
   {
    "title": "Rates, currencies, commodities",
    "bullets": [
-    "VIX (fear gauge): 16.82 (+8.17% today)",
-    "10-year Treasury yield: 5.06% (-0.01 pts today)",
-    "US dollar index: 106.98 (+0.16% today)",
-    "Crude oil: 77.74 (-1.51% today)",
-    "Gold: 3,521.60 (-1.20% today)",
-    "Bitcoin: 50,881.85 (+5.93% today)"
+    "VIX (fear gauge): 17.69 (+5.17% today)",
+    "10-year Treasury yield: 5.20% (+0.14 pts today)",
+    "US dollar index: 107.45 (+0.42% today)",
+    "Crude oil: 80.64 (+5.61% today)",
+    "Gold: 3,588.90 (+1.56% today)",
+    "Bitcoin: 49,104.60 (-1.67% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "The VIX (expected volatility) jumped +8.17% to 16.8. Rising fear often accompanies sharp stock drops, but spikes usually fade quickly.",
-    "Gold moved -1.20%. Investors often buy gold when they are worried about inflation or turmoil.",
-    "Bitcoin moved +5.93%, showing appetite (or lack of it) for speculative assets.",
-    "A 2.1-point gap between the best and worst sectors means money is rotating between parts of the economy, not moving as one."
+    "Oil +5.61% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "The 10-year yield moved +0.14 points to 5.20%. Higher yields make safer bonds more competitive with stocks and can weigh on expensive growth and tech shares.",
+    "Gold moved +1.56%. Investors often buy gold when they are worried about inflation or turmoil."
    ]
   },
   {
@@ -58,7 +57,7 @@
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-28).",
+    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-29).",
     "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
@@ -66,52 +65,52 @@
  ],
  "headlines": [
   {
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "title": "Trump hikes Canada auto tariffs to 35%",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "published": "Wed, 30 Dec 2026 23:13:14"
+   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "published": "Thu, 31 Dec 2026 23:22:08"
   },
   {
-   "title": "China's factory activity contracts for a third straight month",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "published": "Thu, 31 Dec 2026 02:42:53"
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "published": "Thu, 31 Dec 2026 17:03:21"
   },
   {
-   "title": "Restaurant bankruptcies hit record high in 2026",
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-   "published": "Wed, 30 Dec 2026 17:39:28"
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "published": "Thu, 31 Dec 2026 21:18:13"
   },
   {
-   "title": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
+   "title": "Energy investing outlook for 2027: Four themes to watch",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-   "published": "Thu, 31 Dec 2026 00:24:13"
+   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "published": "Thu, 31 Dec 2026 17:02:05"
   },
   {
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 02:15:00"
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "published": "Thu, 31 Dec 2026 23:45:00"
   },
   {
-   "title": "My brother took in our father \u2014 but now he\u2019s evicting my two sisters from our family home. What can I do?",
+   "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 02:00:00"
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "published": "Thu, 31 Dec 2026 23:31:00"
   },
   {
-   "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 01:45:00"
+   "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "published": "Thu, 31 Dec 2026 23:15:00"
   },
   {
-   "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 00:22:00"
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "published": "Thu, 31 Dec 2026 23:07:00"
   }
  ],
  "summary": null,
