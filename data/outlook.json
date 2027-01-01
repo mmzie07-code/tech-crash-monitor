@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:30:16.513064Z",
+ "generated": "2027-01-01T20:36:43.990503Z",
  "as_of": "2026-12-31",
  "regime": "S&P 500 below its 200-day average and the market is normal (VIX 15-20)",
  "history_from": "1985-01-02",
@@ -217,6 +217,18 @@
      "date": "2027-01-27",
      "time": "2:00 PM",
      "title": "Fed interest-rate decision (FOMC)",
+     "importance": "high"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "8:30 AM",
+     "title": "GDP advance estimate: first look at economic growth",
+     "importance": "high"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "8:30 AM",
+     "title": "Personal income and spending, including PCE inflation",
      "importance": "high"
     }
    ]

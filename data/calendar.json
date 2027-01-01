@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:30:07.169522Z",
+ "generated": "2027-01-01T20:36:37.138681Z",
  "today": "2027-01-01",
  "timezone": "US Eastern",
  "events": [
@@ -139,6 +139,18 @@
    "link": null
   },
   {
+   "id": "2027-01-07-data-trade-balance-imports-and-exports",
+   "date": "2027-01-07",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Trade balance (imports and exports)",
+   "importance": "low",
+   "why": "Shows whether the US is buying more from the world than it sells. Matters more when tariffs and trade policy are in the news.",
+   "extra": null,
+   "source": "",
+   "link": null
+  },
+  {
    "id": "2027-01-07-data-weekly-jobless-claims",
    "date": "2027-01-07",
    "time": "8:30 AM",
@@ -237,6 +249,30 @@
    "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
+   "id": "2027-01-28-data-gdp-advance-estimate-first-look-at-economic-grow",
+   "date": "2027-01-28",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "GDP advance estimate: first look at economic growth",
+   "importance": "high",
+   "why": "GDP measures the size of the US economy. The first estimate shows whether growth is speeding up or slowing, which shapes expectations for company profits and Fed policy.",
+   "extra": null,
+   "source": "",
+   "link": null
+  },
+  {
+   "id": "2027-01-28-data-personal-income-and-spending-including-pce-infla",
+   "date": "2027-01-28",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Personal income and spending, including PCE inflation",
+   "importance": "high",
+   "why": "Includes the PCE price index, the inflation gauge the Fed watches most closely, plus how much households earn and spend. Hot inflation can push rate-cut hopes back and hit stocks.",
+   "extra": null,
+   "source": "",
+   "link": null
+  },
+  {
    "id": "2027-02-01-data-h-10-foreign-exchange-rates",
    "date": "2027-02-01",
    "time": "4:15 PM",
@@ -294,6 +330,18 @@
    "why": "A routine Federal Reserve statistical release. ",
    "extra": null,
    "source": "Federal Reserve",
+   "link": null
+  },
+  {
+   "id": "2027-02-04-data-trade-balance-imports-and-exports",
+   "date": "2027-02-04",
+   "time": "8:30 AM",
+   "kind": "data",
+   "title": "Trade balance (imports and exports)",
+   "importance": "low",
+   "why": "Shows whether the US is buying more from the world than it sells. Matters more when tariffs and trade policy are in the news.",
+   "extra": null,
+   "source": "",
    "link": null
   },
   {
