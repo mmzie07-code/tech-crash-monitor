@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "generated": "2027-01-01T02:54:12.318480Z",
- "headline": "US stocks finished lower. The S&P 500 fell 0.90%, with 0 of 11 sectors up.",
+ "generated": "2027-01-02T03:03:03.318513Z",
+ "headline": "US stocks finished lower. The S&P 500 fell 0.90%, with 1 of 11 sectors up.",
  "sections": [
   {
    "title": "How the market did",
@@ -15,9 +15,9 @@
   {
    "title": "Sectors: leaders and laggards",
    "bullets": [
-    "Leading: Health Care -0.56%, Consumer Discretionary -0.62%, Technology -0.63%",
-    "Lagging: Materials -1.70%, Utilities -1.35%, Communication -1.31%",
-    "0 of 11 sectors rose."
+    "Leading: Energy +0.11%, Consumer Staples -0.25%, Materials -0.43%",
+    "Lagging: Industrials -1.49%, Technology -1.37%, Real Estate -1.33%",
+    "1 of 11 sectors rose."
    ]
   },
   {
@@ -25,39 +25,34 @@
    "bullets": [
     "VIX (fear gauge): 17.69 (+5.17% today)",
     "10-year Treasury yield: 5.20% (+0.14 pts today)",
-    "US dollar index: 107.45 (+0.42% today)",
-    "Crude oil: 80.64 (+5.61% today)",
-    "Gold: 3,588.90 (+1.56% today)",
-    "Bitcoin: 49,104.60 (-1.67% today)"
+    "US dollar index: 107.44 (+0.41% today)",
+    "Crude oil: 80.87 (+5.91% today)",
+    "Gold: 3,596.70 (+1.79% today)",
+    "Bitcoin: 47,215.83 (-4.27% today)"
    ]
   },
   {
    "title": "Why it may matter",
    "bullets": [
-    "Oil +5.61% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
+    "Oil +5.91% today. Energy prices feed into inflation expectations, which can influence interest rates and airline, shipping and energy stocks.",
     "The 10-year yield moved +0.14 points to 5.20%. Higher yields make safer bonds more competitive with stocks and can weigh on expensive growth and tech shares.",
-    "Gold moved +1.56%. Investors often buy gold when they are worried about inflation or turmoil."
+    "Gold moved +1.79%. Investors often buy gold when they are worried about inflation or turmoil.",
+    "Bitcoin moved -4.27%, showing appetite (or lack of it) for speculative assets."
    ]
   },
   {
    "title": "Coming up",
    "bullets": [
     "Wed Jan 27, 2:00 PM ET: Fed interest-rate decision (FOMC)",
-    "Wed Mar 17, 2:00 PM ET: Fed interest-rate decision (FOMC)",
-    "Wed Apr 28, 2:00 PM ET: Fed interest-rate decision (FOMC)",
-    "Wed Jun 9, 2:00 PM ET: Fed interest-rate decision (FOMC)"
-   ]
-  },
-  {
-   "title": "Just happened",
-   "bullets": [
-    "FOMC minutes: The Fed published the minutes of its last meeting."
+    "Thu Jan 28, 8:30 AM ET: GDP advance estimate: first look at economic growth",
+    "Thu Jan 28, 8:30 AM ET: Personal income and spending, including PCE inflation",
+    "Wed Mar 17, 2:00 PM ET: Fed interest-rate decision (FOMC)"
    ]
   },
   {
    "title": "AI & Tech Watch",
    "bullets": [
-    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-29).",
+    "Market health score 75 out of 100 (Caution; higher is better) (unchanged from 75 on 2026-12-30).",
     "Warning signs flashing: AI capex vs revenue gap; Trend breakdown.",
     "9 of 10 checks are live. The score is a modest tilt in odds, not a prediction."
    ]
@@ -65,52 +60,52 @@
  ],
  "headlines": [
   {
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "published": "Sat, 02 Jan 2027 01:47:44"
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "published": "Fri, 01 Jan 2027 17:22:10"
+  },
+  {
+   "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "published": "Fri, 01 Jan 2027 05:01:01"
+  },
+  {
    "title": "Trump hikes Canada auto tariffs to 35%",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
    "published": "Thu, 31 Dec 2026 23:22:08"
   },
   {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "published": "Thu, 31 Dec 2026 17:03:21"
-  },
-  {
-   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-   "published": "Thu, 31 Dec 2026 21:18:13"
-  },
-  {
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "published": "Thu, 31 Dec 2026 17:02:05"
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 23:45:00"
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "published": "Sat, 02 Jan 2027 02:26:00"
   },
   {
-   "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 23:31:00"
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "published": "Fri, 01 Jan 2027 20:30:00"
   },
   {
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 23:15:00"
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "published": "Fri, 01 Jan 2027 18:04:00"
   },
   {
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "published": "Thu, 31 Dec 2026 23:07:00"
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "Fri, 01 Jan 2027 18:00:00"
   }
  ],
  "summary": null,

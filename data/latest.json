@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated": "2027-01-01T02:00:17.870134Z",
+ "date": "2026-12-31",
+ "generated": "2027-01-02T02:08:49.677716Z",
  "level": "Elevated",
  "health": 75,
  "score": 25,
@@ -17,7 +17,7 @@
    "status": "ok",
    "value": 24.9,
    "threshold": "P/E > 32 (2021 peak zone ~35-40; 2015-24 typical ~22-28)",
-   "detail": "QQQ trailing P/E 24.9; price is -2.9% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
+   "detail": "QQQ trailing P/E 24.9; price is -4.0% above its 200-day avg. Measures fragility, not timing: stretch showed no short-term crash edge in backtests.",
    "source": "Yahoo Finance (yfinance)",
    "proxy": false,
    "weight": 0
@@ -27,9 +27,9 @@
    "name": "Mega-cap concentration",
    "group": "stretch",
    "status": "ok",
-   "value": -1.1,
+   "value": -1.9,
    "threshold": "> +5% in 6mo and at 1y high",
-   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -1.1% over 6 months.",
+   "detail": "Cap-weighted QQQ vs equal-weight QQQE: ratio moved -1.9% over 6 months.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 1
@@ -75,9 +75,9 @@
    "name": "Credit stress (junk bonds vs Treasuries)",
    "group": "trigger",
    "status": "ok",
-   "value": -0.2,
+   "value": -0.1,
    "threshold": "HYG falls > 2% vs IEF in 20 days",
-   "detail": "High-yield bond fund is -0.2% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
+   "detail": "High-yield bond fund is -0.1% vs Treasuries over 20 trading days. Falling = investors demanding more to hold risky debt.",
    "source": "Yahoo Finance (HYG, IEF)",
    "proxy": true,
    "weight": 1
@@ -99,9 +99,9 @@
    "name": "Trend breakdown",
    "group": "trigger",
    "status": "warn",
-   "value": -11.9,
+   "value": -12.8,
    "threshold": "below 50-day avg or > 7% off high",
-   "detail": "QQQ -11.9% from 1y high; below 50-day, below 200-day avg.",
+   "detail": "QQQ -12.8% from 1y high; below 50-day, below 200-day avg.",
    "source": "Yahoo Finance",
    "proxy": false,
    "weight": 1
@@ -113,7 +113,7 @@
    "status": "ok",
    "value": 0.31,
    "threshold": "last-90d sales > 1.5x prior average, with ~no buying (unvalidated)",
-   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $354M in 90 days vs $1153M per-90d baseline (0.31x); bought $0.0M.",
+   "detail": "NVDA/MSFT/GOOGL/AMZN/META/AVGO insiders sold $354M in 90 days vs $1148M per-90d baseline (0.31x); bought $0.0M.",
    "source": "SEC EDGAR Form 4",
    "proxy": false,
    "weight": 1
@@ -123,20 +123,16 @@
    "name": "Semiconductor leadership break (AI narrative proxy)",
    "group": "trigger",
    "status": "ok",
-   "value": -0.2,
+   "value": -4.0,
    "threshold": "SMH lags QQQ by > 5pts over 10 days",
-   "detail": "SMH +6.7% over 10 days (-0.2 pts vs QQQ). Best-performing signal in backtests.",
+   "detail": "SMH -0.3% over 10 days (-4.0 pts vs QQQ). Best-performing signal in backtests.",
    "source": "Yahoo Finance",
    "proxy": true,
    "weight": 2
   }
  ],
- "qqq_last": 669.63,
+ "qqq_last": 662.52,
  "qqq_series": [
-  [
-   "2026-01-02",
-   613.12
-  ],
   [
    "2026-01-05",
    617.99
@@ -1132,12 +1128,16 @@
   [
    "2026-12-30",
    669.63
+  ],
+  [
+   "2026-12-31",
+   662.52
   ]
  ],
  "disclaimer": "Educational analysis only. Not investment advice. Past signals do not predict future returns.",
- "ai_heat": 57.4,
+ "ai_heat": 56.9,
  "ai_health": 43,
  "ai_zone": "Warning",
- "ai_indicators": 62,
- "ai_updated": "2027-01-01T20:44:19.120852Z"
+ "ai_indicators": 61,
+ "ai_updated": "2027-01-02T02:48:09.822386Z"
 }
